@@ -1,0 +1,53 @@
+{
+  "url": "https://www.coskinpath.com/contact-lab/",
+  "slug": "contact-lab",
+  "title": "Contact – Colorado Skin Pathology",
+  "metaDescription": null,
+  "canonical": "https://www.coskinpath.com/contact-lab/",
+  "h1": null,
+  "headings": [
+    { "tag": "h2", "text": "Contact Us" },
+    { "tag": "h3", "text": "Login" },
+    { "tag": "h3", "text": "Reset Password" },
+    { "tag": "h3", "text": "Register" }
+  ],
+  "nap": {
+    "addressLabel": "Address",
+    "address": "206 W County Line Road, Suite 245, Highlands Ranch, CO 80129, US",
+    "phoneLabel": "Phone",
+    "phone": "303.558.7090",
+    "faxLabel": "Fax",
+    "fax": "303.997.2115",
+    "emailLabel": "Email",
+    "email": "lab@coskinpath.com",
+    "hours": "not found on site",
+    "pricing": "not found on site",
+    "specimenSubmission": "not found on site",
+    "courierInfo": "not found on site"
+  },
+  "form": {
+    "heading": "Contact Us",
+    "plugin": "Contact Form 7 (wpcf7-f2588-p661-o1)",
+    "action": "https://www.coskinpath.com/contact-lab/#wpcf7-f2588-p661-o1",
+    "fields": [
+      { "name": "your-name", "type": "text", "label": "Your Name (required)" },
+      { "name": "your-email", "type": "email", "label": "Your Email (required)" },
+      { "name": "your-message", "type": "textarea", "label": "Your Message" },
+      { "name": "random-math-quiz", "type": "text", "label": "Are you human? (required) — math captcha, e.g. '0 plus 8 ='" }
+    ]
+  },
+  "images": [
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/03/CoSkinPath-Logo.png", "alt": "Colorado Skin Pathology" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/03/map_pin-1.png", "alt": "" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/03/phone.png", "alt": "" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/03/inbox.png", "alt": "" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/03/paperplane.png", "alt": "" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/04/CoSkinPath-Logo-White.png", "alt": "Image" }
+  ],
+  "bodyText": "Home\nAbout Us\nOur Services\nContact\nAddress\n206 W County Line Road, Suite 245, Highlands Ranch, CO 80129, US\nPhone\n303.558.7090\nFax\n303.997.2115\nEmail\nlab@coskinpath.com\nContact Us\nYour Name (required)\nYour Email (required)\nYour Message\nAre you human? (required)\n0 plus 8 =\nColorado Skin Pathology © 2026 All Rights Reserved.",
+  "tokens": {
+    "h1": null,
+    "h2": { "fontFamily": "Raleway, sans-serif", "fontSize": "34px", "fontWeight": "800", "lineHeight": "51px", "color": "rgb(0, 0, 0)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "containerMaxWidth": "100%"
+  }
+}

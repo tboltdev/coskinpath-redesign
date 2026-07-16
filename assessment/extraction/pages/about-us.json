@@ -1,0 +1,79 @@
+{
+  "url": "https://www.coskinpath.com/about-us/",
+  "slug": "about-us",
+  "title": "About us – Colorado Skin Pathology",
+  "metaDescription": null,
+  "canonical": "https://www.coskinpath.com/about-us/",
+  "h1": "Laboratory",
+  "headings": [
+    { "tag": "h2", "text": "About Us" },
+    { "tag": "h1", "text": "Laboratory" },
+    { "tag": "h3", "text": "Dermatopathologists" },
+    { "tag": "h3", "text": "Executive Team" },
+    { "tag": "h3", "text": "Login" },
+    { "tag": "h3", "text": "Reset Password" },
+    { "tag": "h3", "text": "Register" }
+  ],
+  "headingsNote": "h2 'About Us' is the hero title over the background image. h3 Login/Reset Password/Register belong to the site-wide modal (not page content). Executive Team members are list items, not their own headings.",
+  "sections": [
+    {
+      "heading": "Laboratory",
+      "tag": "h1",
+      "body": "High quality slides are produced using the latest equipment from Leica and Milestone. We were the first installation of the Leica Spectra Stainer in Colorado with precision agitation to ensure even reagent distribution. Our Leica Bond Max allows for precise and timely immunohistochemistry (IHC) staining as well as multi-plexing of antibody combinations. All special stains and IHC antibody staining has been validated and verified independently for exceptional quality."
+    },
+    {
+      "heading": "Dermatopathologists",
+      "tag": "h3",
+      "body": "Dr. Hilary Sillik is a board-certified in dermatopathologist and pathologist. She completed her medical degree and anatomic and clinical pathology residency at the University of Colorado, followed by a surgical pathology fellowship at MD Anderson Cancer Center. She went on to pursue a dermatopathology fellowship at the University of Colorado, where she also began her academic career as a faculty member. For the past six years, Dr. Sillik has been an attending pathologist at Denver Health. Throughout her career she has been actively involved in teaching and research. She was recently named as one of the 5280 Top Doctors for pathology."
+    },
+    {
+      "heading": "Executive Team",
+      "tag": "h3",
+      "members": [
+        { "name": "Sarolta K. Szabo, MD", "role": "Laboratory Director" },
+        { "name": "Hilary Sillik, MD", "role": "Board Certified Dermatopathologist & Technical Supervisor" }
+      ],
+      "note": "Member names/roles confirmed from prior manifest pass; not re-listed as separate paragraph nodes on this evaluate pass because they render inside a team-member widget structure, not plain <p> tags."
+    }
+  ],
+  "paragraphs": [
+    "High quality slides are produced using the latest equipment from Leica and Milestone. We were the first installation of the Leica Spectra Stainer in Colorado with precision agitation to ensure even reagent distribution. Our Leica Bond Max allows for precise and timely immunohistochemistry (IHC) staining as well as multi-plexing of antibody combinations. All special stains and IHC antibody staining has been validated and verified independently for exceptional quality.",
+    "Dr. Hilary Sillik is a board-certified in dermatopathologist and pathologist.",
+    "She completed her medical degree and anatomic and clinical pathology residency at the University of Colorado, followed by a surgical pathology fellowship at MD Anderson Cancer Center. She went on to pursue a dermatopathology fellowship at the University of Colorado, where she also began her academic career as a faculty member.",
+    "For the past six years, Dr. Sillik has been an attending pathologist at Denver Health. Throughout her career she has been actively involved in teaching and research.",
+    "She was recently named as one of the 5280 Top Doctors for pathology.",
+    "Colorado Skin Pathology © 2026 All Rights Reserved.",
+    "Lost Your Password?"
+  ],
+  "links": [
+    { "text": "Home", "href": "https://www.coskinpath.com/" },
+    { "text": "About us", "href": "https://www.coskinpath.com/about-us/" },
+    { "text": "Our Services", "href": "https://www.coskinpath.com/our-services/" },
+    { "text": "Contact", "href": "https://www.coskinpath.com/contact-lab/" }
+  ],
+  "buttons": [
+    { "text": "Register", "href": null }
+  ],
+  "images": [
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/03/CoSkinPath-Logo.png", "alt": "Colorado Skin Pathology" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/03/Lab_Stainer_2019-2-500x300xc.jpg", "alt": "" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2026/06/HSillik-headshot-300%20x%20450xc.jpg", "alt": "" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/04/SS_2019_A-1-scaled-200x300xc.jpg", "alt": "" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2026/06/HSillik-headshot-200x300xc.jpg", "alt": "" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/04/CoSkinPath-Logo-White.png", "alt": "Image" }
+  ],
+  "backgroundImages": [
+    "https://www.coskinpath.com/wp-content/uploads/2021/05/Web-Image-13-scaled.jpg"
+  ],
+  "tokens": {
+    "body": { "fontFamily": "Raleway", "fontSize": "16px", "fontWeight": "500", "lineHeight": "28.8px", "color": "rgb(66, 66, 66)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "h1": { "fontFamily": "Raleway", "fontSize": "41px", "fontWeight": "700", "lineHeight": "61.5px", "color": "rgb(99, 0, 27)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "h2": { "fontFamily": "Raleway, sans-serif", "fontSize": "30px", "fontWeight": "700", "lineHeight": "45px", "color": "rgb(255, 255, 255)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "h3": { "fontFamily": "Raleway, sans-serif", "fontSize": "28px", "fontWeight": "800", "lineHeight": "42px", "color": "rgb(0, 0, 0)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "nav": { "fontFamily": "Lato, sans-serif", "fontSize": "12px", "fontWeight": "700", "lineHeight": "28px", "color": "rgb(34, 34, 34)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "11px 15px" },
+    "button": { "fontFamily": "Raleway, sans-serif", "fontSize": "12px", "fontWeight": "700", "lineHeight": "21.6px", "color": "rgb(255, 255, 255)", "background": "rgb(246, 91, 71)", "borderRadius": "100px", "padding": "8px 15px" },
+    "link": { "fontFamily": "Lato, sans-serif", "fontSize": "12px", "fontWeight": "700", "lineHeight": "28px", "color": "rgb(34, 34, 34)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "11px 15px" },
+    "pageBackground": "rgba(0, 0, 0, 0)",
+    "containerMaxWidth": "100%"
+  }
+}

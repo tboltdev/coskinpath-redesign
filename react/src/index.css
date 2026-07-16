@@ -1,0 +1,28 @@
+/* ---- the ported design CSS. @import MUST precede all other statements
+   (CSS spec) — including @tailwind — or every import here is silently
+   dropped by PostCSS/Vite. Order matters: shell first (shared shell +
+   generic component rules, unscoped), then each page's own scoped overrides.
+   Tailwind's Preflight is OFF (see tailwind.config.js) so shell.css's own
+   reset (*, html, body, img, a, ul resets etc, ported verbatim from the
+   approved static pages) is the only reset in effect.
+
+   NOTE: the dev-only staging widgets (responsive preview dock, review comment
+   layer) deliberately do NOT @import their CSS here. A static import — @import
+   or `import './x.css'` — is NEVER tree-shaken, so their stylesheets would ship
+   in the production CSS bundle even though `import.meta.env.DEV &&` dead-codes
+   the components themselves out of the production JS. Each widget instead
+   loads its own stylesheet via a DEV-only dynamic import (see
+   ResponsivePreview.tsx / review/CommentLayer.tsx), which Rollup drops from the
+   prod graph entirely. Do not re-add them here. ---- */
+@import './styles/shell.css';
+@import './styles/pages/home.css';
+@import './styles/pages/about.css';
+@import './styles/pages/dermatopathology.css';
+@import './styles/pages/histology.css';
+@import './styles/pages/ihc-special-stains.css';
+@import './styles/pages/consultations-second-opinions.css';
+@import './styles/pages/contact.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

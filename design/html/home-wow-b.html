@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dermatopathology Lab in Denver | Colorado Skin Pathology</title>
+<meta name="description" content="Independent, CAP-accredited dermatopathology lab in Highlands Ranch, CO. Board-certified dermatopathologists serving Denver-area referring physicians.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800;900&family=Lato:wght@400;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* ---- client color tokens (exact hex, faithful) ---- */
+    --color-wine:#741B47;
+    --color-mauve:#A64D79;
+    --color-blush:#C17BA0;
+    --color-brick:#7D1417;
+    --color-maroon-ink:#63001B;
+    --color-ink:#212121;
+    --color-slate:#424242;
+    --color-black:#000000;
+    --color-white:#FFFFFF;
+    --color-near-black-maroon:#0A0000;
+    /* ---- derived neutrals (not client hex, whitespace-ratio only) ---- */
+    --color-blush-mist:#FBF3F6;
+    --color-hairline:#EAD9E1;
+    --color-cloud:#F7F5F6;
+    /* ---- type ---- */
+    --font-display:'Raleway',sans-serif;
+    --font-nav:'Lato',sans-serif;
+    --font-body:'Roboto',sans-serif;
+    /* ---- spacing ---- */
+    --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;
+    --space-8:32px;--space-12:48px;--space-16:64px;--space-24:96px;--space-32:128px;
+    /* ---- radius ---- */
+    --radius-sm:8px;--radius-md:16px;--radius-lg:32px;--radius-pill:999px;
+    /* ---- shell: logo + header bar ----
+       LITERAL pixel values on purpose. Do NOT re-express the logo height via a
+       spacing-scale token (var(--space-N)) — on an earlier React build of this
+       site a spacing-scale height utility resolved to 128px and blew the logo up.
+       Set HEIGHT only and let width follow (width:auto). Never set both. */
+    --logo-h:60px;--logo-h-mobile:44px;
+    --header-h:100px;--header-h-mobile:72px;
+    /* ---- elevation (wine-tinted) ---- */
+    --shadow-1:0 1px 3px rgba(10,0,0,.06);
+    --shadow-2:0 4px 6px rgba(10,0,0,.08);
+    --shadow-3:0 10px 20px rgba(116,27,71,.10);
+    --shadow-4:0 20px 48px rgba(116,27,71,.16);
+    /* ---- motion ---- */
+    --transition-base:200ms ease;
+    --transition-slow:350ms cubic-bezier(.4,0,.2,1);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:var(--font-body);
+    color:var(--color-ink);
+    background:var(--color-white);
+    font-size:16px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{text-decoration:none;color:inherit;}
+  ul{margin:0;padding:0;list-style:none;}
+  .container{max-width:1440px;margin:0 auto;padding:0 var(--space-8);}
+  section{position:relative;}
+
+  h1,h2,h3,h4{font-family:var(--font-display);margin:0;color:var(--color-maroon-ink);}
+  h1{font-size:56px;line-height:1.08;font-weight:800;}
+  h2{font-size:40px;line-height:1.15;font-weight:700;}
+  h3{font-size:28px;line-height:1.25;font-weight:700;}
+  h4{font-size:20px;line-height:1.3;font-weight:600;}
+  p{margin:0 0 var(--space-4);}
+  .lede{font-size:18px;line-height:1.6;color:var(--color-slate);}
+
+  .eyebrow{
+    font-family:var(--font-nav);font-weight:700;font-size:13px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--color-wine);display:inline-flex;align-items:center;gap:var(--space-2);
+    margin-bottom:var(--space-4);
+  }
+  .eyebrow::before{content:"";width:20px;height:2px;background:var(--color-wine);display:inline-block;}
+
+  .accent-underline{position:relative;white-space:normal;}
+  .accent-underline::after{
+    content:"";position:absolute;left:0;right:0;bottom:2px;height:4px;background:var(--color-wine);
+    border-radius:2px;z-index:-1;opacity:.28;
+  }
+
+  /* ---- buttons ----
+     =====================================================================
+     LABEL SIZE IS *NOT* THE COMPLIANCE MECHANISM ANYMORE. (Superseded 2026-07-13.)
+     A previous revision shipped .btn at 19px/700 so the light client gradient
+     (#A64D79 -> #C17BA0, worst point 3.18:1) could squeak through WCAG AA via the
+     LARGE-TEXT loophole (>=18.66px + >=700 => 3:1 bar). The client rejected the
+     oversized label ("reduced the text button to 15px its too big now").
+     RESOLUTION: the BUTTON GRADIENT WAS DEEPENED instead, so both states now pass
+     WCAG AA at NORMAL text size on their own merits. See .btn-gradient below.
+     The label is therefore free to be 15px. There is no longer any size dependency.
+     ===================================================================== */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);
+    font-family:var(--font-nav);font-weight:700;font-size:15px;line-height:1.25;letter-spacing:.02em;
+    padding:14px 28px;border-radius:var(--radius-pill);cursor:pointer;border:1px solid transparent;
+    text-align:center;white-space:nowrap;
+    transition:background var(--transition-base),color var(--transition-base),
+      transform var(--transition-base),box-shadow var(--transition-base),border-color var(--transition-base);
+    box-shadow:var(--shadow-1);
+  }
+  .btn:focus-visible{outline:3px solid var(--color-mauve);outline-offset:2px;}
+
+  .btn-theme{background:var(--color-wine);border-color:var(--color-wine);color:var(--color-white);}
+  .btn-theme:hover{background:var(--color-maroon-ink);border-color:var(--color-maroon-ink);box-shadow:var(--shadow-3);transform:translateY(-2px);}
+  .btn-theme:focus-visible{outline-color:var(--color-mauve);}
+
+  /* ---- GRADIENT BUTTON — DELIBERATE, CLIENT-APPROVED DEVIATION FROM coskinpath-color-codes.md ----
+     DO NOT "CORRECT" THIS BACK TO THE COLOR-CODES VALUES. Doing so reintroduces a
+     WCAG AA FAILURE ON THE SITE'S PRIMARY CTA. On the button, DESIGN.md wins.
+
+     The client's color-codes spec was: default linear-gradient(#a64d79,#c17ba0) + white
+     text, hover TEXT #7d1417. Measured, that spec cannot pass AA:
+        default worst point  #FFFFFF on #C17BA0 = 3.18:1  FAIL (AA normal text = 4.5:1)
+        hover                #7D1417 on #A64D79 = 2.00:1  FAIL — and visibly unreadable.
+
+     SHIPPED (approved): keep the text WHITE and DEEPEN the gradient. Both states now
+     clear AA at NORMAL text size, so the label is free to be 15px.
+        DEFAULT  linear-gradient(#741B47, #A64D79)
+           #FFFFFF on #741B47 (wine, top stop)   = 10.55:1  PASS
+           #FFFFFF on #A64D79 (mauve, bottom)    =  5.30:1  PASS  <-- worst point
+        HOVER    linear-gradient(#63001B, #741B47)
+           #FFFFFF on #63001B (maroon ink, top)  = 13.58:1  PASS
+           #FFFFFF on #741B47 (wine, bottom)     = 10.55:1  PASS  <-- worst point
+     Worst point anywhere = 5.30:1 >= 4.5:1. The old "label must be >= 18.66px"
+     large-text dependency is RETIRED — compliance no longer depends on label size.
+
+     #C17BA0 (blush) is NOT deleted from the palette. It is only retired from the BUTTON
+     gradient; it remains in use for tints, accents, bands and the credential card.
+     -------------------------------------------------------------------- */
+  .btn-gradient{background:linear-gradient(var(--color-wine),var(--color-mauve));color:var(--color-white);}
+  .btn-gradient:hover,.btn-gradient:focus-visible{
+    background:linear-gradient(var(--color-maroon-ink),var(--color-wine));
+    color:var(--color-white);
+    box-shadow:var(--shadow-3);transform:translateY(-2px);
+  }
+  .btn-gradient:focus-visible{outline:3px solid var(--color-maroon-ink);outline-offset:2px;}
+
+  .btn-outline{background:transparent;border-color:var(--color-wine);color:var(--color-wine);box-shadow:none;}
+  .btn-outline:hover{background:var(--color-wine);color:var(--color-white);box-shadow:var(--shadow-2);transform:translateY(-2px);}
+
+  .btn-ghost-light{background:transparent;border-color:rgba(255,255,255,.5);color:var(--color-white);box-shadow:none;}
+  .btn-ghost-light:hover{background:var(--color-white);color:var(--color-maroon-ink);border-color:var(--color-white);}
+
+  /* .btn-sm — small label (13px), used in the header/footer utility slots.
+     All button variants now clear WCAG AA at normal text size on their own merits:
+     .btn-theme = #FFFFFF on solid #741B47 = 10.55:1; .btn-outline = wine on white;
+     .btn-gradient (deepened) worst point = 5.30:1. The old "never shrink a gradient
+     button" rule is SUPERSEDED — it existed only for the retired light gradient. */
+  .btn-sm{padding:10px 18px;font-size:13px;}
+
+  /* ---- top utility bar (Nischinto move) ---- */
+  .utility-bar{background:var(--color-near-black-maroon);color:rgba(255,255,255,.82);}
+  .utility-bar .container{display:flex;align-items:center;justify-content:space-between;height:40px;font-family:var(--font-nav);font-size:13px;}
+  .utility-bar .utility-left{display:flex;gap:var(--space-6);align-items:center;}
+  .utility-bar a{display:inline-flex;align-items:center;gap:6px;transition:color var(--transition-base);}
+  .utility-bar a:hover{color:var(--color-blush);}
+  .utility-bar svg{width:14px;height:14px;flex:none;}
+
+  /* ---- header ---- */
+  header.site-header{position:sticky;top:0;z-index:50;background:var(--color-white);box-shadow:0 1px 0 var(--color-hairline);}
+  .header-row{display:flex;align-items:center;justify-content:space-between;height:var(--header-h);gap:var(--space-8);}
+  /* flex:none — the logo must NEVER be squashed by the flex row. Without this the
+     <a class="logo"> shrinks when the row is over-constrained (901px, nav still
+     visible) and the global img{max-width:100%} clamps the img width while height
+     stays pinned, DISTORTING the mark. .header-actions already has flex:none. */
+  .logo{flex:none;}
+  .logo img{height:var(--logo-h);width:auto;}
+  nav.main-nav ul{display:flex;gap:var(--space-8);}
+  nav.main-nav a{
+    font-family:var(--font-nav);font-weight:700;font-size:14px;color:var(--color-slate);
+    position:relative;padding:6px 0;transition:color var(--transition-base);
+  }
+  nav.main-nav a::after{
+    content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--color-wine);
+    transform:scaleX(0);transform-origin:left;transition:transform 250ms ease;
+  }
+  nav.main-nav a:hover{color:var(--color-wine);}
+  nav.main-nav a:hover::after{transform:scaleX(1);}
+  /* active page — reuses the existing hover treatment, no new style invented */
+  nav.main-nav a[aria-current="page"]{color:var(--color-wine);}
+  nav.main-nav a[aria-current="page"]::after{transform:scaleX(1);}
+
+  /* ---- Services disclosure dropdown -------------------------------------------
+     "Services" is a DISCLOSURE, not a destination (there is no Services page and no
+     client copy for one) — so the trigger is a real <button>, not a dead anchor link.
+     Opens on hover AND on click/focus; ESC closes and restores focus; arrows move
+     between items; outside click closes. Built entirely from EXISTING tokens —
+     wine/mauve/blush-mist/hairline, --radius-*, --shadow-*, --font-nav. No new hexes. */
+  nav.main-nav .has-submenu{position:relative;}
+  .nav-disclosure{
+    display:inline-flex;align-items:center;gap:6px;
+    font-family:var(--font-nav);font-weight:700;font-size:14px;color:var(--color-slate);
+    background:none;border:0;padding:6px 0;cursor:pointer;
+    position:relative;transition:color var(--transition-base);
+  }
+  /* same sliding underline as the sibling nav links — no new active treatment invented */
+  .nav-disclosure::after{
+    content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--color-wine);
+    transform:scaleX(0);transform-origin:left;transition:transform 250ms ease;
+  }
+  .nav-disclosure:hover,
+  .nav-disclosure[aria-expanded="true"],
+  .nav-disclosure.is-section-current{color:var(--color-wine);}
+  .nav-disclosure:hover::after,
+  .nav-disclosure[aria-expanded="true"]::after,
+  .nav-disclosure.is-section-current::after{transform:scaleX(1);}
+  .nav-disclosure:focus-visible{outline:3px solid var(--color-mauve);outline-offset:2px;}
+  .nav-disclosure .chev{width:10px;height:10px;flex:none;transition:transform 250ms ease;}
+  .nav-disclosure[aria-expanded="true"] .chev{transform:rotate(180deg);}
+
+  /* the submenu must NOT inherit nav.main-nav ul{display:flex} */
+  nav.main-nav ul.nav-submenu{
+    display:none;flex-direction:column;gap:0;
+    position:absolute;top:calc(100% + 8px);left:0;z-index:60;
+    min-width:296px;
+    background:var(--color-white);
+    border:1px solid var(--color-hairline);
+    border-radius:var(--radius-md);
+    box-shadow:var(--shadow-4);
+    padding:var(--space-2);
+  }
+  nav.main-nav .has-submenu.open > ul.nav-submenu{display:block;}
+  /* invisible hover bridge across the 8px gap so the menu doesn't flicker shut */
+  nav.main-nav ul.nav-submenu::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px;}
+  nav.main-nav .nav-submenu li{display:block;}
+  nav.main-nav .nav-submenu a{
+    display:block;padding:10px var(--space-4);border-radius:var(--radius-sm);
+    font-family:var(--font-nav);font-weight:700;font-size:14px;line-height:1.35;
+    color:var(--color-slate);white-space:nowrap;
+  }
+  /* the sliding underline is a top-level-only treatment */
+  nav.main-nav .nav-submenu a::after{display:none;}
+  nav.main-nav .nav-submenu a:hover,
+  nav.main-nav .nav-submenu a:focus-visible,
+  nav.main-nav .nav-submenu a[aria-current="page"]{
+    background:var(--color-blush-mist);color:var(--color-wine);
+  }
+  nav.main-nav .nav-submenu a:focus-visible{outline:3px solid var(--color-mauve);outline-offset:-2px;}
+
+  .header-actions{display:flex;align-items:center;gap:var(--space-6);flex:none;}
+
+  /* ---- narrow-desktop header pressure valve --------------------------------------
+     The header row is a fixed-width problem: logo (176px wide at the 60px brand height)
+     + 6-item nav + 2 CTAs + gaps. Below ~1000px those can no longer coexist.
+
+     PRE-EXISTING BUG, found while raising the logo to 60px: .logo was a shrinkable flex
+     item, so when the row over-constrained, the <a class="logo"> was squeezed and the
+     global img{max-width:100%} clamped the img's WIDTH while its height stayed pinned.
+     At 901px the OLD 40px logo already rendered 40 x 51.92 - aspect 1.30 against a
+     native 2.94. The mark was being crushed to ~44% width to hide a real overflow, and
+     it went unnoticed because 901px was never in the test matrix (only 1440/768/390).
+     .logo{flex:none} above stops the crushing; these two queries make the room it needs. */
+  @media (max-width: 1100px){
+    /* tighten the nav rhythm before anything has to disappear */
+    nav.main-nav ul{gap:var(--space-6);}
+  }
+  @media (max-width: 1000px){
+    /* Drop the SECONDARY CTA only - this is exactly what .btn-sm-hide exists for. It
+       already hid at <=900px; with the logo at its correct width the true overflow point
+       is ~1000px, so the same valve simply opens earlier. No loss of function: the same
+       tel: number sits in the utility bar directly above. The full 6-item nav and the
+       primary "Physician Portal" CTA both stay visible down to 900px. */
+    .header-actions .btn-sm-hide{display:none;}
+  }
+
+  /* ---- hero ---- */
+  .hero{padding:var(--space-24) 0 var(--space-16);overflow:hidden;background:var(--color-white);}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:var(--space-16);align-items:stretch;}
+  .hero-copy{
+    background:var(--color-blush-mist);border-radius:var(--radius-lg);
+    padding:var(--space-16) var(--space-12) var(--space-12);
+    display:flex;flex-direction:column;justify-content:center;position:relative;
+  }
+  .hero-copy h1{margin-bottom:var(--space-6);}
+  .hero-copy .lede{margin-bottom:var(--space-4);}
+  .hero-cta-row{display:flex;gap:var(--space-4);flex-wrap:wrap;margin-top:var(--space-6);margin-bottom:var(--space-8);}
+  .hero-proof-card{
+    background:var(--color-white);border-radius:var(--radius-md);padding:var(--space-6);
+    display:flex;align-items:center;gap:var(--space-4);box-shadow:var(--shadow-2);
+    border:1px solid var(--color-hairline);
+  }
+  .hero-proof-card svg{width:32px;height:32px;flex:none;color:var(--color-wine);}
+  .hero-proof-card p{margin:0;font-family:var(--font-display);font-weight:700;font-style:italic;color:var(--color-maroon-ink);font-size:16px;line-height:1.4;}
+
+  .hero-visual{position:relative;border-radius:var(--radius-lg);overflow:visible;min-height:520px;}
+  .hero-blob{
+    position:absolute;inset:0;border-radius:var(--radius-lg);
+    background:radial-gradient(circle at 30% 20%, var(--color-blush) 0%, var(--color-mauve) 45%, var(--color-wine) 100%);
+    clip-path:path('M0,80 C120,10 320,0 460,60 C620,130 720,40 900,10 L900,650 C700,700 500,680 320,650 C140,620 40,560 0,480 Z');
+    opacity:.92;
+  }
+  .hero-photo-frame{
+    position:absolute;right:0;bottom:0;width:88%;height:92%;border-radius:var(--radius-lg) 0 var(--radius-lg) var(--radius-lg);
+    overflow:hidden;box-shadow:var(--shadow-4);
+    clip-path:polygon(0% 0%, 88% 0%, 100% 12%, 100% 100%, 0% 100%);
+  }
+  .hero-photo-frame img{width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.03);}
+  .hero-photo-frame::after{
+    content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(116,27,71,0) 40%, rgba(10,0,0,.45) 100%);
+  }
+
+  .hero-chip{
+    position:absolute;background:var(--color-white);border-radius:var(--radius-pill);
+    padding:10px 18px 10px 12px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-3);
+    font-family:var(--font-nav);font-weight:700;font-size:13px;color:var(--color-ink);
+    animation:chipFloat 4s ease-in-out infinite;
+  }
+  .hero-chip svg{width:18px;height:18px;flex:none;color:var(--color-wine);background:var(--color-blush-mist);border-radius:50%;padding:3px;box-sizing:border-box;}
+  .chip-1{top:8%;left:-6%;animation-delay:0s;}
+  .chip-2{top:44%;right:-8%;animation-delay:1.3s;}
+  .chip-3{bottom:6%;left:2%;animation-delay:2.6s;}
+  @keyframes chipFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+  @media (prefers-reduced-motion: reduce){.hero-chip{animation:none;}}
+
+  /* ============================================================
+     CAP CREDENTIAL PLAQUE  (v4.1 — third pass)
+     Replaces BOTH rejected treatments: v2's cold black trust slab,
+     and v3's warm-but-underdesigned strip of dot-separated text
+     ("too basic and plain" — correct, it was a text row, not a credential).
+
+     STRUCTURE TAKEN FROM THE REFERENCE TEMPLATES:
+     - Helixis never runs credentials as inline dot-separated text: each
+       credential is a DISCRETE, icon-led, weighted card. Its central
+       credibility object is an elevated white card with a visual ANCHOR
+       on one side and a typographic HIERARCHY (big claim / small support)
+       on the other, floated on a soft tinted ground. Adopted wholesale.
+     - Nischinto: warm tinted ground + hairline rules, never a cold slab.
+
+     OUR TRANSLATION: a white CERTIFICATE PLAQUE (shadow-4, wine gradient
+     head-rule like a certificate ribbon) floating on the warm blush-mist
+     ground. LEFT = the seal tile: the CAP mark in its own framed tile with
+     the quality/trust tagline beneath it — that tile IS the seal of quality.
+     RIGHT = the accreditation CLAIM as a real heading with real weight, a
+     full-width hairline, then the three supporting credential facts as
+     separate icon-led, rule-divided items with their own hierarchy.
+
+     The mark is set at 168px on a 200x100px source — DOWNSCALED, never
+     upscaled, so it stays crisp. Its presence is manufactured by framing,
+     hierarchy, rules and layout, NOT by blowing the logo up.
+     ============================================================ */
+  .credential-band{
+    background:var(--color-blush-mist);padding:var(--space-24) 0;
+    border-top:1px solid var(--color-hairline);border-bottom:1px solid var(--color-hairline);
+  }
+  .credential-plaque{
+    position:relative;display:grid;grid-template-columns:320px 1fr;gap:var(--space-16);
+    align-items:center;background:var(--color-white);border:1px solid var(--color-hairline);
+    border-radius:var(--radius-lg);box-shadow:var(--shadow-4);
+    padding:var(--space-12) var(--space-16);overflow:hidden;
+  }
+  /* the certificate ribbon: wine head-rule across the top of the plaque */
+  .credential-plaque::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:5px;
+    background:linear-gradient(90deg,var(--color-wine) 0%,var(--color-mauve) 55%,var(--color-blush) 100%);
+  }
+
+  /* --- LEFT: the seal tile (visual anchor) --- */
+  .credential-seal{
+    display:flex;flex-direction:column;align-items:center;text-align:center;
+    background:var(--color-blush-mist);border:1px solid var(--color-hairline);
+    border-radius:var(--radius-md);padding:var(--space-8) var(--space-6);
+  }
+  .credential-seal img{width:168px;height:auto;}  /* never upscaled past the 200px native width */
+  .seal-rule{width:56px;height:2px;background:var(--color-wine);opacity:.45;margin:var(--space-6) 0;}
+  .credential-tagline{
+    font-family:var(--font-display);font-style:italic;font-weight:700;font-size:17px;line-height:1.45;
+    color:var(--color-wine);margin:0;
+  }
+
+  /* --- RIGHT: the claim + the supporting credential facts (hierarchy) --- */
+  .credential-claim{font-size:32px;line-height:1.15;font-weight:800;color:var(--color-maroon-ink);margin:0;}
+  .credential-divider{border:0;border-top:1px solid var(--color-hairline);margin:var(--space-6) 0 var(--space-8);}
+  .credential-facts{display:grid;grid-template-columns:repeat(3,1fr);}
+  .credential-fact{display:flex;flex-direction:column;gap:var(--space-3);padding:0 var(--space-6);}
+  .credential-fact:first-child{padding-left:0;}
+  .credential-fact + .credential-fact{border-left:1px solid var(--color-hairline);}
+  .fact-icon{
+    width:48px;height:48px;border-radius:var(--radius-sm);background:var(--color-blush-mist);
+    display:flex;align-items:center;justify-content:center;flex:none;
+  }
+  .fact-icon svg{width:24px;height:24px;color:var(--color-wine);}
+  .credential-fact span{
+    font-family:var(--font-nav);font-weight:700;font-size:15px;line-height:1.45;letter-spacing:.01em;
+    color:var(--color-maroon-ink);
+  }
+
+  /* ---- generic section spacing ---- */
+  .section{padding:var(--space-32) 0;}
+  .section.bg-cloud{background:var(--color-cloud);}
+  .section-head{max-width:760px;margin:0 auto var(--space-16);text-align:center;}
+  .section-head.left{text-align:left;margin-left:0;}
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity 600ms ease-out, transform 600ms ease-out;}
+  .reveal.in-view{opacity:1;transform:translateY(0);}
+
+  /* ---- commitment section ----
+     align-items:center (was :start) so the checklist panel sits vertically
+     centred against the text column beside it. */
+  .commitment-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-16);align-items:center;}
+  .commitment-grid p:last-of-type{margin-bottom:0;}   /* kill the trailing margin so the panel centres optically, not just geometrically */
+  .commitment-card{
+    background:var(--color-blush-mist);border-radius:var(--radius-md);padding:var(--space-8);
+    border:1px solid var(--color-hairline);
+  }
+  .commitment-card h4{color:var(--color-wine);margin-bottom:var(--space-6);font-family:var(--font-nav);font-size:15px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;}
+  .icon-list li{display:flex;gap:var(--space-3);margin-bottom:var(--space-4);align-items:flex-start;font-size:16px;color:var(--color-ink);}
+  .icon-list li:last-child{margin-bottom:0;}
+  .icon-list svg{width:22px;height:22px;flex:none;color:var(--color-wine);margin-top:2px;}
+
+  /* ---- services grid ---- */
+  .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-6);}
+  .service-card{
+    background:var(--color-white);border:1px solid var(--color-hairline);border-radius:var(--radius-md);
+    padding:var(--space-8) var(--space-6);box-shadow:var(--shadow-1);
+    transition:box-shadow var(--transition-slow),transform var(--transition-slow),border-color var(--transition-slow);
+    display:flex;flex-direction:column;height:100%;
+  }
+  .service-card:hover{box-shadow:var(--shadow-3);transform:translateY(-4px);border-color:var(--color-mauve);}
+  .service-icon{
+    width:56px;height:56px;border-radius:var(--radius-sm);background:var(--color-blush-mist);
+    display:flex;align-items:center;justify-content:center;margin-bottom:var(--space-6);
+  }
+  .service-icon svg{width:28px;height:28px;color:var(--color-wine);}
+  .service-card h3{font-size:20px;margin-bottom:var(--space-3);}
+  .service-card p{color:var(--color-slate);font-size:15px;flex:1;}
+  .service-link{
+    margin-top:var(--space-4);display:inline-flex;align-items:center;gap:8px;
+    font-family:var(--font-nav);font-weight:700;font-size:13px;color:var(--color-wine);align-self:flex-start;
+  }
+  .service-link .arrow-chip{
+    width:32px;height:32px;border-radius:50%;border:1px solid var(--color-wine);
+    display:flex;align-items:center;justify-content:center;transition:background var(--transition-base),transform var(--transition-base);
+  }
+  .service-link .arrow-chip svg{width:14px;height:14px;color:var(--color-wine);transition:color var(--transition-base);}
+  .service-card:hover .arrow-chip{background:var(--color-wine);transform:translateX(2px);}
+  .service-card:hover .arrow-chip svg{color:var(--color-white);}
+
+  /* ---- third section: feature blocks ---- */
+  .feature-block{display:flex;gap:var(--space-8);margin-bottom:var(--space-16);align-items:flex-start;}
+  .feature-block:last-child{margin-bottom:0;}
+  .feature-icon{
+    width:48px;height:48px;border-radius:var(--radius-sm);background:var(--color-blush-mist);
+    display:flex;align-items:center;justify-content:center;flex:none;
+  }
+  .feature-icon svg{width:24px;height:24px;color:var(--color-wine);}
+  .feature-text h4{margin-bottom:var(--space-2);}
+  .feature-text p{color:var(--color-slate);margin:0;}
+
+  .spotlight-row{
+    display:grid;grid-template-columns:1fr 1fr;gap:var(--space-16);align-items:center;
+    margin:var(--space-16) 0;
+  }
+  .spotlight-row.reverse .spotlight-photo{order:2;}
+  .spotlight-row.reverse .spotlight-copy{order:1;}
+  /* LANDSCAPE spotlight frame — equipment/lab photography ONLY (4/3).
+     Physician headshots must NEVER use this: they are portrait sources and
+     a 4/3 cover-crop slices the head off (that is exactly what happened to
+     Dr. Sillik's 300x450 portrait). Portraits use .physician-photo below. */
+  .spotlight-photo{position:relative;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-4);
+    clip-path:polygon(0% 0%, 92% 0%, 100% 10%, 100% 100%, 0% 100%);
+  }
+  .spotlight-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+  .spotlight-copy .eyebrow{margin-bottom:var(--space-3);}
+  .spotlight-copy p{color:var(--color-slate);}
+
+  /* ---- STAINER FRAME (Lab_Stainer_2019.jpg) ----
+     The source is only 500x300 (5:3) — the client's real Leica Spectra Stainer.
+     The generic .spotlight-photo rule above is 4/3 + object-fit:cover, which
+     UPSCALED this photo 1.64x and cover-cropped ~20% off both sides. Pin it to
+     its NATIVE 5/3 ratio and cap it at its NATIVE 500px width, so it renders
+     1:1 and can never be enlarged or side-cropped. Identical fix to the one
+     already shipped on histology.html (.stainer-row) and about.html. */
+  .spotlight-photo.stainer-frame{max-width:500px;}
+  .spotlight-photo.stainer-frame img{aspect-ratio:5/3;}
+  /* Pin the photo COLUMN to the same 500px, so capping the image cannot leave an
+     orphan whitespace gap at the right edge of the row. The copy column takes the
+     remainder. Same structure as histology.html's .stainer-row. */
+  .spotlight-row.stainer-row{grid-template-columns:1fr 500px;}
+
+  /* ---- PHYSICIAN PORTRAITS (Dr. Sillik + Dr. Szabo) ----
+     PORTRAIT-native treatment, 4/5. Both sources are portrait
+     (Sillik 300x450 = 2:3, Szabo 2048x2560 = 4:5), so a 4/5 box crops
+     little-to-nothing, and object-position:center top guarantees the top of
+     the frame is the top of the photo — the head can never be the thing that
+     gets cropped. Same corner-cut signature language as the other photo frames. */
+  .physician-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-6);}
+  .physician-card{margin:0;}
+  .physician-photo{
+    /* NATIVE-WIDTH CAP: HSillik-headshot.jpg is only 300x450. Without this cap the
+       frame stretched to 316px @1440 / 340px @768 / 358px @390 and visibly upscaled
+       her (she read soft next to Dr. Szabo's 2048px source). The container can now
+       never exceed her native width, so she is downscaled-or-1:1, never enlarged.
+       aspect-ratio:4/5 + object-position:center top are UNCHANGED — the head must
+       stay fully in frame. Same cap already shipped on dermatopathology.html. */
+    max-width:300px;
+    position:relative;overflow:hidden;box-shadow:var(--shadow-4);aspect-ratio:4/5;
+    border-radius:var(--radius-lg);
+    clip-path:polygon(0% 0%, 88% 0%, 100% 8%, 100% 100%, 0% 100%);
+  }
+  .physician-photo img{width:100%;height:100%;object-fit:cover;object-position:center top;}
+  .physician-card figcaption{
+    margin-top:var(--space-4);font-family:var(--font-nav);font-weight:700;font-size:14px;
+    color:var(--color-maroon-ink);letter-spacing:.01em;
+  }
+
+  /* ---- providers section ---- */
+  .providers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-4);}
+  .provider-chip{
+    display:flex;align-items:center;gap:var(--space-3);background:var(--color-white);
+    border:1px solid var(--color-hairline);border-radius:var(--radius-md);padding:var(--space-4) var(--space-6);
+    transition:border-color var(--transition-base),box-shadow var(--transition-base);
+  }
+  .provider-chip:hover{border-color:var(--color-mauve);box-shadow:var(--shadow-2);}
+  .provider-chip svg{width:22px;height:22px;color:var(--color-wine);flex:none;}
+  .provider-chip span{font-family:var(--font-nav);font-weight:700;font-size:14px;color:var(--color-ink);}
+
+  /* ---- final CTA band ---- */
+  .final-cta{background:linear-gradient(160deg, var(--color-near-black-maroon) 0%, #200008 100%);color:var(--color-white);padding:var(--space-24) 0;text-align:center;}
+  .final-cta h2{color:var(--color-white);max-width:760px;margin:0 auto var(--space-4);}
+  .final-cta p{color:rgba(255,255,255,.78);max-width:640px;margin:0 auto var(--space-8);font-size:18px;}
+  .final-cta .hero-cta-row{justify-content:center;margin:0;}
+
+  /* ---- footer ---- */
+  footer{background:var(--color-near-black-maroon);color:rgba(255,255,255,.75);padding:var(--space-16) 0 var(--space-8);}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:var(--space-8);padding-bottom:var(--space-12);border-bottom:1px solid rgba(255,255,255,.12);}
+  .footer-logo img{height:var(--logo-h);width:auto;margin-bottom:var(--space-4);}
+  .footer-grid h4{color:var(--color-white);font-family:var(--font-nav);font-size:14px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:var(--space-4);}
+  .footer-grid p, .footer-grid a{font-size:14px;line-height:1.8;color:rgba(255,255,255,.72);}
+  .footer-grid a:hover{color:var(--color-blush);}
+
+  /* Footer "Navigate" — the four service pages are listed as children under a plain
+     "Services" LABEL (not a link; there is no Services page). The footer is visible at
+     EVERY width, so this is also how the four service pages stay reachable below the
+     900px nav-collapse point without inventing a mobile menu pattern. */
+  .footer-nav a, .footer-nav .footer-nav-label{display:block;}
+  .footer-nav .footer-nav-label{color:rgba(255,255,255,.72);}
+  .footer-nav a.footer-subnav{padding-left:var(--space-3);border-left:1px solid rgba(255,255,255,.12);}
+
+  .footer-social{display:flex;gap:var(--space-3);margin-top:var(--space-4);}
+  .footer-social a{
+    width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.25);
+    display:flex;align-items:center;justify-content:center;transition:background var(--transition-base),border-color var(--transition-base);
+  }
+  .footer-social a:hover{background:var(--color-wine);border-color:var(--color-wine);}
+  .footer-social svg{width:16px;height:16px;color:var(--color-white);}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:var(--space-6);font-size:13px;flex-wrap:wrap;gap:var(--space-3);}
+  .footer-bottom a{text-decoration:underline;text-underline-offset:3px;}
+
+  /* ---- responsive ---- */
+  @media (max-width: 1100px){
+    .hero-grid,.commitment-grid,.spotlight-row,.spotlight-row.stainer-row{grid-template-columns:1fr;}
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .providers-grid{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .hero-visual{min-height:380px;}
+    .spotlight-row.reverse .spotlight-photo{order:1;}
+    .spotlight-row.reverse .spotlight-copy{order:2;}
+
+    /* credential plaque: seal tile lifts above, claim + facts below */
+    .credential-plaque{grid-template-columns:1fr;gap:var(--space-12);padding:var(--space-12) var(--space-8);}
+    .credential-seal{
+      flex-direction:row;justify-content:center;text-align:left;gap:var(--space-8);
+      padding:var(--space-6) var(--space-8);
+    }
+    .seal-rule{width:2px;height:64px;margin:0;}
+    .credential-claim{font-size:28px;}
+  }
+  @media (max-width: 900px){
+    /* HEADER COLLAPSE POINT - must be 900px, not 720px.
+       The 6-item nav + BOTH header buttons ("Call the Lab" + "Physician Portal") overflow
+       the container below ~900px, which produced a horizontal scrollbar and a clipped
+       header across the 721-900px tablet range. Hide the nav and the secondary
+       "Call the Lab" CTA here; the primary "Physician Portal" CTA stays visible.
+       NOTE: no hamburger exists yet - see "Open items for the build" in DESIGN.md. */
+    nav.main-nav{display:none;}
+    .header-actions .btn-sm-hide{display:none;}
+
+    .credential-facts{grid-template-columns:1fr;}
+    .credential-fact{padding:var(--space-6) 0;}
+    .credential-fact:first-child{padding-top:0;}
+    .credential-fact + .credential-fact{border-left:0;border-top:1px solid var(--color-hairline);}
+  }
+  @media (max-width: 720px){
+    .container{padding:0 var(--space-4);}
+    h1{font-size:36px;}
+    h2{font-size:28px;}
+    h3{font-size:22px;}
+    .utility-bar .utility-left{gap:var(--space-4);}
+    .utility-bar .utility-right{display:none;}
+    /* header bar compacts only on true mobile; 721-900px keeps the full 88px bar */
+    .header-row{height:var(--header-h-mobile);}
+    .logo img,
+    .footer-logo img{height:var(--logo-h-mobile);width:auto;}
+    .hero{padding:var(--space-12) 0 var(--space-12);}
+    .hero-copy{padding:var(--space-8) var(--space-6);border-radius:var(--radius-md);}
+    .hero-visual{min-height:260px;margin-top:var(--space-8);}
+    .chip-1,.chip-2,.chip-3{display:none;}
+    .services-grid{grid-template-columns:1fr;}
+    .providers-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    /* Tighten horizontal padding so long CTAs still fit on one line on narrow
+       screens. The 15px label stays put — it is not a compliance lever. */
+    .btn{padding:14px 20px;}
+    .btn-sm{padding:10px 16px;}
+    .section{padding:var(--space-16) 0;}
+    .feature-block{flex-direction:column;}
+
+    /* credential plaque on mobile: seal stacks back to a vertical medallion */
+    .credential-band{padding:var(--space-16) 0;}
+    .credential-plaque{padding:var(--space-8) var(--space-6);border-radius:var(--radius-md);}
+    .credential-seal{flex-direction:column;text-align:center;padding:var(--space-6) var(--space-4);}
+    .seal-rule{width:56px;height:2px;margin:var(--space-4) 0;}
+    .credential-claim{font-size:24px;}
+    .credential-seal img{width:150px;}
+
+    /* physician portraits stack one per row on mobile */
+    .physician-pair{grid-template-columns:1fr;gap:var(--space-8);}
+  }
+
+  /* ============================================================
+     HERO — LOCKED (approved): Variant A's FULL-BLEED edge-to-edge
+     clinical photo + wine scrim, with Variant C's CENTERED
+     typographic stack. Not a split, not left-aligned.
+     The scrim is re-tuned for centered copy: a symmetric centered
+     wine radial + a vertical darkener, so contrast is even across
+     the full width of the headline (A's directional left-to-right
+     gradient was tuned for left-aligned copy and would have let the
+     right half of a centered headline lose contrast).
+     Base .hero-grid/.hero-copy/.hero-visual rules above are unused here.
+     ============================================================ */
+  .hero-fullbleed{padding:0;min-height:720px;display:flex;align-items:center;background:var(--color-near-black-maroon);}
+  .hero-fullbleed .hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.9) contrast(1.02);}
+  .hero-fullbleed .hero-scrim{
+    position:absolute;inset:0;
+    background:
+      radial-gradient(76% 88% at 50% 50%, rgba(116,27,71,.80) 0%, rgba(116,27,71,.74) 42%, rgba(10,0,0,.64) 76%, rgba(10,0,0,.56) 100%),
+      linear-gradient(180deg, rgba(10,0,0,.48) 0%, rgba(10,0,0,.20) 34%, rgba(10,0,0,.26) 68%, rgba(10,0,0,.56) 100%);
+  }
+  .hero-fullbleed .container{position:relative;z-index:2;}
+
+  /* centered typographic stack — constrained measure so the lede never runs the full 1440 */
+  .hero-fullbleed .hero-content{
+    max-width:860px;margin:0 auto;text-align:center;
+    padding:var(--space-32) 0;                 /* generous top air before the headline (Nischinto) */
+  }
+  /* centered eyebrow — symmetric clinical rules either side */
+  .hero-fullbleed .eyebrow-light{color:var(--color-white);justify-content:center;}
+  .hero-fullbleed .eyebrow-light::before{background:var(--color-white);}
+  .hero-fullbleed .eyebrow-light::after{content:"";width:20px;height:2px;background:var(--color-white);display:inline-block;}
+  .hero-fullbleed .hero-content h1{color:var(--color-white);margin-bottom:var(--space-6);}
+  .hero-fullbleed .hero-content .lede{color:rgba(255,255,255,.94);}
+  .hero-fullbleed .hero-content p{color:rgba(255,255,255,.86);max-width:780px;margin-left:auto;margin-right:auto;}
+  .hero-fullbleed .hero-cta-row{justify-content:center;margin-top:var(--space-8);margin-bottom:0;}
+
+  /* ---- single emphasis rule under "Diagnostic Confidence" ----
+     The base .accent-underline::after pseudo-element does NOT render once the
+     span wraps across lines (an absolutely-positioned ::after only draws one box).
+     Centering makes wrapping likely, so the rule is painted as a background-image
+     with box-decoration-break:clone — it now draws under EVERY line fragment.
+     Straight, single-weight, clinical. Not a squiggle. */
+  .hero-fullbleed .accent-underline{
+    position:static;display:inline;
+    background-image:linear-gradient(rgba(193,123,160,.92),rgba(193,123,160,.92));
+    background-repeat:no-repeat;
+    background-size:100% 4px;
+    background-position:0 calc(100% - 1px);
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;
+  }
+  .hero-fullbleed .accent-underline::after{content:none;}
+
+  @media (max-width: 1100px){
+    .hero-fullbleed{min-height:620px;}
+    .hero-fullbleed .hero-content{max-width:820px;padding:var(--space-24) 0;}   /* hold the constrained measure: a centered lede must never run the full width */
+    .hero-fullbleed .hero-content p{max-width:100%;}
+  }
+  @media (max-width: 720px){
+    .hero-fullbleed{min-height:0;}                 /* content sets the height: the photo can never crop the headline out */
+    .hero-fullbleed .hero-content{padding:var(--space-16) 0;}
+    .hero-fullbleed .eyebrow-light{display:block;} /* drop the flanking rules: they wrap badly at this width */
+    .hero-fullbleed .eyebrow-light::before,.hero-fullbleed .eyebrow-light::after{display:none;}
+    .hero-fullbleed .hero-scrim{
+      background:
+        radial-gradient(120% 70% at 50% 45%, rgba(116,27,71,.90) 0%, rgba(116,27,71,.82) 45%, rgba(10,0,0,.74) 100%),
+        linear-gradient(180deg, rgba(10,0,0,.55) 0%, rgba(10,0,0,.35) 50%, rgba(10,0,0,.65) 100%);
+    }
+    .hero-fullbleed .hero-cta-row{flex-direction:column;align-items:stretch;}
+  }
+
+
+  /* ============================================================
+     HERO — WOW DIRECTION B: "THE WINE FIELD" (editorial / architectural)
+     STRUCTURAL BET: there is NO photograph behind the type at all.
+     Wine becomes a confident, full-bleed FIELD (wine -> maroon-ink ->
+     near-black-maroon, all existing tokens); the TYPE is the hero, set at a
+     scale the page has never used (up to 78px, two weights inside one
+     headline); the lede + body paragraph are re-grouped into a hairline-ruled
+     side panel; and the photograph is demoted to ONE small, precisely-placed
+     specimen plate. Nischinto devices used: photo-as-accent-not-subject; one
+     accent, drawn, attached to the emphasis phrase; hairlines that land on the
+     grid; extreme asymmetry; one orchestrated entrance.
+
+     DOM order is the CONTENT DOC's order (headline -> lede -> body -> CTAs);
+     the CTA row is placed back under the headline with explicit grid
+     placement, so the visual composition never costs us the reading order.
+
+     EVERY rule below is namespaced .hero-wow-b / .hwb-* — nothing leaks.
+     ============================================================ */
+  .hero-wow-b{
+    position:relative;padding:0;overflow:hidden;
+    background:linear-gradient(172deg,
+      var(--color-wine) 0%,
+      var(--color-maroon-ink) 46%,
+      var(--color-near-black-maroon) 100%);
+  }
+  .hero-wow-b .container{position:relative;z-index:2;}
+
+  /* the architecture: two hairlines the whole composition is hung from */
+  .hwb-frame{
+    margin:var(--space-16) 0;
+    padding:var(--space-16) 0 var(--space-24);
+    border-top:1px solid rgba(255,255,255,.16);
+    border-bottom:1px solid rgba(255,255,255,.16);
+  }
+  .hwb-grid{
+    display:grid;
+    grid-template-columns:minmax(0,1.34fr) minmax(0,.66fr);
+    grid-template-rows:auto 1fr;
+    column-gap:var(--space-16);row-gap:var(--space-12);
+    align-items:start;min-height:540px;
+  }
+  .hwb-main{grid-column:1;grid-row:1;}
+  .hwb-side{grid-column:2;grid-row:1 / span 2;}
+  .hwb-cta {grid-column:1;grid-row:2;align-self:start;}
+
+  /* THE TYPE IS THE HERO. One headline, two weights — a real hierarchy, not
+     three sizes of the same weight. White on wine (the field's LIGHTEST point,
+     i.e. the worst case) = 10.55:1. */
+  .hwb-main h1{
+    color:var(--color-white);
+    font-size:clamp(38px,5.2vw,78px);line-height:1.0;letter-spacing:-.02em;
+    margin:0;
+  }
+  .hwb-h1-a{display:block;font-weight:600;}   /* forces the line break; no words changed */
+  .hwb-h1-b{font-weight:900;}
+  .hwb-cta .hero-cta-row{margin:0;}
+
+  /* THE ACCENT — one drawn rule, attached to the emphasis phrase, in blush.
+     background-image + box-decoration-break so it survives a line wrap. */
+  .hero-wow-b .accent-underline{
+    position:static;display:inline;
+    background-image:linear-gradient(var(--color-blush),var(--color-blush));
+    background-repeat:no-repeat;background-size:0% 6px;background-position:0 calc(100% + 2px);
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;
+    animation:hwbDraw 820ms cubic-bezier(.4,0,.2,1) 900ms both;
+  }
+  .hero-wow-b .accent-underline::after{content:none;}
+
+  /* the side panel — the body copy re-grouped, divided by hairlines on the grid */
+  .hwb-side{border-left:1px solid rgba(255,255,255,.16);padding-left:var(--space-12);}
+  .hwb-side .lede{color:rgba(255,255,255,.94);margin:0 0 var(--space-6);}   /* 9.47:1 on wine */
+  .hwb-hair{border:0;border-top:1px solid rgba(255,255,255,.16);margin:0 0 var(--space-6);}
+  .hwb-side p{color:rgba(255,255,255,.86);margin:0;}                        /* 8.17:1 on wine */
+
+  /* the ONE photograph: a small, precisely-placed plate carrying the
+     established specimen-label corner-cut. */
+  .hwb-plate{
+    margin-top:var(--space-8);overflow:hidden;box-shadow:var(--shadow-4);
+    aspect-ratio:16/10;
+    clip-path:polygon(0% 0%, 88% 0%, 100% 12%, 100% 100%, 0% 100%);
+  }
+  .hwb-plate img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.05);}
+
+  /* The SECONDARY ghost stays white-on-dark here — the field is dark, so the
+     locked treatment already works. The GRADIENT primary is untouched. */
+
+  /* ---- one orchestrated entrance; no infinite loops ---- */
+  @keyframes hwbRise{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+  @keyframes hwbDraw{from{background-size:0% 6px;}to{background-size:100% 6px;}}
+  .hwb-main h1,.hwb-cta,.hwb-side>*{animation:hwbRise 760ms cubic-bezier(.4,0,.2,1) both;}
+  .hwb-main h1{animation-delay:80ms;}
+  .hwb-side>*:nth-child(1){animation-delay:300ms;}
+  .hwb-side>*:nth-child(2){animation-delay:380ms;}
+  .hwb-side>*:nth-child(3){animation-delay:460ms;}
+  .hwb-side>*:nth-child(4){animation-delay:560ms;}
+  .hwb-cta{animation-delay:540ms;}
+
+  @media (max-width:1100px){
+    .hwb-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);column-gap:var(--space-12);min-height:480px;}
+  }
+  @media (max-width:900px){
+    /* single column, DOM order preserved: headline -> lede/body/plate -> CTAs */
+    .hwb-grid{grid-template-columns:1fr;grid-template-rows:none;row-gap:var(--space-12);min-height:0;}
+    .hwb-main,.hwb-side,.hwb-cta{grid-column:1;grid-row:auto;}
+    .hwb-side{border-left:0;border-top:1px solid rgba(255,255,255,.16);padding-left:0;padding-top:var(--space-8);}
+    .hwb-plate{aspect-ratio:16/7;}
+  }
+  @media (max-width:720px){
+    .hwb-frame{margin:var(--space-8) 0;padding:var(--space-12) 0 var(--space-16);}
+    .hero-wow-b .hero-cta-row{flex-direction:column;align-items:stretch;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .hwb-main h1,.hwb-cta,.hwb-side>*{animation:none;opacity:1;transform:none;}
+    .hero-wow-b .accent-underline{animation:none;background-size:100% 6px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ UTILITY BAR ============ -->
+<div class="utility-bar">
+  <div class="container">
+    <div class="utility-left">
+      <a href="tel:+13035587090">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        303.558.7090
+      </a>
+      <span>206 W County Line Road, Suite 245, Highlands Ranch, CO 80129</span>
+    </div>
+    <div class="utility-right">
+      <a href="mailto:lab@coskinpath.com">lab@coskinpath.com</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-row">
+    <a href="home.html" class="logo"><img src="assets/CoSkinPath-Logo.png" alt="Colorado Skin Pathology"></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="home.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-submenu">
+          <button type="button" class="nav-disclosure" id="services-menu-btn" aria-expanded="false" aria-haspopup="true" aria-controls="services-menu">Services<svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true" focusable="false"><path d="M2 4.5 6 8.5 10 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-submenu" id="services-menu" aria-labelledby="services-menu-btn">
+            <li><a href="dermatopathology.html">Dermatopathology</a></li>
+            <li><a href="histology.html">Histology Laboratory Services</a></li>
+            <li><a href="ihc-special-stains.html">Immunohistochemistry (IHC) &amp; Special Stains</a></li>
+            <li><a href="consultations-second-opinions.html">Consultations &amp; Second Opinions</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+13035587090" class="btn btn-outline btn-sm btn-sm-hide">Call the Lab</a>
+      <a href="https://csp.ligolab.com:5001/LigoLabServer/connect/login" class="btn btn-theme btn-sm">Physician Portal</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO — WOW DIRECTION B: "THE WINE FIELD" ============
+     Editorial / architectural. No photograph behind the type at all: wine is a
+     confident full-bleed FIELD, the TYPE is the hero (78px, two weights in one
+     headline), the lede + body are re-grouped into a hairline-ruled side panel,
+     and the photo is demoted to one small, precisely-placed specimen plate.
+     COPY IS VERBATIM from content/home.md, in the doc's own order (headline ->
+     lede -> body -> CTAs). The headline is re-broken and re-weighted; not one
+     word is added, removed, or changed. -->
+<section class="hero hero-wow-b">
+  <div class="container">
+    <div class="hwb-frame">
+      <div class="hwb-grid">
+
+        <div class="hwb-main">
+          <h1><span class="hwb-h1-a">Trusted Dermatopathology Laboratory for</span><span class="accent-underline hwb-h1-b">Diagnostic Confidence</span></h1>
+        </div>
+
+        <div class="hwb-side">
+          <p class="lede">Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch, serving dermatologists, Mohs surgeons, and referring physicians across the Denver metro and the Front Range.</p>
+          <hr class="hwb-hair">
+          <p>A board-certified dermatopathologist reads your cases. A board-certified dermatologist and dermatologic surgeon directs the laboratory — a physician who has made the same treatment decisions you make, on the strength of a pathology report. We diagnose diseases of the skin, hair, and nails, and nothing else.</p>
+          <div class="hwb-plate">
+            <img src="assets/lab-analyzer-specimen-carrier-pexels-8442024.jpg" alt="Automated laboratory analyzer loading a specimen carrier">
+          </div>
+        </div>
+
+        <div class="hwb-cta">
+          <div class="hero-cta-row">
+            <a href="https://csp.ligolab.com:5001/LigoLabServer/connect/login" class="btn btn-gradient">Submit a Case (Physician Portal)</a>
+            <a href="tel:+13035587090" class="btn btn-ghost-light">Speak With a Pathologist</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAP CREDENTIAL PLAQUE ============
+     Content is verbatim from content/home.md lines 24 + 26. The four
+     credential phrases and the tagline are RE-LAID-OUT and RE-WEIGHTED
+     (dot separators dropped in favour of real structure) but NOT reworded,
+     and nothing is added. -->
+<section class="credential-band">
+  <div class="container">
+    <div class="credential-plaque reveal">
+
+      <!-- the seal: the CAP mark + the quality/trust promise -->
+      <div class="credential-seal">
+        <img src="assets/CAP_Cert_Large.png" alt="CAP Accredited — College of American Pathologists">
+        <span class="seal-rule"></span>
+        <p class="credential-tagline">"Higher Level of Quality, Higher Level of Trust"</p>
+      </div>
+
+      <!-- the claim, then the supporting credential facts -->
+      <div class="credential-body">
+        <h2 class="credential-claim">CAP-Accredited Laboratory</h2>
+        <hr class="credential-divider">
+        <div class="credential-facts">
+
+          <div class="credential-fact">
+            <span class="fact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M9 13.5 8 22l4-2 4 2-1-8.5"/></svg>
+            </span>
+            <span>Board-Certified Dermatopathologists</span>
+          </div>
+
+          <div class="credential-fact">
+            <span class="fact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8M3 22h18M14 22a7 7 0 0 0 0-14h-1"/><path d="M9 14h2M9 12a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2z"/></svg>
+            </span>
+            <span>First Leica Spectra Stainer Installation in Colorado</span>
+          </div>
+
+          <div class="credential-fact">
+            <span class="fact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span>Highlands Ranch, CO</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIRST SECTION: COMMITMENT ============ -->
+<section class="section">
+  <div class="container commitment-grid">
+    <div class="reveal">
+      <h2>Confidence Begins with the Right Dermatopathology Partner</h2>
+      <p style="margin-top:var(--space-6);">A skin biopsy is rarely a routine specimen. The distinction between a dysplastic nevus and early melanoma, or between an inflammatory dermatosis and cutaneous lymphoma, can turn on subtle morphologic detail. Colorado Skin Pathology reads dermatopathology exclusively, so that detail receives a subspecialist's full attention.</p>
+      <p>Whether you're an independent practice or a multi-location dermatology group, we provide dermatopathology services designed to support your workflow and the clinical decisions that follow each report.</p>
+    </div>
+    <div class="commitment-card reveal">
+      <h4>Our Commitment to Dermatology Practices</h4>
+      <ul class="icon-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Dermatopathology read by a board-certified dermatopathologist</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Special stains and IHC protocols independently validated before clinical use</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Direct communication with a small, named physician team</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>A streamlined experience from specimen submission to results</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECOND SECTION: SERVICES ============ -->
+<section class="section bg-cloud" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Specialized Services Designed Around Your Practice</h2>
+      <p class="lede" style="margin-top:var(--space-4);">Colorado Skin Pathology offers a full range of dermatopathology laboratory services designed to support physicians at every stage of the diagnostic process.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
+        <h3>Dermatopathology</h3>
+        <p>Microscopic evaluation of skin biopsy specimens across inflammatory skin diseases, benign and melanocytic lesions, and cutaneous malignancies — read by a board-certified dermatopathologist, not a generalist covering multiple organ systems.</p>
+        <a href="dermatopathology.html" class="service-link">Learn More <span class="arrow-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h3>Histology Laboratory Services</h3>
+        <p>Tissue processing, embedding, sectioning, and staining performed on validated Leica and Milestone platforms, producing consistent, diagnostic-quality slides case after case.</p>
+        <a href="histology.html" class="service-link">Explore Histology <span class="arrow-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4M15 3h4a2 2 0 0 1 2 2v4M9 21H5a2 2 0 0 1-2-2v-4M15 21h4a2 2 0 0 0 2-2v-4"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Immunohistochemistry (IHC)</h3>
+        <p>IHC and special stains run on the Leica Bond Max, with multiplex antibody capability for selected applications, to resolve challenging differential diagnoses when morphology alone is not sufficient.</p>
+        <a href="ihc-special-stains.html" class="service-link">Discover IHC <span class="arrow-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h8M8 14h5M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Consultations &amp; Second Opinions</h3>
+        <p>Dermatopathology consultation for complex or diagnostically ambiguous cases requiring additional evaluation and clinicopathologic correlation with the referring physician.</p>
+        <a href="consultations-second-opinions.html" class="service-link">Discover More <span class="arrow-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THIRD SECTION: FOCUSED ON MORE THAN A DIAGNOSIS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Focused on More Than a Diagnosis</h2>
+      <p class="lede" style="margin-top:var(--space-4);">Every pathology report represents a clinical decision. Colorado Skin Pathology approaches each case with specialized expertise, validated laboratory process, and open communication with the physician who ordered it.</p>
+    </div>
+
+    <div class="feature-block reveal">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <div class="feature-text">
+        <h4>Specialized Skin Pathology</h4>
+        <p>Our exclusive focus on dermatopathology allows us to concentrate on the unique diagnostic challenges associated with diseases of the skin, hair, and nails. No other organ system competes for bench time or attention.</p>
+      </div>
+    </div>
+
+    <!-- PHYSICIAN LEADERSHIP — both physicians shown, portrait-native frames -->
+    <div class="spotlight-row reveal">
+      <div class="physician-pair">
+        <figure class="physician-card">
+          <div class="physician-photo">
+            <img src="assets/HSillik-headshot.jpg" alt="Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology">
+          </div>
+          <figcaption>Dr. Hilary Sillik, MD</figcaption>
+        </figure>
+        <figure class="physician-card">
+          <div class="physician-photo">
+            <img src="assets/SSzabo-headshot.jpg" alt="Dr. Sarolta K. Szabo, MD, Laboratory Director at Colorado Skin Pathology">
+          </div>
+          <figcaption>Dr. Sarolta K. Szabo, MD</figcaption>
+        </figure>
+      </div>
+      <div class="spotlight-copy">
+        <!-- home.md's real subheading for this block is "Physician Leadership". The
+             previous revision demoted it to an eyebrow and promoted the paragraph's
+             CLOSING SENTENCE ("You know who is reading your slides.") into a
+             title-cased headline. Both undone: the doc heading is the h3, and the
+             sentence is back at the end of the paragraph body where home.md has it. -->
+        <h3>Physician Leadership</h3>
+        <p>Dr. Hilary Sillik, MD, is board-certified in dermatopathology and pathology, completed a Surgical Pathology Fellowship at MD Anderson Cancer Center, and was named one of <em>5280</em> Magazine's Top Doctors in Pathology. Dr. Sarolta K. Szabo, MD, our Laboratory Director, is a board-certified dermatologist and dermatologic surgeon. You know who is reading your slides.</p>
+      </div>
+    </div>
+
+    <div class="spotlight-row reverse stainer-row reveal">
+      <div class="spotlight-photo stainer-frame">
+        <img src="assets/Lab_Stainer_2019.jpg" alt="Leica Spectra Stainer, the first installed in Colorado, at Colorado Skin Pathology">
+      </div>
+      <div class="spotlight-copy">
+        <!-- home.md's real subheading for this block is "Advanced Laboratory Technology".
+             It had been demoted to an eyebrow to make room for a fabricated headline that
+             appeared in NO content doc. The invention is deleted and the doc heading is
+             restored to the h3. Do not reintroduce a headline that is not in home.md. -->
+        <h3>Advanced Laboratory Technology</h3>
+        <p>Colorado Skin Pathology installed Colorado's first Leica Spectra Stainer, which uses precision agitation technology to keep staining consistent from slide to slide. IHC runs on a Leica Bond Max platform. Every special stain and IHC antibody protocol is independently validated and verified before it is used on a clinical case.</p>
+      </div>
+    </div>
+
+    <div class="feature-block reveal">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M11 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM17.5 9.5a4 4 0 0 0 0-5M21 21v-2a4 4 0 0 0-2.5-3.7"/></svg></div>
+      <div class="feature-text">
+        <h4>Clinical Partnership</h4>
+        <p>We value open communication with referring providers and recognize that collaboration plays an important role in achieving meaningful diagnostic outcomes.</p>
+      </div>
+    </div>
+
+    <div class="feature-block reveal">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
+      <div class="feature-text">
+        <h4>Comprehensive Diagnostic Support</h4>
+        <p>Through dermatopathology, histology, immunohistochemistry, and consultation services, we provide integrated laboratory support for a wide range of dermatologic conditions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOURTH SECTION: PROVIDERS ============ -->
+<section class="section bg-cloud">
+  <div class="container">
+    <div class="section-head left reveal">
+      <h2>Supporting Healthcare Providers Across Colorado</h2>
+      <p class="lede" style="margin-top:var(--space-4);max-width:640px;">Colorado Skin Pathology partners with physicians and healthcare organizations throughout Colorado, providing specialized dermatopathology services tailored to the needs of modern clinical practice.</p>
+      <p style="font-weight:700;color:var(--color-ink);">We work with a wide range of healthcare providers, including:</p>
+    </div>
+    <div class="providers-grid reveal">
+      <div class="provider-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg><span>Dermatologists</span></div>
+      <div class="provider-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg><span>Mohs Surgeons</span></div>
+      <div class="provider-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg><span>Plastic Surgeons</span></div>
+      <div class="provider-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg><span>Family Medicine Physicians</span></div>
+      <div class="provider-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg><span>Internal Medicine Physicians</span></div>
+      <div class="provider-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg><span>Primary Care Providers</span></div>
+      <div class="provider-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg><span>General Surgeons</span></div>
+      <div class="provider-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg><span>Community Health Clinics</span></div>
+      <div class="provider-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg><span>Multi-Specialty Medical Practices</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta reveal">
+  <div class="container">
+    <h2>Take the Next Step with Colorado Skin Pathology</h2>
+    <p>Whether you're evaluating a new dermatopathology laboratory or looking to establish a trusted pathology partnership, our team is here to answer your questions and discuss how Colorado Skin Pathology can support your practice.</p>
+    <div class="hero-cta-row">
+      <a href="https://csp.ligolab.com:5001/LigoLabServer/connect/login" class="btn btn-gradient">Submit a Case</a>
+      <a href="tel:+13035587090" class="btn btn-ghost-light">Connect With Our Team</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-logo">
+        <img src="assets/CoSkinPath-Logo-White.png" alt="Colorado Skin Pathology">
+        <p>Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/CoSkinPath/" aria-label="Colorado Skin Pathology on Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://www.linkedin.com/company/colorado-skin-path" aria-label="Colorado Skin Pathology on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.3 8.75h3.4V21H3.3V8.75zM9.3 8.75h3.25v1.68h.05c.45-.86 1.56-1.77 3.2-1.77 3.42 0 4.05 2.25 4.05 5.18V21h-3.4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.3V8.75z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>206 W County Line Road, Suite 245<br>Highlands Ranch, CO 80129</p>
+        <p><a href="tel:+13035587090">Phone: 303.558.7090</a><br>
+        Fax: 303.997.2115<br>
+        <a href="mailto:lab@coskinpath.com">lab@coskinpath.com</a></p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <p class="footer-nav">
+          <a href="home.html" aria-current="page">Home</a>
+          <a href="about.html">About</a>
+          <span class="footer-nav-label">Services</span>
+          <a href="dermatopathology.html" class="footer-subnav">Dermatopathology</a>
+          <a href="histology.html" class="footer-subnav">Histology Laboratory Services</a>
+          <a href="ihc-special-stains.html" class="footer-subnav">Immunohistochemistry (IHC) &amp; Special Stains</a>
+          <a href="consultations-second-opinions.html" class="footer-subnav">Consultations &amp; Second Opinions</a>
+          <a href="contact.html">Contact</a>
+        </p>
+      </div>
+      <div>
+        <h4>Physicians</h4>
+        <p><a href="https://csp.ligolab.com:5001/LigoLabServer/connect/login" class="btn btn-theme btn-sm" style="margin-top:4px;">Physician Portal</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Colorado Skin Pathology. All rights reserved.</span>
+      <a href="#">Accessibility Statement</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // restrained, one-time scroll reveal — respects prefers-reduced-motion
+  var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var revealEls = document.querySelectorAll('.reveal');
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function(el){ el.classList.add('in-view'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+</script>
+<script>
+  /* Services disclosure dropdown — hover + click/focus + full keyboard support.
+
+     NOT a role="menu" widget: it is a DISCLOSURE over ordinary nav links, so Tab walks
+     the links naturally (per WAI-ARIA disclosure-navigation pattern) and Up/Down are
+     layered on top.
+
+     The "pinned" flag exists to fix a real hover/click collision: on a hover-capable
+     pointer, moving onto the trigger already OPENS the menu — so a plain click-toggle
+     would immediately slam it SHUT (the mouse is, by definition, hovering when it
+     clicks). Instead: hover opens it transiently; a click PINS it open; a second click
+     unpins and closes. Keyboard (no hover) opens pinned straight away.
+     Hover is gated on a hover-capable, fine pointer so touch devices never phantom-open. */
+  (function () {
+    var wrap = document.querySelector('.main-nav .has-submenu');
+    if (!wrap) return;
+    var btn   = wrap.querySelector('.nav-disclosure');
+    var menu  = wrap.querySelector('.nav-submenu');
+    var items = Array.prototype.slice.call(menu.querySelectorAll('a'));
+    var pinned = false;
+    var hoverTimer;
+
+    function isOpen(){ return btn.getAttribute('aria-expanded') === 'true'; }
+    function open(){ wrap.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+    function close(){ pinned = false; wrap.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+    function closeAndFocus(){ close(); btn.focus(); }
+    function focusItem(i){ if (items.length) items[(i + items.length) % items.length].focus(); }
+
+    /* click / tap / Enter / Space all land here (it is a real <button>) */
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (pinned) { close(); }
+      else { pinned = true; open(); }
+    });
+
+    btn.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown')      { e.preventDefault(); pinned = true; open(); focusItem(0); }
+      else if (e.key === 'ArrowUp')   { e.preventDefault(); pinned = true; open(); focusItem(items.length - 1); }
+      else if (e.key === 'Escape' && isOpen()) { e.preventDefault(); close(); }
+    });
+
+    menu.addEventListener('keydown', function (e) {
+      var i = items.indexOf(document.activeElement);
+      if (e.key === 'Escape')         { e.preventDefault(); closeAndFocus(); }
+      else if (e.key === 'ArrowDown') { e.preventDefault(); focusItem(i + 1); }
+      else if (e.key === 'ArrowUp')   { e.preventDefault(); focusItem(i - 1); }
+      else if (e.key === 'Home')      { e.preventDefault(); focusItem(0); }
+      else if (e.key === 'End')       { e.preventDefault(); focusItem(items.length - 1); }
+    });
+
+    /* pointer: hover opens (transiently); leaving closes unless pinned or focus is inside */
+    if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      wrap.addEventListener('mouseenter', function () { clearTimeout(hoverTimer); open(); });
+      wrap.addEventListener('mouseleave', function () {
+        clearTimeout(hoverTimer);
+        hoverTimer = setTimeout(function () {
+          if (!pinned && !wrap.contains(document.activeElement)) close();
+        }, 150);
+      });
+    }
+
+    /* keyboard: tabbing out of the whole group closes it */
+    wrap.addEventListener('focusout', function (e) {
+      if (!wrap.contains(e.relatedTarget)) close();
+    });
+
+    /* click anywhere outside closes it */
+    document.addEventListener('click', function (e) {
+      if (!wrap.contains(e.target)) close();
+    });
+
+    /* ESC from anywhere closes it and returns focus to the trigger */
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && isOpen() && !wrap.contains(document.activeElement)) close();
+    });
+  })();
+</script>
+</body>
+</html>

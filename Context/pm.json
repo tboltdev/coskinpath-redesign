@@ -1,0 +1,8 @@
+{
+  "boardId": 523,
+  "lists": {
+    "todo": 121,
+    "doing": 122,
+    "done": 123
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "url": "https://www.coskinpath.com/",
+  "slug": "home",
+  "title": "Colorado Skin Pathology – Dermatologic Skin Pathology Laboratory in Colorado",
+  "metaDescription": null,
+  "canonical": "https://www.coskinpath.com/",
+  "og": [],
+  "h1": null,
+  "h1Note": "No <h1> element present on rendered DOM. Hero headline is rendered as a <p> via the slider widget: 'Higher Level of Quality, Higher Level of Trust'.",
+  "headings": [
+    { "tag": "h3", "text": "Login" },
+    { "tag": "h3", "text": "Reset Password" },
+    { "tag": "h3", "text": "Register" }
+  ],
+  "headingsNote": "These h3s belong to the site-wide Login/Register modal, present on every page (not page-specific content).",
+  "hero": {
+    "headline": "Higher Level of Quality, Higher Level of Trust",
+    "cta": { "label": "Physician Portal", "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login" }
+  },
+  "paragraphs": [
+    "Higher Level of Quality, Higher Level of Trust",
+    "Colorado Skin Pathology © 2026 All Rights Reserved.",
+    "Lost Your Password?"
+  ],
+  "listItems": [
+    "Home", "About us", "Our Services", "Contact",
+    "Home", "About Us", "Our Services", "Contact",
+    "Login Form", "Register Form"
+  ],
+  "navLinks": [
+    { "text": "Home", "href": "https://www.coskinpath.com/" },
+    { "text": "About us", "href": "https://www.coskinpath.com/about-us/" },
+    { "text": "Our Services", "href": "https://www.coskinpath.com/our-services/" },
+    { "text": "Contact", "href": "https://www.coskinpath.com/contact-lab/" }
+  ],
+  "links": [
+    { "text": "Home", "href": "https://www.coskinpath.com/" },
+    { "text": "About us", "href": "https://www.coskinpath.com/about-us/" },
+    { "text": "Our Services", "href": "https://www.coskinpath.com/our-services/" },
+    { "text": "Contact", "href": "https://www.coskinpath.com/contact-lab/" },
+    { "text": "Physician Portal", "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login" },
+    { "text": "Login Form", "href": "https://www.coskinpath.com/#tab-login-form" },
+    { "text": "Register Form", "href": "https://www.coskinpath.com/#tab-register-form" },
+    { "text": "Lost Your Password?", "href": "https://www.coskinpath.com/#apus_forgot_password_form" },
+    { "text": "Back To Login", "href": "https://www.coskinpath.com/#apus_login_form" }
+  ],
+  "buttons": [
+    { "text": "Register", "href": null }
+  ],
+  "forms": {
+    "note": "Site-wide Login/Register/Lost-password modal forms (not page content).",
+    "loginForm": { "action": "https://www.coskinpath.com/", "fields": ["Username Or Email", "Password", "Remember Me"] },
+    "lostPasswordForm": { "action": "https://www.coskinpath.com/wp-login.php?action=lostpassword", "fields": ["Username or E-mail"] },
+    "registerForm": { "action": null, "fields": ["Username", "Email", "Password", "Confirm Password"] }
+  },
+  "images": [
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/03/CoSkinPath-Logo.png", "alt": "Colorado Skin Pathology" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/05/CAP_Cert_Large_MICROSOFT_Color-200x100xc.png", "alt": "" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/04/CoSkinPath-Logo-White.png", "alt": "Image" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/05/forensic-science-technician-analyzing-evidence-JX7VE48-1-1.jpg", "alt": "" }
+  ],
+  "backgroundImages": [],
+  "logo": "https://www.coskinpath.com/wp-content/uploads/2020/03/CoSkinPath-Logo.png",
+  "tokens": {
+    "body": { "fontFamily": "Raleway", "fontSize": "16px", "fontWeight": "500", "lineHeight": "28.8px", "color": "rgb(66, 66, 66)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "h1": null,
+    "h2": null,
+    "h3": { "fontFamily": "Raleway, sans-serif", "fontSize": "28px", "fontWeight": "800", "lineHeight": "42px", "color": "rgb(0, 0, 0)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "nav": { "fontFamily": "Lato, sans-serif", "fontSize": "12px", "fontWeight": "700", "lineHeight": "28px", "color": "rgb(34, 34, 34)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "11px 15px" },
+    "button": { "fontFamily": "Raleway, sans-serif", "fontSize": "12px", "fontWeight": "700", "lineHeight": "21.6px", "color": "rgb(255, 255, 255)", "background": "rgb(246, 91, 71)", "borderRadius": "100px", "padding": "8px 15px" },
+    "link": { "fontFamily": "Lato, sans-serif", "fontSize": "12px", "fontWeight": "700", "lineHeight": "28px", "color": "rgb(34, 34, 34)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "11px 15px" },
+    "pageBackground": "rgba(0, 0, 0, 0)",
+    "containerMaxWidth": "100%"
+  }
+}

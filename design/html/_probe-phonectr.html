@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body{font-family:monospace;font-size:13px;white-space:pre;padding:12px;background:#fff;color:#000;line-height:1.5;}
+  .fail{color:#c00;font-weight:bold;}
+  .pass{color:#0a0;}
+  iframe{position:absolute;left:-99999px;top:0;border:0;}
+</style>
+</head>
+<body>
+<div id="out">Loading…</div>
+<script>
+const params = new URLSearchParams(location.search);
+const W = parseInt(params.get('w') || '360', 10);
+const pages = ["home.html","about.html","dermatopathology.html","histology.html","ihc-special-stains.html","consultations-second-opinions.html","contact.html"];
+
+function loadFrame(page, width){
+  return new Promise((resolve) => {
+    const f = document.createElement('iframe');
+    f.style.width = width + 'px';
+    f.style.height = '900px';
+    f.src = page;
+    f.onload = () => {
+      // remove the iframe's own vertical scrollbar so clientWidth == the true
+      // simulated viewport width (mobile browsers use overlay scrollbars that
+      // don't consume layout width; a desktop iframe's classic scrollbar would).
+      try { f.contentDocument.documentElement.style.overflowY = 'hidden'; } catch(e){}
+      void f.contentDocument.documentElement.offsetHeight; // force reflow
+      requestAnimationFrame(() => requestAnimationFrame(() => resolve(f)));
+    };
+    document.body.appendChild(f);
+  });
+}
+
+async function run(){
+  const lines = [];
+  lines.push(`=== viewport width ${W}px ===`);
+  for (const page of pages){
+    const f = await loadFrame(page, W);
+    const doc = f.contentDocument;
+    const win = f.contentWindow;
+    const tel = doc.querySelector('.utility-bar a[href^="tel:"]');
+    const utilBar = doc.querySelector('.utility-bar');
+    const utilRight = doc.querySelector('.utility-bar .utility-right');
+    const addrSpan = doc.querySelector('.utility-bar .utility-left span');
+    const logo = doc.querySelector('.logo');
+    const html = doc.documentElement;
+
+    const telRect = tel ? tel.getBoundingClientRect() : null;
+    const barRect = utilBar ? utilBar.getBoundingClientRect() : null;
+    const logoRect = logo ? logo.getBoundingClientRect() : null;
+    const telHref = tel ? tel.getAttribute('href') : 'MISSING';
+    const utilRightDisplay = utilRight ? win.getComputedStyle(utilRight).display : 'MISSING';
+    const addrDisplay = addrSpan ? win.getComputedStyle(addrSpan).display : 'MISSING';
+    const scrollW = html.scrollWidth;
+    const clientW = html.clientWidth;
+    const overflow = scrollW > clientW + 1; // 1px tolerance
+
+    const vpCenter = clientW / 2; // true rendered viewport width, not the requested W
+    const telCenter = telRect ? (telRect.left + telRect.width/2) : null;
+    const delta = telCenter !== null ? (telCenter - vpCenter) : null;
+
+    const logoRatio = logoRect && logoRect.height ? (logoRect.width / logoRect.height) : null;
+    const ratioOk = logoRatio !== null && Math.abs(logoRatio - 2.943) < 0.05;
+
+    lines.push(`-- ${page}`);
+    lines.push(`   tel href: ${telHref}`);
+    lines.push(`   bar height: ${barRect ? barRect.height.toFixed(1) : 'MISSING'}px`);
+    lines.push(`   utility-right display: ${utilRightDisplay} | address span display: ${addrDisplay}`);
+    if (telCenter !== null){
+      lines.push(`   requested-w:${W} client-w:${clientW} | tel center-x: ${telCenter.toFixed(1)} | viewport center-x: ${vpCenter.toFixed(1)} | delta: ${delta.toFixed(1)}px  ${Math.abs(delta) <= 2 ? '[CENTERED]' : '[OFF-CENTER]'}`);
+    } else {
+      lines.push('   tel link: MISSING');
+    }
+    lines.push(`   scrollWidth ${scrollW} vs clientWidth ${clientW}  ${overflow ? '[OVERFLOW]' : '[OK]'}`);
+    lines.push(`   logo w:${logoRect?logoRect.width.toFixed(1):'?'} h:${logoRect?logoRect.height.toFixed(1):'?'} ratio:${logoRatio?logoRatio.toFixed(3):'?'}  ${ratioOk ? '[RATIO OK]' : '[RATIO BAD]'}`);
+    f.remove();
+  }
+  document.getElementById('out').textContent = lines.join('\n');
+}
+run();
+</script>
+</body>
+</html>

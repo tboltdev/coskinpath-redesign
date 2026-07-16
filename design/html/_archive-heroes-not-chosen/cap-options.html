@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAP Treatment Options Board — Colorado Skin Pathology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800;900&family=Lato:wght@400;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* ---- approved v4 client tokens ---- */
+    --color-wine:#741B47;
+    --color-mauve:#A64D79;
+    --color-blush:#C17BA0;
+    --color-brick:#7D1417;
+    --color-maroon-ink:#63001B;
+    --color-ink:#212121;
+    --color-slate:#424242;
+    --color-black:#000000;
+    --color-white:#FFFFFF;
+    --color-near-black-maroon:#0A0000;
+    /* ---- derived neutrals ---- */
+    --color-blush-mist:#FBF3F6;
+    --color-hairline:#EAD9E1;
+    --color-cloud:#F7F5F6;
+    /* ---- type ---- */
+    --font-display:'Raleway',sans-serif;
+    --font-nav:'Lato',sans-serif;
+    --font-body:'Roboto',sans-serif;
+    /* ---- spacing ---- */
+    --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;
+    --space-8:32px;--space-12:48px;--space-16:64px;--space-24:96px;--space-32:128px;
+    /* ---- radius ---- */
+    --radius-sm:8px;--radius-md:16px;--radius-lg:32px;--radius-pill:999px;
+    /* ---- elevation ---- */
+    --shadow-1:0 1px 3px rgba(10,0,0,.06);
+    --shadow-2:0 4px 6px rgba(10,0,0,.08);
+    --shadow-3:0 10px 20px rgba(116,27,71,.10);
+    --shadow-4:0 20px 48px rgba(116,27,71,.16);
+    /* ---- motion ---- */
+    --transition-base:200ms ease;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0;font-family:var(--font-body);color:var(--color-ink);
+    background:var(--color-cloud);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  ul{margin:0;padding:0;list-style:none;}
+  h1,h2,h3,h4{font-family:var(--font-display);margin:0;color:var(--color-maroon-ink);}
+
+  .board{max-width:1440px;margin:0 auto;padding:var(--space-12) var(--space-8) var(--space-24);}
+
+  /* ================= BOARD HEADER ================= */
+  .board-head{
+    background:var(--color-white);border:1px solid var(--color-hairline);border-radius:var(--radius-md);
+    padding:var(--space-12);box-shadow:var(--shadow-2);margin-bottom:var(--space-12);
+    border-top:5px solid var(--color-wine);
+  }
+  .board-kicker{
+    font-family:var(--font-nav);font-weight:900;font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--color-wine);display:block;margin-bottom:var(--space-3);
+  }
+  .board-head h1{font-size:40px;line-height:1.12;font-weight:800;margin-bottom:var(--space-6);}
+  .board-head p{margin:0 0 var(--space-4);color:var(--color-slate);max-width:900px;}
+  .audit-callout{
+    background:var(--color-blush-mist);border-left:4px solid var(--color-mauve);border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+    padding:var(--space-6) var(--space-8);margin:var(--space-8) 0;
+  }
+  .audit-callout h4{
+    font-family:var(--font-nav);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--color-wine);
+    margin-bottom:var(--space-3);font-weight:900;
+  }
+  .audit-callout p{margin:0 0 var(--space-2);color:var(--color-ink);}
+  .audit-callout p:last-child{margin:0;}
+  .count-row{display:flex;gap:var(--space-8);margin:var(--space-6) 0 0;flex-wrap:wrap;}
+  .count-card{
+    background:var(--color-white);border:1px solid var(--color-hairline);border-radius:var(--radius-sm);
+    padding:var(--space-4) var(--space-6);min-width:190px;
+  }
+  .count-card .n{font-family:var(--font-display);font-weight:800;font-size:34px;line-height:1;color:var(--color-wine);}
+  .count-card .l{font-family:var(--font-nav);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--color-slate);margin-top:6px;}
+  .rec-box{
+    background:var(--color-maroon-ink);color:var(--color-white);border-radius:var(--radius-sm);
+    padding:var(--space-6) var(--space-8);margin-top:var(--space-8);
+  }
+  .rec-box h4{color:var(--color-white);font-family:var(--font-nav);font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--space-3);font-weight:900;}
+  .rec-box p{margin:0 0 var(--space-2);color:rgba(255,255,255,.9);}
+  .rec-box p:last-child{margin:0;}
+  .rec-box strong{color:var(--color-blush);}
+  .how-to{
+    margin-top:var(--space-8);padding-top:var(--space-6);border-top:1px solid var(--color-hairline);
+    font-family:var(--font-nav);font-weight:700;font-size:15px;color:var(--color-wine);
+  }
+
+  /* ================= BLOCK SHELL ================= */
+  .block{
+    background:var(--color-white);border:1px solid var(--color-hairline);border-radius:var(--radius-md);
+    box-shadow:var(--shadow-1);margin-bottom:var(--space-16);overflow:hidden;
+  }
+  .block-head{padding:var(--space-8) var(--space-12);border-bottom:1px solid var(--color-hairline);background:var(--color-white);}
+  .block-head .tag{
+    display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;
+    background:var(--color-wine);color:var(--color-white);font-family:var(--font-display);font-weight:800;font-size:16px;
+    margin-right:var(--space-4);vertical-align:middle;
+  }
+  .block-head h2{display:inline;font-size:26px;font-weight:700;vertical-align:middle;}
+  .block-head .sub{margin:var(--space-3) 0 0;color:var(--color-slate);font-size:15px;max-width:980px;}
+  .block-head .verdict{
+    display:inline-block;margin-top:var(--space-3);font-family:var(--font-nav);font-weight:900;font-size:11px;
+    letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:var(--radius-pill);
+  }
+  .verdict.free{background:var(--color-blush-mist);color:var(--color-wine);border:1px solid var(--color-hairline);}
+  .verdict.suspect{background:var(--color-wine);color:var(--color-white);}
+  .verdict.locked{background:var(--color-near-black-maroon);color:var(--color-white);}
+
+  .block-body{padding:var(--space-12);}
+  .block-body.flush{padding:var(--space-12) 0;}
+
+  /* option scaffolding */
+  .opt{margin-bottom:var(--space-12);}
+  .opt:last-child{margin-bottom:0;}
+  .opt-label{
+    display:flex;align-items:baseline;gap:var(--space-4);margin-bottom:var(--space-4);
+    padding:0 0 var(--space-3);border-bottom:1px dashed var(--color-hairline);
+  }
+  .block-body.flush .opt-label{padding-left:var(--space-12);padding-right:var(--space-12);margin-left:0;}
+  .pill{
+    font-family:var(--font-nav);font-weight:900;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+    padding:6px 14px;border-radius:var(--radius-pill);flex:none;
+  }
+  .pill.current{background:var(--color-near-black-maroon);color:var(--color-white);}
+  .pill.option{background:var(--color-white);color:var(--color-wine);border:1.5px solid var(--color-wine);}
+  .pill.remove{background:var(--color-brick);color:var(--color-white);}
+  .pill.locked{background:var(--color-wine);color:var(--color-white);}
+  .rationale{font-family:var(--font-nav);font-weight:700;font-size:14px;color:var(--color-slate);}
+  .rationale em{font-style:normal;color:var(--color-wine);}
+
+  .stage{
+    border:1px solid var(--color-hairline);border-radius:var(--radius-sm);overflow:hidden;background:var(--color-white);
+  }
+  .stage.bleed{border-left:none;border-right:none;border-radius:0;}
+
+  /* ================= DEMO: HERO COPY PANEL (block a) ================= */
+  .demo-hero{background:var(--color-white);padding:var(--space-8);}
+  .demo-hero-copy{
+    background:var(--color-blush-mist);border-radius:var(--radius-lg);padding:var(--space-12);max-width:660px;
+  }
+  .eyebrow{
+    font-family:var(--font-nav);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--color-wine);display:inline-flex;align-items:center;gap:var(--space-2);margin-bottom:var(--space-4);
+  }
+  .eyebrow::before{content:"";width:20px;height:2px;background:var(--color-wine);display:inline-block;}
+  .demo-hero-copy h3{font-size:34px;line-height:1.1;font-weight:800;margin-bottom:var(--space-4);}
+  .demo-hero-copy .lede{font-size:16px;line-height:1.6;color:var(--color-slate);margin:0 0 var(--space-6);}
+  .accent-underline{position:relative;}
+  .accent-underline::after{
+    content:"";position:absolute;left:0;right:0;bottom:2px;height:4px;background:var(--color-wine);
+    border-radius:2px;z-index:-1;opacity:.28;
+  }
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);
+    font-family:var(--font-nav);font-weight:700;font-size:13px;letter-spacing:.02em;
+    padding:13px 24px;border-radius:var(--radius-pill);border:1px solid transparent;text-decoration:none;
+    transition:color var(--transition-base),background var(--transition-base),transform var(--transition-base),box-shadow var(--transition-base);
+    box-shadow:var(--shadow-1);
+  }
+  .btn-gradient{background:linear-gradient(#A64D79,#C17BA0);color:var(--color-white);}
+  .btn-gradient:hover{color:var(--color-brick);box-shadow:var(--shadow-3);transform:translateY(-2px);}
+  .btn-outline{background:transparent;border-color:var(--color-wine);color:var(--color-wine);box-shadow:none;margin-left:var(--space-3);}
+  .btn-outline:hover{background:var(--color-wine);color:var(--color-white);}
+  .ghost-slot{
+    display:block;height:0;
+  }
+
+  /* ================= DEMO: HERO VISUAL + CHIPS (block b) ================= */
+  .demo-visual-wrap{background:var(--color-white);padding:var(--space-12) var(--space-16);}
+  .demo-visual{position:relative;max-width:640px;margin:0 auto;}
+  .demo-blob{
+    position:absolute;inset:-18px -18px 18px -18px;border-radius:var(--radius-lg);
+    background:radial-gradient(circle at 30% 20%, var(--color-blush) 0%, var(--color-mauve) 45%, var(--color-wine) 100%);
+    opacity:.9;
+  }
+  .demo-photo{
+    position:relative;border-radius:var(--radius-lg) 0 var(--radius-lg) var(--radius-lg);overflow:hidden;
+    box-shadow:var(--shadow-4);clip-path:polygon(0% 0%, 88% 0%, 100% 12%, 100% 100%, 0% 100%);
+    margin-left:60px;
+  }
+  .demo-photo img{width:100%;height:300px;object-fit:cover;filter:saturate(.92) contrast(1.03);}
+  .demo-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(116,27,71,0) 40%, rgba(10,0,0,.45) 100%);}
+  .chip{
+    position:absolute;background:var(--color-white);border-radius:var(--radius-pill);
+    padding:9px 16px 9px 11px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-3);
+    font-family:var(--font-nav);font-weight:700;font-size:12px;color:var(--color-ink);z-index:3;white-space:nowrap;
+  }
+  .chip svg{width:16px;height:16px;flex:none;color:var(--color-wine);background:var(--color-blush-mist);border-radius:50%;padding:3px;box-sizing:border-box;}
+  .chip-1{top:6%;left:0;}
+  .chip-2{top:46%;right:-24px;}
+  .chip-3{bottom:8%;left:34px;}
+  .chip.flag{outline:2px dashed var(--color-brick);outline-offset:3px;}
+
+  /* ================= DEMO: TRUST BANDS (block c) ================= */
+  .band-context{padding:var(--space-8) var(--space-12);background:var(--color-white);color:var(--color-slate);
+    font-family:var(--font-nav);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:center;opacity:.5;}
+  .band-inner{max-width:1376px;margin:0 auto;padding:0 var(--space-6);
+    display:flex;align-items:center;justify-content:space-between;gap:var(--space-6);flex-wrap:nowrap;}
+  .trust-items{display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap;
+    font-family:var(--font-nav);font-weight:700;font-size:13px;letter-spacing:.02em;}
+  .trust-items .dot{width:4px;height:4px;border-radius:50%;display:inline-block;}
+  .trust-tagline{font-family:var(--font-display);font-style:italic;font-weight:700;font-size:16px;flex:none;}
+  .cap-badge img{width:auto;}
+
+  /* c — CURRENT: cold black band */
+  .band-black{background:var(--color-near-black-maroon);color:var(--color-white);padding:var(--space-8) 0;}
+  .band-black .trust-items .dot{background:var(--color-blush);}
+  .band-black .trust-tagline{color:var(--color-blush);}
+  .band-black .cap-badge img{height:52px;filter:brightness(0) invert(1);}
+
+  /* c1 — blush-mist band */
+  .band-mist{background:var(--color-blush-mist);color:var(--color-wine);padding:var(--space-8) 0;
+    border-top:1px solid var(--color-hairline);border-bottom:1px solid var(--color-hairline);}
+  .band-mist .trust-items{color:var(--color-wine);}
+  .band-mist .trust-items .dot{background:var(--color-mauve);}
+  .band-mist .trust-tagline{color:var(--color-brick);}
+  .band-mist .cap-badge img{height:40px;filter:none;}
+
+  /* c2 — white hairline credential line */
+  .band-white{background:var(--color-white);padding:var(--space-8) 0;
+    border-top:1px solid var(--color-hairline);border-bottom:1px solid var(--color-hairline);}
+  .band-white .band-inner{justify-content:center;gap:var(--space-6);flex-wrap:wrap;}
+  .band-white .trust-items{color:var(--color-slate);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;gap:var(--space-3);}
+  .band-white .trust-items .dot{background:var(--color-blush);}
+  .band-white .trust-tagline{color:var(--color-wine);font-size:15px;}
+  .band-white .cap-badge img{height:30px;filter:none;opacity:.95;}
+  .band-white .vrule{width:1px;height:26px;background:var(--color-hairline);display:inline-block;}
+
+  /* c3 — wine band */
+  .band-wine{background:var(--color-wine);color:var(--color-white);padding:var(--space-8) 0;}
+  .band-wine .trust-items .dot{background:var(--color-blush);}
+  .band-wine .trust-tagline{color:#F3D9E4;}
+  .band-wine .cap-badge img{height:48px;filter:brightness(0) invert(1);}
+
+  /* c4 — no band: dissolved credential rail inside the hero panel */
+  .band-none-stage{background:var(--color-white);padding:var(--space-8);}
+  .rail-panel{
+    background:var(--color-blush-mist);border-radius:var(--radius-lg);padding:var(--space-12);
+  }
+  .rail-panel h3{font-size:30px;line-height:1.12;font-weight:800;margin-bottom:var(--space-4);}
+  .rail-panel .lede{font-size:15px;color:var(--color-slate);margin:0 0 var(--space-8);max-width:640px;}
+  .cred-rail{
+    display:flex;align-items:center;gap:var(--space-4);flex-wrap:wrap;
+    padding-top:var(--space-6);border-top:1px solid var(--color-hairline);
+  }
+  .cred-rail .cap-badge img{height:30px;filter:none;}
+  .cred-rail .trust-items{color:var(--color-slate);font-size:12px;letter-spacing:.08em;text-transform:uppercase;gap:var(--space-3);}
+  .cred-rail .trust-items .dot{background:var(--color-blush);}
+  .cred-rail .trust-tagline{color:var(--color-wine);font-size:15px;margin-left:auto;}
+
+  /* ================= BLOCK D — LOCKED ================= */
+  .locked-stage{
+    background:var(--color-blush-mist);border:1px solid var(--color-hairline);border-left:5px solid var(--color-wine);
+    border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:var(--space-12);
+  }
+  .locked-stage p.lede{font-size:19px;line-height:1.65;color:var(--color-ink);margin:0;max-width:900px;}
+  mark.lock{background:rgba(193,123,160,.32);color:var(--color-maroon-ink);font-weight:700;padding:2px 4px;border-radius:3px;}
+  .locked-note{
+    margin-top:var(--space-8);padding-top:var(--space-6);border-top:1px solid var(--color-hairline);
+    display:flex;gap:var(--space-4);align-items:flex-start;
+  }
+  .locked-note svg{width:22px;height:22px;color:var(--color-wine);flex:none;margin-top:3px;}
+  .locked-note p{margin:0;font-size:15px;color:var(--color-slate);}
+  .locked-note strong{color:var(--color-wine);}
+
+  .src{
+    font-family:var(--font-nav);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--color-mauve);margin-top:var(--space-3);
+  }
+  .block-body.flush .src{padding:0 var(--space-12);}
+</style>
+</head>
+<body>
+<div class="board">
+
+  <!-- ================= BOARD HEADER ================= -->
+  <div class="board-head">
+    <span class="board-kicker">Colorado Skin Pathology &middot; Homepage v4 &middot; Decision Board</span>
+    <h1>The four CAP treatments &mdash; pick what goes.</h1>
+    <p>You said <em>&ldquo;the CAP accredited I don&rsquo;t like.&rdquo;</em> There are <strong>four separate CAP treatments</strong> on the v4 homepage and we don&rsquo;t want to guess which one you mean. Every option below is rendered live, so you can look at the real thing instead of a description.</p>
+
+    <div class="audit-callout">
+      <h4>Audit finding</h4>
+      <p><strong>Your own content document says &ldquo;CAP&rdquo; twice.</strong> The v4 page says it four times visibly &mdash; plus the CAP certification logo. CAP is being shouted louder than you wrote it. That&rsquo;s a design decision we made, not something your copy asked for, so it is entirely ours to undo.</p>
+      <div class="count-row">
+        <div class="count-card"><div class="n">2&times;</div><div class="l">In your doc</div></div>
+        <div class="count-card"><div class="n">4&times;</div><div class="l">On the v4 page</div></div>
+        <div class="count-card"><div class="n">1&times;</div><div class="l">Truly locked (client copy)</div></div>
+      </div>
+    </div>
+
+    <div class="rec-box">
+      <h4>Our recommendation, if you just want the short answer</h4>
+      <p><strong>(c) &mdash; the black trust bar &mdash; is the prime suspect.</strong> It is the coldest element left on an otherwise warm white-and-wine page, it carries the CAP logo inverted to stark white, and it is the one place v4 still looks like the v2 you already rejected. Our pick is <strong>C&nbsp;&mdash;&nbsp;Option 1</strong> (warm blush band, CAP logo in full colour) or <strong>C&nbsp;&mdash;&nbsp;Option 2</strong> (quiet white credential line) if you want maximum restraint.</p>
+      <p>Pair that with <strong>A&nbsp;&mdash;&nbsp;Option 1</strong> (drop the hero eyebrow) and <strong>B&nbsp;&mdash;&nbsp;Option 2</strong> (drop the floating CAP chip) and the page says CAP exactly as many times as your document does: twice.</p>
+    </div>
+
+    <div class="how-to">How to reply: just name the letter and the option number &mdash; e.g. &ldquo;A1, B2, C1.&rdquo; Nothing else needed.</div>
+  </div>
+
+  <!-- ================= BLOCK A ================= -->
+  <div class="block" id="a">
+    <div class="block-head">
+      <span class="tag">a</span><h2>The hero eyebrow</h2>
+      <p class="sub">The small uppercase line sitting above the headline: <strong>&ldquo;CAP-Accredited Dermatopathology Laboratory.&rdquo;</strong> This string does <strong>not</strong> appear anywhere in your content document &mdash; we composed it. Zero content risk in removing it.</p>
+      <span class="verdict free">Designer-composed &middot; freely removable</span>
+    </div>
+    <div class="block-body">
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill current">Current</span>
+          <span class="rationale">CAP mention #1 of 4. Announces CAP before the headline has even landed.</span>
+        </div>
+        <div class="stage demo-hero">
+          <div class="demo-hero-copy">
+            <span class="eyebrow">CAP-Accredited Dermatopathology Laboratory</span>
+            <h3>Trusted Dermatopathology Laboratory for <span class="accent-underline">Diagnostic Confidence</span></h3>
+            <p class="lede">Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch&hellip;</p>
+            <a href="#" class="btn btn-gradient">Submit a Case (Physician Portal)</a><a href="#" class="btn btn-outline">Speak With a Pathologist</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill remove">Option 1 &middot; Remove it entirely</span>
+          <span class="rationale">The headline lands first, unannounced. <em>Nischinto&rsquo;s hero has no credential line at all &mdash; it just states the claim.</em></span>
+        </div>
+        <div class="stage demo-hero">
+          <div class="demo-hero-copy">
+            <h3>Trusted Dermatopathology Laboratory for <span class="accent-underline">Diagnostic Confidence</span></h3>
+            <p class="lede">Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch&hellip;</p>
+            <a href="#" class="btn btn-gradient">Submit a Case (Physician Portal)</a><a href="#" class="btn btn-outline">Speak With a Pathologist</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill option">Option 2 &middot; Factual locator</span>
+          <span class="rationale">Keeps the eyebrow&rsquo;s visual role, drops the CAP shout. Pure NAP fact, no new claim. <em>This is what home-hero-a already uses.</em></span>
+        </div>
+        <div class="stage demo-hero">
+          <div class="demo-hero-copy">
+            <span class="eyebrow">Dermatopathology Laboratory &middot; Highlands Ranch, CO</span>
+            <h3>Trusted Dermatopathology Laboratory for <span class="accent-underline">Diagnostic Confidence</span></h3>
+            <p class="lede">Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch&hellip;</p>
+            <a href="#" class="btn btn-gradient">Submit a Case (Physician Portal)</a><a href="#" class="btn btn-outline">Speak With a Pathologist</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill option">Option 3 &middot; Lead with independence</span>
+          <span class="rationale">Same words as your lede, minus &ldquo;CAP-accredited.&rdquo; Independence is the differentiator; accreditation is table stakes.</span>
+        </div>
+        <div class="stage demo-hero">
+          <div class="demo-hero-copy">
+            <span class="eyebrow">Independent Dermatopathology Laboratory</span>
+            <h3>Trusted Dermatopathology Laboratory for <span class="accent-underline">Diagnostic Confidence</span></h3>
+            <p class="lede">Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch&hellip;</p>
+            <a href="#" class="btn btn-gradient">Submit a Case (Physician Portal)</a><a href="#" class="btn btn-outline">Speak With a Pathologist</a>
+          </div>
+        </div>
+        <p class="src">Source: home.md line 14 &mdash; &ldquo;an independent, CAP-accredited dermatopathology laboratory&rdquo;</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= BLOCK B ================= -->
+  <div class="block" id="b">
+    <div class="block-head">
+      <span class="tag">b</span><h2>The floating &ldquo;CAP-Accredited&rdquo; pill over the hero photo</h2>
+      <p class="sub">Three floating chips sit on the hero photo. The first one says <strong>&ldquo;CAP-Accredited.&rdquo;</strong> Those phrases belong to the <em>trust bar</em> in your document &mdash; we relocated and duplicated them up into the hero. Freely removable.</p>
+      <span class="verdict free">Duplicated from the trust bar &middot; freely removable</span>
+    </div>
+    <div class="block-body">
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill current">Current</span>
+          <span class="rationale">CAP mention #2 of 4 (dashed outline). The same phrase then repeats in the trust bar 400px below.</span>
+        </div>
+        <div class="stage demo-visual-wrap">
+          <div class="demo-visual">
+            <div class="demo-blob"></div>
+            <div class="demo-photo"><img src="assets/Lab_Stainer_2019.jpg" alt="Leica Spectra Stainer at Colorado Skin Pathology"></div>
+            <div class="chip chip-1 flag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>CAP-Accredited</div>
+            <div class="chip chip-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Board-Certified</div>
+            <div class="chip chip-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>First Leica Spectra Stainer in CO</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill remove">Option 1 &middot; Remove all three chips</span>
+          <span class="rationale">The photograph carries itself. Every one of these phrases still appears, verbatim, in the trust bar below.</span>
+        </div>
+        <div class="stage demo-visual-wrap">
+          <div class="demo-visual">
+            <div class="demo-blob"></div>
+            <div class="demo-photo"><img src="assets/Lab_Stainer_2019.jpg" alt="Leica Spectra Stainer at Colorado Skin Pathology"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill option">Option 2 &middot; Drop the CAP chip only</span>
+          <span class="rationale">Keeps the floating-chip device from the reference template, kills the duplicate CAP shout.</span>
+        </div>
+        <div class="stage demo-visual-wrap">
+          <div class="demo-visual">
+            <div class="demo-blob"></div>
+            <div class="demo-photo"><img src="assets/Lab_Stainer_2019.jpg" alt="Leica Spectra Stainer at Colorado Skin Pathology"></div>
+            <div class="chip chip-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Board-Certified</div>
+            <div class="chip chip-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>First Leica Spectra Stainer in CO</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill option">Option 3 &middot; One chip only &mdash; the differentiator</span>
+          <span class="rationale">The only chip that actually describes the machine in the photo, and the only claim no competitor can make.</span>
+        </div>
+        <div class="stage demo-visual-wrap">
+          <div class="demo-visual">
+            <div class="demo-blob"></div>
+            <div class="demo-photo"><img src="assets/Lab_Stainer_2019.jpg" alt="Leica Spectra Stainer at Colorado Skin Pathology"></div>
+            <div class="chip chip-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>First Leica Spectra Stainer in CO</div>
+          </div>
+        </div>
+        <p class="src">Source: home.md line 24 &mdash; trust-bar phrases, verbatim</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= BLOCK C ================= -->
+  <div class="block" id="c">
+    <div class="block-head">
+      <span class="tag">c</span><h2>The black trust bar</h2>
+      <p class="sub"><strong>The words in this band are yours, verbatim</strong> (home.md line 24 + the tagline on line 26) &mdash; they survive untouched in every option below. What is <em>ours</em>, and fully replaceable, is the <strong>treatment</strong>: the near-black band, the CAP certificate logo bleached to white by an invert filter, and the layout. This is the coldest element on a warm page.</p>
+      <span class="verdict suspect">Prime suspect &middot; copy is law, treatment is ours</span>
+    </div>
+    <div class="block-body flush">
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill current">Current &mdash; cold black band</span>
+          <span class="rationale">CAP mention #3 of 4, plus the CAP logo inverted to stark white. <em>This is the one place v4 still looks like rejected v2.</em></span>
+        </div>
+        <div class="stage bleed">
+          <div class="band-context">&darr; hero ends here &darr;</div>
+          <div class="band-black">
+            <div class="band-inner">
+              <div class="cap-badge"><img src="assets/CAP_Cert_Large.png" alt="College of American Pathologists accreditation"></div>
+              <div class="trust-items">
+                <span>CAP-Accredited Laboratory</span><span class="dot"></span>
+                <span>Board-Certified Dermatopathologists</span><span class="dot"></span>
+                <span>First Leica Spectra Stainer Installation in Colorado</span><span class="dot"></span>
+                <span>Highlands Ranch, CO</span>
+              </div>
+              <div class="trust-tagline">&ldquo;Higher Level of Quality, Higher Level of Trust&rdquo;</div>
+            </div>
+          </div>
+          <div class="band-context">&uarr; next section begins &uarr;</div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill option">Option 1 &middot; Warm blush band, CAP logo in full colour</span>
+          <span class="rationale">Same information, zero cold. The certificate reads as a certificate, not a bleached silhouette. <em>Already live in home-hero-a &mdash; a proven option.</em></span>
+        </div>
+        <div class="stage bleed">
+          <div class="band-context">&darr; hero ends here &darr;</div>
+          <div class="band-mist">
+            <div class="band-inner">
+              <div class="cap-badge"><img src="assets/CAP_Cert_Large.png" alt="College of American Pathologists accreditation"></div>
+              <div class="trust-items">
+                <span>CAP-Accredited Laboratory</span><span class="dot"></span>
+                <span>Board-Certified Dermatopathologists</span><span class="dot"></span>
+                <span>First Leica Spectra Stainer Installation in Colorado</span><span class="dot"></span>
+                <span>Highlands Ranch, CO</span>
+              </div>
+              <div class="trust-tagline">&ldquo;Higher Level of Quality, Higher Level of Trust&rdquo;</div>
+            </div>
+          </div>
+          <div class="band-context">&uarr; next section begins &uarr;</div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill option">Option 2 &middot; Quiet white credential line</span>
+          <span class="rationale">No band at all &mdash; just a hairline rule and a typographic line. <em>The most restrained, most premium; closest to how the reference templates state credentials.</em></span>
+        </div>
+        <div class="stage bleed">
+          <div class="band-context">&darr; hero ends here &darr;</div>
+          <div class="band-white">
+            <div class="band-inner">
+              <div class="cap-badge"><img src="assets/CAP_Cert_Large.png" alt="College of American Pathologists accreditation"></div>
+              <span class="vrule"></span>
+              <div class="trust-items">
+                <span>CAP-Accredited Laboratory</span><span class="dot"></span>
+                <span>Board-Certified Dermatopathologists</span><span class="dot"></span>
+                <span>First Leica Spectra Stainer Installation in Colorado</span><span class="dot"></span>
+                <span>Highlands Ranch, CO</span>
+              </div>
+              <span class="vrule"></span>
+              <div class="trust-tagline">&ldquo;Higher Level of Quality, Higher Level of Trust&rdquo;</div>
+            </div>
+          </div>
+          <div class="band-context">&uarr; next section begins &uarr;</div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill option">Option 3 &middot; Wine band</span>
+          <span class="rationale">Keeps the dark, high-contrast anchor the black band was giving the page &mdash; but on-palette and warm instead of cold black.</span>
+        </div>
+        <div class="stage bleed">
+          <div class="band-context">&darr; hero ends here &darr;</div>
+          <div class="band-wine">
+            <div class="band-inner">
+              <div class="cap-badge"><img src="assets/CAP_Cert_Large.png" alt="College of American Pathologists accreditation"></div>
+              <div class="trust-items">
+                <span>CAP-Accredited Laboratory</span><span class="dot"></span>
+                <span>Board-Certified Dermatopathologists</span><span class="dot"></span>
+                <span>First Leica Spectra Stainer Installation in Colorado</span><span class="dot"></span>
+                <span>Highlands Ranch, CO</span>
+              </div>
+              <div class="trust-tagline">&ldquo;Higher Level of Quality, Higher Level of Trust&rdquo;</div>
+            </div>
+          </div>
+          <div class="band-context">&uarr; next section begins &uarr;</div>
+        </div>
+      </div>
+
+      <div class="opt">
+        <div class="opt-label">
+          <span class="pill remove">Option 4 &middot; Remove the band entirely</span>
+          <span class="rationale">The honest minimal option: <em>no band exists.</em> Your verbatim phrases are re-homed as a quiet credential rail inside the bottom of the hero panel. Nothing is lost but the band.</span>
+        </div>
+        <div class="stage band-none-stage">
+          <div class="rail-panel">
+            <h3>Trusted Dermatopathology Laboratory for <span class="accent-underline">Diagnostic Confidence</span></h3>
+            <p class="lede">Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch, serving dermatologists, Mohs surgeons, and referring physicians across the Denver metro and the Front Range.</p>
+            <a href="#" class="btn btn-gradient">Submit a Case (Physician Portal)</a><a href="#" class="btn btn-outline">Speak With a Pathologist</a>
+            <div class="cred-rail">
+              <div class="cap-badge"><img src="assets/CAP_Cert_Large.png" alt="College of American Pathologists accreditation"></div>
+              <div class="trust-items">
+                <span>CAP-Accredited Laboratory</span><span class="dot"></span>
+                <span>Board-Certified Dermatopathologists</span><span class="dot"></span>
+                <span>First Leica Spectra Stainer Installation in Colorado</span><span class="dot"></span>
+                <span>Highlands Ranch, CO</span>
+              </div>
+              <div class="trust-tagline">&ldquo;Higher Level of Quality, Higher Level of Trust&rdquo;</div>
+            </div>
+          </div>
+        </div>
+        <p class="src">Every option above preserves home.md line 24 and line 26 word for word. Only the band is a designer choice.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= BLOCK D ================= -->
+  <div class="block" id="d">
+    <div class="block-head">
+      <span class="tag">d</span><h2>&ldquo;CAP-accredited&rdquo; inside the hero lede</h2>
+      <p class="sub">This one is <strong>your sentence</strong>, from your content document, word for word.</p>
+      <span class="verdict locked">Locked &middot; verbatim client content &middot; no alternatives offered</span>
+    </div>
+    <div class="block-body">
+      <div class="locked-stage">
+        <p class="lede">Trust is earned in specifics. Colorado Skin Pathology is an independent, <mark class="lock">CAP-accredited</mark> dermatopathology laboratory in Highlands Ranch, serving dermatologists, Mohs surgeons, and referring physicians across the Denver metro and the Front Range.</p>
+        <div class="locked-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+          <p><strong>No alternatives are offered here, and none should be.</strong> This is CAP mention #4 of 4 &mdash; and it is one of the two the document actually asks for. Content is law: we do not remove, soften, or reword a sentence you wrote. If CAP is to appear once in the hero, this is the place it earns its keep.<br><span class="src" style="margin-top:6px;display:block;">Source: content/home.md, line 14 &mdash; verbatim</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

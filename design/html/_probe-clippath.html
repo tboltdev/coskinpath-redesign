@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>clip-path probe</title>
+<style>
+  body{margin:0;padding:40px;background:#eee;display:flex;gap:40px;flex-wrap:wrap;}
+  .box{width:280px;height:330px;position:relative;overflow:hidden;}
+  .box img{width:100%;height:100%;object-fit:cover;object-position:50% 6%;display:block;}
+  .v1{clip-path:path('M113.0,7.2 C138.6,4.5 168.8,61.6 194.2,88.5 C219.5,115.4 268.4,146.9 265.1,168.6 C261.8,190.3 200.8,194.0 174.5,218.9 C148.2,243.8 123.3,321.4 107.2,317.9 C91.1,314.5 89.1,233.7 78.0,198.1 C67.0,162.6 34.9,136.7 40.7,104.8 C46.6,73.0 87.4,9.9 113.0,7.2 Z');}
+  .v2{clip-path:path('M140.0,4.0 C162.6,4.7 186.1,81.1 204.8,120.7 C223.4,160.3 262.7,223.9 251.9,241.5 C241.1,259.1 176.3,226.9 140.0,226.2 C103.7,225.5 45.8,255.7 34.0,237.5 C22.2,219.2 51.7,155.6 69.3,116.7 C87.0,77.8 117.4,3.3 140.0,4.0 Z');}
+  .v3{clip-path:path('M127.1,12.8 C147.1,11.4 169.2,67.3 191.7,90.2 C214.1,113.2 261.6,129.6 261.8,150.5 C262.0,171.5 210.7,186.8 192.6,216.0 C174.6,245.1 170.2,322.3 153.6,325.2 C136.9,328.1 114.1,258.0 92.7,233.6 C71.2,209.1 28.5,201.1 25.0,178.7 C21.5,156.2 54.5,126.4 71.6,98.8 C88.6,71.1 107.1,14.2 127.1,12.8 Z');}
+</style>
+</head>
+<body>
+<div class="box v1"><img src="assets/HSillik-headshot.jpg"></div>
+<div class="box v2"><img src="assets/HSillik-headshot.jpg"></div>
+<div class="box v3"><img src="assets/HSillik-headshot.jpg"></div>
+</body></html>

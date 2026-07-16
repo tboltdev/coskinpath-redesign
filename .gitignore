@@ -1,0 +1,35 @@
+# ── Dependencies ─────────────────────────────────────────────
+node_modules/
+
+# ── Build outputs ────────────────────────────────────────────
+dist/
+build/
+*.tsbuildinfo
+.vite/
+
+# ── Rejected / archived work ─────────────────────────────────
+_archive-react-v1-rejected/
+design/_archive-v1-rejected/
+design/_archive-v2-rejected/
+design/_archive-v3-rejected/
+design/_SNAPSHOT-wave1/
+design/_wave1-backup/
+
+# ── QA artifacts & screenshots (not source) ──────────────────
+/*.png
+qa/
+.qa/
+.playwright-mcp/
+review-tool-evidence/
+design/qa/
+design/references/
+design/screenshots/
+design/*.png
+
+# ── Logs / backups / editor / OS cruft ───────────────────────
+*.log
+*.bak-designer
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

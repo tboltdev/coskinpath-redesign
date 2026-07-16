@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+
+    // Emit MUST stay on: this project is referenced by tsconfig.json, and
+    // src/review/types.ts re-exports its types from plugins/commentsStore, so TS
+    // needs the declaration output. But it must NOT land next to the sources —
+    // Vite resolves vite.config.js BEFORE vite.config.ts, so an emitted
+    // vite.config.js (and the plugins/*.js it pulls in) SHADOWS the TypeScript
+    // sources: the dev server would run stale compiled code and edits to the .ts
+    // would silently do nothing. Vite loads the .ts config natively, so park the
+    // build output out of the way instead.
+    "rootDir": ".",
+    "outDir": "./node_modules/.tmp/node-build",
+    "tsBuildInfoFile": "./node_modules/.tmp/node-build/tsconfig.node.tsbuildinfo"
+  },
+  "include": ["vite.config.ts", "vitest.config.ts", "plugins/**/*.ts"]
+}

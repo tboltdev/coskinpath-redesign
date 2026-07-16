@@ -1,0 +1,49 @@
+{
+  "url": "https://www.coskinpath.com/our-services/",
+  "slug": "our-services",
+  "title": "Our Services – Colorado Skin Pathology",
+  "metaDescription": null,
+  "canonical": "https://www.coskinpath.com/our-services/",
+  "h1": null,
+  "headings": [
+    { "tag": "h2", "text": "Our Services" },
+    { "tag": "h3", "text": "Login" },
+    { "tag": "h3", "text": "Reset Password" },
+    { "tag": "h3", "text": "Register" }
+  ],
+  "note": "Confirmed THIN page: only content is the 'Our Services' hero heading over a background image (SOX-scaled.jpg) plus a 'Physician Portal' link. No enumerated service list/descriptions exist in the rendered DOM. Total visible body text on this page is ~139 characters.",
+  "paragraphs": [
+    "Colorado Skin Pathology © 2026 All Rights Reserved.",
+    "Lost Your Password?"
+  ],
+  "links": [
+    { "text": "Home", "href": "https://www.coskinpath.com/" },
+    { "text": "About us", "href": "https://www.coskinpath.com/about-us/" },
+    { "text": "Our Services", "href": "https://www.coskinpath.com/our-services/" },
+    { "text": "Contact", "href": "https://www.coskinpath.com/contact-lab/" },
+    { "text": "Physician Portal", "href": "http://www.coskinpath.com/my-account/" }
+  ],
+  "linksNote": "Physician Portal href on THIS page resolves to http://www.coskinpath.com/my-account/ (a broken/local WooCommerce-style account URL), which differs from the LigoLab LIS link (https://csp.ligolab.com:5001/LigoLabServer/connect/login) used on the Home page. Flagged as a site inconsistency — verbatim as found, not corrected.",
+  "buttons": [
+    { "text": "Register", "href": null }
+  ],
+  "images": [
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/03/CoSkinPath-Logo.png", "alt": "Colorado Skin Pathology" },
+    { "src": "https://www.coskinpath.com/wp-content/uploads/2020/04/CoSkinPath-Logo-White.png", "alt": "Image" }
+  ],
+  "backgroundImages": [
+    "https://www.coskinpath.com/wp-content/uploads/2021/06/SOX-scaled.jpg"
+  ],
+  "bodyTextSample": "Home\nAbout Us\nOur Services\nContact\nHome Our Services\nOur Services\nPhysician Portal\n\nColorado Skin Pathology © 2026 All Rights Reserved.",
+  "tokens": {
+    "body": { "fontFamily": "Raleway", "fontSize": "16px", "fontWeight": "500", "lineHeight": "28.8px", "color": "rgb(66, 66, 66)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "h1": null,
+    "h2": { "fontFamily": "Raleway, sans-serif", "fontSize": "30px", "fontWeight": "700", "lineHeight": "45px", "color": "rgb(255, 255, 255)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "h3": { "fontFamily": "Raleway, sans-serif", "fontSize": "28px", "fontWeight": "800", "lineHeight": "42px", "color": "rgb(0, 0, 0)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "0px" },
+    "nav": { "fontFamily": "Lato, sans-serif", "fontSize": "12px", "fontWeight": "700", "lineHeight": "28px", "color": "rgb(34, 34, 34)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "11px 15px" },
+    "button": { "fontFamily": "Raleway, sans-serif", "fontSize": "12px", "fontWeight": "700", "lineHeight": "21.6px", "color": "rgb(255, 255, 255)", "background": "rgb(246, 91, 71)", "borderRadius": "100px", "padding": "8px 15px" },
+    "link": { "fontFamily": "Lato, sans-serif", "fontSize": "12px", "fontWeight": "700", "lineHeight": "28px", "color": "rgb(34, 34, 34)", "background": "rgba(0, 0, 0, 0)", "borderRadius": "0px", "padding": "11px 15px" },
+    "pageBackground": "rgba(0, 0, 0, 0)",
+    "containerMaxWidth": "100%"
+  }
+}

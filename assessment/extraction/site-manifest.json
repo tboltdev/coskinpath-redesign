@@ -1,0 +1,222 @@
+{
+  "site": {
+    "name": "Colorado Skin Pathology",
+    "liveUrl": "https://www.coskinpath.com/",
+    "captureDate": "2026-07-08",
+    "captureMethod": "Playwright browser render (navigate + computed-style DOM evaluate) per page, plus prior curl/screenshot pass. Content captured VERBATIM.",
+    "note": "Redesign source-of-truth manifest. Content is captured, never regenerated. Fields marked 'not found on site' were absent from the live pages at capture time."
+  },
+  "platform": {
+    "cms": "WordPress (theme uses Apus-family login/register modal markup + KingComposer-style builder classes; Slider Revolution on Home)",
+    "formPlugin": "Contact Form 7 (Contact Lab page form id wpcf7-f2588-p661-o1)",
+    "platformNote": "Project intake assumed 'WordPress + Divi'. No Divi markup found; actual builder is KingComposer-style with an Apus theme login/register modal widget on every page."
+  },
+  "sitemap": {
+    "found": true,
+    "url": "https://www.coskinpath.com/sitemap.xml",
+    "usable": false,
+    "note": "sitemap.xml is a stub listing only the homepage. Page list confirmed via nav crawl (4 pages)."
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "url": "https://www.coskinpath.com/",
+      "navLabel": "Home",
+      "title": "Colorado Skin Pathology – Dermatologic Skin Pathology Laboratory in Colorado",
+      "metaDescription": null,
+      "canonical": "https://www.coskinpath.com/",
+      "h1": null,
+      "h1Note": "No <h1> in rendered DOM. Hero headline is a <p> rendered by the slider widget.",
+      "hero": {
+        "headline": "Higher Level of Quality, Higher Level of Trust",
+        "cta": { "label": "Physician Portal", "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login" }
+      },
+      "badges": ["CAP certification badge (CAP_Cert_Large_MICROSOFT_Color-200x100xc.png)"],
+      "media": [
+        "https://www.coskinpath.com/wp-content/uploads/2020/05/CAP_Cert_Large_MICROSOFT_Color-200x100xc.png",
+        "https://www.coskinpath.com/wp-content/uploads/2020/05/forensic-science-technician-analyzing-evidence-JX7VE48-1-1.jpg"
+      ],
+      "screenshots": {
+        "desktop1440": "assessment/screenshots/home-desktop-1440.png",
+        "mobile390": "assessment/screenshots/home-mobile-390.png"
+      },
+      "detailFile": "assessment/extraction/pages/home.json"
+    },
+    {
+      "slug": "about-us",
+      "url": "https://www.coskinpath.com/about-us/",
+      "navLabel": "About us",
+      "title": "About us – Colorado Skin Pathology",
+      "metaDescription": null,
+      "canonical": "https://www.coskinpath.com/about-us/",
+      "h1": "Laboratory",
+      "heroHeading": "About Us",
+      "content": {
+        "sections": [
+          {
+            "heading": "Laboratory",
+            "body": "High quality slides are produced using the latest equipment from Leica and Milestone. We were the first installation of the Leica Spectra Stainer in Colorado with precision agitation to ensure even reagent distribution. Our Leica Bond Max allows for precise and timely immunohistochemistry (IHC) staining as well as multi-plexing of antibody combinations. All special stains and IHC antibody staining has been validated and verified independently for exceptional quality."
+          },
+          {
+            "heading": "Dermatopathologists",
+            "body": "Dr. Hilary Sillik is a board-certified in dermatopathologist and pathologist. She completed her medical degree and anatomic and clinical pathology residency at the University of Colorado, followed by a surgical pathology fellowship at MD Anderson Cancer Center. She went on to pursue a dermatopathology fellowship at the University of Colorado, where she also began her academic career as a faculty member. For the past six years, Dr. Sillik has been an attending pathologist at Denver Health. Throughout her career she has been actively involved in teaching and research. She was recently named as one of the 5280 Top Doctors for pathology."
+          },
+          {
+            "heading": "Executive Team",
+            "members": [
+              { "name": "Sarolta K. Szabo, MD", "role": "Laboratory Director" },
+              { "name": "Hilary Sillik, MD", "role": "Board Certified Dermatopathologist & Technical Supervisor" }
+            ]
+          }
+        ]
+      },
+      "media": [
+        "https://www.coskinpath.com/wp-content/uploads/2021/05/Web-Image-13-scaled.jpg (hero background)",
+        "https://www.coskinpath.com/wp-content/uploads/2020/03/Lab_Stainer_2019-2-500x300xc.jpg",
+        "https://www.coskinpath.com/wp-content/uploads/2020/04/SS_2019_A-1-scaled-200x300xc.jpg",
+        "https://www.coskinpath.com/wp-content/uploads/2026/06/HSillik-headshot-300 x 450xc.jpg",
+        "https://www.coskinpath.com/wp-content/uploads/2026/06/HSillik-headshot-200x300xc.jpg"
+      ],
+      "screenshots": {
+        "desktop1440": "assessment/screenshots/about-us-desktop-1440.png",
+        "mobile390": "assessment/screenshots/about-us-mobile-390.png"
+      },
+      "detailFile": "assessment/extraction/pages/about-us.json"
+    },
+    {
+      "slug": "our-services",
+      "url": "https://www.coskinpath.com/our-services/",
+      "navLabel": "Our Services",
+      "title": "Our Services – Colorado Skin Pathology",
+      "metaDescription": null,
+      "canonical": "https://www.coskinpath.com/our-services/",
+      "h1": null,
+      "heroHeading": "Our Services",
+      "content": {
+        "note": "CONFIRMED thin page (~139 chars body text). Rendered content is only the 'Our Services' heading over a hero background image plus a 'Physician Portal' link. No enumerated service list/descriptions present in the rendered HTML at capture."
+      },
+      "cta": { "label": "Physician Portal", "href": "http://www.coskinpath.com/my-account/" },
+      "ctaNote": "This page's Physician Portal link differs from Home's (points to a local /my-account/ URL instead of the LigoLab LIS login) — a site inconsistency, preserved verbatim.",
+      "media": [
+        "https://www.coskinpath.com/wp-content/uploads/2021/06/SOX-scaled.jpg (hero background)"
+      ],
+      "screenshots": {
+        "desktop1440": "assessment/screenshots/our-services-desktop-1440.png",
+        "mobile390": "assessment/screenshots/our-services-mobile-390.png"
+      },
+      "detailFile": "assessment/extraction/pages/our-services.json"
+    },
+    {
+      "slug": "contact-lab",
+      "url": "https://www.coskinpath.com/contact-lab/",
+      "navLabel": "Contact / Contact Lab",
+      "title": "Contact – Colorado Skin Pathology",
+      "metaDescription": null,
+      "canonical": "https://www.coskinpath.com/contact-lab/",
+      "h1": null,
+      "heroHeading": "Contact Us",
+      "content": {
+        "nap": {
+          "addressLabel": "Address",
+          "address": "206 W County Line Road, Suite 245, Highlands Ranch, CO 80129, US",
+          "phoneLabel": "Phone",
+          "phone": "303.558.7090",
+          "faxLabel": "Fax",
+          "fax": "303.997.2115",
+          "emailLabel": "Email",
+          "email": "lab@coskinpath.com",
+          "hours": "not found on site",
+          "pricing": "not found on site",
+          "specimenSubmission": "not found on site",
+          "courierInfo": "not found on site"
+        },
+        "form": {
+          "heading": "Contact Us",
+          "plugin": "Contact Form 7 (id wpcf7-f2588-p661-o1)",
+          "fields": [
+            "Your Name (required)",
+            "Your Email (required)",
+            "Your Message",
+            "Are you human? (required) — math captcha, e.g. '0 plus 8 ='"
+          ]
+        }
+      },
+      "media": [
+        "https://www.coskinpath.com/wp-content/uploads/2020/03/map_pin-1.png",
+        "https://www.coskinpath.com/wp-content/uploads/2020/03/phone.png",
+        "https://www.coskinpath.com/wp-content/uploads/2020/03/inbox.png",
+        "https://www.coskinpath.com/wp-content/uploads/2020/03/paperplane.png"
+      ],
+      "screenshots": {
+        "desktop1440": "assessment/screenshots/contact-lab-desktop-1440.png",
+        "mobile390": "assessment/screenshots/contact-lab-mobile-390.png"
+      },
+      "detailFile": "assessment/extraction/pages/contact-lab.json"
+    }
+  ],
+  "global": {
+    "nav": ["Home", "About us", "Our Services", "Contact"],
+    "logo": {
+      "dark": "https://www.coskinpath.com/wp-content/uploads/2020/03/CoSkinPath-Logo.png",
+      "white": "https://www.coskinpath.com/wp-content/uploads/2020/04/CoSkinPath-Logo-White.png",
+      "alt": "Colorado Skin Pathology"
+    },
+    "social": {
+      "facebook": "https://www.facebook.com/CoSkinPath/",
+      "linkedin": "https://www.linkedin.com/company/colorado-skin-path"
+    },
+    "physicianPortal": "https://csp.ligolab.com:5001/LigoLabServer/connect/login (LigoLab LIS) — used on Home; Our Services page has a differing, likely-broken link to /my-account/",
+    "footer": "Colorado Skin Pathology © 2026 All Rights Reserved.",
+    "loginModal": "Site-wide Login / Register / Lost Password modal (Apus theme widget) present on every page: fields Username Or Email, Password, Remember Me (login); Username, Email, Password, Confirm Password (register); Username or E-mail (lost password)."
+  },
+  "designTokens": {
+    "colors": {
+      "buttonPrimary": "#f65b47",
+      "buttonTextOnPrimary": "#ffffff",
+      "h1Color": "#63001b",
+      "h2ColorOnHero": "#ffffff",
+      "h2ColorOnLight": "#000000",
+      "h3Color": "#000000",
+      "bodyText": "#424242",
+      "navLinkText": "#222222",
+      "white": "#ffffff",
+      "additionalPaletteFromCSS": {
+        "note": "Additional brand hex values observed in declared stylesheet rules (not necessarily the default computed state of any single sampled element): #741b47 (plum, likely hover/accent), #a64d79, #c17ba0, #7d1417."
+      }
+    },
+    "typography": {
+      "googleFontsSource": "family=Lato:300,400,400i,700,900|Raleway:600,700,800,900|Roboto:400,700",
+      "body": { "fontFamily": "Raleway", "fontSize": "16px", "fontWeight": "500", "lineHeight": "28.8px", "color": "#424242" },
+      "h1": { "fontFamily": "Raleway", "fontSize": "41px", "fontWeight": "700", "lineHeight": "61.5px", "color": "#63001b" },
+      "h2": { "fontFamily": "Raleway", "fontSize": "30px", "fontWeight": "700", "lineHeight": "45px", "colorOnHero": "#ffffff" },
+      "h2Contact": { "fontFamily": "Raleway", "fontSize": "34px", "fontWeight": "800", "lineHeight": "51px", "color": "#000000", "note": "Contact Lab's 'Contact Us' h2 renders larger/bolder than the hero h2 seen on About/Services — different widget context." },
+      "h3": { "fontFamily": "Raleway", "fontSize": "28px", "fontWeight": "800", "lineHeight": "42px", "color": "#000000" },
+      "nav": { "fontFamily": "Lato", "fontSize": "12px", "fontWeight": "700", "lineHeight": "28px", "color": "#222222", "padding": "11px 15px" },
+      "link": { "fontFamily": "Lato", "fontSize": "12px", "fontWeight": "700", "lineHeight": "28px", "color": "#222222", "padding": "11px 15px" },
+      "typeScaleNote": "Body face computed as 'Raleway' (the CSS custom-property inheritance appears to resolve body text to Raleway at runtime even though Lato is the declared secondary/body font in the Google Fonts request); nav/links compute to Lato. Both families are loaded; verify final mapping visually against screenshots during redesign."
+    },
+    "buttons": {
+      "primary": {
+        "fontFamily": "Raleway",
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "color": "#ffffff",
+        "background": "#f65b47",
+        "borderRadius": "100px",
+        "padding": "8px 15px",
+        "note": "Pill-shaped coral/red CTA button (e.g. 'Physician Portal', 'Register')."
+      }
+    },
+    "containerMaxWidth": "100% (no fixed max-width container detected on sampled elements; site uses full-bleed builder rows — recommend selecting a sensible container width, e.g. 1200-1320px, for the redesign)"
+  },
+  "gotchas": [
+    "Platform is not Divi. Actual stack shows KingComposer-style builder classes + an Apus-theme Login/Register/Lost-Password modal widget present on every page + Slider Revolution on Home + Contact Form 7 on Contact Lab.",
+    "sitemap.xml is a stub (homepage only). Page list came from nav crawl (4 pages, matches project intake).",
+    "Home has no <h1>; hero headline lives in a slider-generated <p>. About Us and Contact Lab have inconsistent heading structure too (About Us has both an h2 hero title 'About Us' AND an h1 'Laboratory'; Our Services and Contact Lab have no <h1> at all, only h2 hero titles). Flag for redesign: establish a consistent heading hierarchy per page.",
+    "Our Services page is confirmed very thin: only a hero heading + background image + one CTA link, no service descriptions in the DOM.",
+    "Physician Portal CTA is INCONSISTENT across pages: Home points to the real LigoLab LIS login (https://csp.ligolab.com:5001/LigoLabServer/connect/login); Our Services points to a different, likely-stale http://www.coskinpath.com/my-account/ URL. Flag for client confirmation of the correct destination.",
+    "NAP hours, pricing, and specimen-submission/courier details were NOT found anywhere on the site — confirm with client before redesign, do not invent.",
+    "Design tokens were captured via live computed-style DOM evaluation (getComputedStyle) rather than static CSS source, so values reflect actual render, but color naming for the broader brand palette (plum/mauve tones seen in earlier CSS-source pass: #741b47, #a64d79, #c17ba0, #7d1417) could not be re-confirmed against a specific rendered element in this pass — kept as a supplementary note.",
+    "Per-page verbatim JSON detail files exist at assessment/extraction/pages/{home,about-us,our-services,contact-lab}.json for full field-level detail (headings, paragraphs, links, forms, images, computed tokens) beyond this aggregate."
+  ]
+}
