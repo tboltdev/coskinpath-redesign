@@ -1,0 +1,172 @@
+- generic [active] [ref=f158e1]:
+  - generic [ref=f158e4]:
+    - link "303.558.7090" [ref=f158e5] [cursor=pointer]:
+      - /url: tel:+13035587090
+    - generic [ref=f158e8]: 206 W County Line Road, Suite 245, Highlands Ranch, CO 80129
+  - banner [ref=f158e9]:
+    - generic [ref=f158e10]:
+      - link [ref=f158e11] [cursor=pointer]:
+        - /url: home.html
+        - img "Colorado Skin Pathology" [ref=f158e12]
+      - generic [ref=f158e13]:
+        - link "Physician Portal" [ref=f158e14] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+        - button "Open main menu" [ref=f158e15] [cursor=pointer]
+  - generic [ref=f158e18]:
+    - img "Scientist in a white coat examining a specimen at a microscope in a bright laboratory" [ref=f158e20]
+    - generic [ref=f158e22]:
+      - heading [level=1] [ref=f158e23]:
+        - text: Trusted Dermatopathology Laboratory for
+        - generic [ref=f158e24]: Diagnostic Confidence
+      - paragraph [ref=f158e26]: Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch, serving dermatologists, Mohs surgeons, and referring physicians across the Denver metro and the Front Range.
+      - paragraph [ref=f158e27]: A board-certified dermatopathologist reads your cases. A board-certified dermatologist and dermatologic surgeon directs the laboratory — a physician who has made the same treatment decisions you make, on the strength of a pathology report. We diagnose diseases of the skin, hair, and nails, and nothing else.
+      - generic [ref=f158e28]:
+        - link "Submit a Case (Physician Portal)" [ref=f158e29] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+        - link "Speak With a Pathologist" [ref=f158e30] [cursor=pointer]:
+          - /url: tel:+13035587090
+  - generic [ref=f158e33]:
+    - generic [ref=f158e34]:
+      - img "CAP Accredited — College of American Pathologists" [ref=f158e35]
+      - paragraph [ref=f158e37]: "\"Higher Level of Quality, Higher Level of Trust\""
+    - generic [ref=f158e38]:
+      - heading "CAP-Accredited Laboratory" [level=2] [ref=f158e39]
+      - separator [ref=f158e40]
+      - generic [ref=f158e41]:
+        - generic [ref=f158e42]: Board-Certified Dermatopathologists
+        - generic [ref=f158e48]: First Leica Spectra Stainer Installation in Colorado
+        - generic [ref=f158e54]: Highlands Ranch, CO
+  - generic [ref=f158e61]:
+    - generic [ref=f158e62]:
+      - heading "Confidence Begins with the Right Dermatopathology Partner" [level=2] [ref=f158e63]
+      - paragraph [ref=f158e64]: A skin biopsy is rarely a routine specimen. The distinction between a dysplastic nevus and early melanoma, or between an inflammatory dermatosis and cutaneous lymphoma, can turn on subtle morphologic detail. Colorado Skin Pathology reads dermatopathology exclusively, so that detail receives a subspecialist's full attention.
+      - paragraph [ref=f158e65]: Whether you're an independent practice or a multi-location dermatology group, we provide dermatopathology services designed to support your workflow and the clinical decisions that follow each report.
+    - generic [ref=f158e66]:
+      - heading "Our Commitment to Dermatology Practices" [level=3] [ref=f158e67]
+      - list [ref=f158e68]:
+        - listitem [ref=f158e69]: Dermatopathology read by a board-certified dermatopathologist
+        - listitem [ref=f158e72]: Special stains and IHC protocols independently validated before clinical use
+        - listitem [ref=f158e75]: Direct communication with a small, named physician team
+        - listitem [ref=f158e78]: A streamlined experience from specimen submission to results
+  - generic [ref=f158e82]:
+    - generic [ref=f158e83]:
+      - heading "Specialized Services Designed Around Your Practice" [level=2] [ref=f158e84]
+      - paragraph [ref=f158e85]: Colorado Skin Pathology offers a full range of dermatopathology laboratory services designed to support physicians at every stage of the diagnostic process.
+    - generic [ref=f158e86]:
+      - generic [ref=f158e87]:
+        - heading "Dermatopathology" [level=3] [ref=f158e92]
+        - paragraph [ref=f158e93]: Microscopic evaluation of skin biopsy specimens across inflammatory skin diseases, benign and melanocytic lesions, and cutaneous malignancies — read by a board-certified dermatopathologist, not a generalist covering multiple organ systems.
+        - link [ref=f158e94] [cursor=pointer]:
+          - /url: dermatopathology.html
+      - generic [ref=f158e98]:
+        - heading "Histology Laboratory Services" [level=3] [ref=f158e103]
+        - paragraph [ref=f158e104]: Tissue processing, embedding, sectioning, and staining performed on validated Leica and Milestone platforms, producing consistent, diagnostic-quality slides case after case.
+        - link [ref=f158e105] [cursor=pointer]:
+          - /url: histology.html
+      - generic [ref=f158e109]:
+        - heading "Immunohistochemistry (IHC)" [level=3] [ref=f158e114]
+        - paragraph [ref=f158e115]: IHC and special stains run on the Leica Bond Max, with multiplex antibody capability for selected applications, to resolve challenging differential diagnoses when morphology alone is not sufficient.
+        - link [ref=f158e116] [cursor=pointer]:
+          - /url: ihc-special-stains.html
+      - generic [ref=f158e120]:
+        - heading "Consultations & Second Opinions" [level=3] [ref=f158e124]
+        - paragraph [ref=f158e125]: Dermatopathology consultation for complex or diagnostically ambiguous cases requiring additional evaluation and clinicopathologic correlation with the referring physician.
+        - link [ref=f158e126] [cursor=pointer]:
+          - /url: consultations-second-opinions.html
+  - generic [ref=f158e131]:
+    - generic [ref=f158e132]:
+      - heading "Focused on More Than a Diagnosis" [level=2] [ref=f158e133]
+      - paragraph [ref=f158e134]: Every pathology report represents a clinical decision. Colorado Skin Pathology approaches each case with specialized expertise, validated laboratory process, and open communication with the physician who ordered it.
+    - generic [ref=f158e140]:
+      - heading "Specialized Skin Pathology" [level=3] [ref=f158e141]
+      - paragraph [ref=f158e142]: Our exclusive focus on dermatopathology allows us to concentrate on the unique diagnostic challenges associated with diseases of the skin, hair, and nails. No other organ system competes for bench time or attention.
+    - generic [ref=f158e143]:
+      - generic [ref=f158e144]:
+        - figure "Dr. Hilary Sillik, MD" [ref=f158e145]:
+          - img "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology" [ref=f158e147]
+        - figure "Dr. Sarolta K. Szabo, MD" [ref=f158e149]:
+          - img "Dr. Sarolta K. Szabo, MD, Laboratory Director at Colorado Skin Pathology" [ref=f158e151]
+      - generic [ref=f158e153]:
+        - heading "Physician Leadership" [level=3] [ref=f158e154]
+        - paragraph [ref=f158e155]:
+          - text: Dr. Hilary Sillik, MD, is board-certified in dermatopathology and pathology, completed a Surgical Pathology Fellowship at MD Anderson Cancer Center, and was named one of
+          - emphasis [ref=f158e156]: "5280"
+          - text: Magazine's Top Doctors in Pathology. Dr. Sarolta K. Szabo, MD, our Laboratory Director, is a board-certified dermatologist and dermatologic surgeon. You know who is reading your slides.
+    - generic [ref=f158e157]:
+      - img "Leica Spectra Stainer, the first installed in Colorado, at Colorado Skin Pathology" [ref=f158e159]
+      - generic [ref=f158e160]:
+        - heading "Advanced Laboratory Technology" [level=3] [ref=f158e161]
+        - paragraph [ref=f158e162]: Colorado Skin Pathology installed Colorado's first Leica Spectra Stainer, which uses precision agitation technology to keep staining consistent from slide to slide. IHC runs on a Leica Bond Max platform. Every special stain and IHC antibody protocol is independently validated and verified before it is used on a clinical case.
+    - generic [ref=f158e167]:
+      - heading "Clinical Partnership" [level=3] [ref=f158e168]
+      - paragraph [ref=f158e169]: We value open communication with referring providers and recognize that collaboration plays an important role in achieving meaningful diagnostic outcomes.
+    - generic [ref=f158e177]:
+      - heading "Comprehensive Diagnostic Support" [level=3] [ref=f158e178]
+      - paragraph [ref=f158e179]: Through dermatopathology, histology, immunohistochemistry, and consultation services, we provide integrated laboratory support for a wide range of dermatologic conditions.
+  - generic [ref=f158e181]:
+    - generic [ref=f158e182]:
+      - heading "Supporting Healthcare Providers Across Colorado" [level=2] [ref=f158e183]
+      - paragraph [ref=f158e184]: Colorado Skin Pathology partners with physicians and healthcare organizations throughout Colorado, providing specialized dermatopathology services tailored to the needs of modern clinical practice.
+      - paragraph [ref=f158e185]: "We work with a wide range of healthcare providers, including:"
+    - generic [ref=f158e186]:
+      - generic [ref=f158e187]: Dermatologists
+      - generic [ref=f158e192]: Mohs Surgeons
+      - generic [ref=f158e197]: Plastic Surgeons
+      - generic [ref=f158e202]: Family Medicine Physicians
+      - generic [ref=f158e207]: Internal Medicine Physicians
+      - generic [ref=f158e212]: Primary Care Providers
+      - generic [ref=f158e217]: General Surgeons
+      - generic [ref=f158e222]: Community Health Clinics
+      - generic [ref=f158e226]: Multi-Specialty Medical Practices
+  - generic [ref=f158e231]:
+    - heading "Take the Next Step with Colorado Skin Pathology" [level=2] [ref=f158e232]
+    - paragraph [ref=f158e233]: Whether you're evaluating a new dermatopathology laboratory or looking to establish a trusted pathology partnership, our team is here to answer your questions and discuss how Colorado Skin Pathology can support your practice.
+    - generic [ref=f158e234]:
+      - link "Submit a Case" [ref=f158e235] [cursor=pointer]:
+        - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - link "Connect With Our Team" [ref=f158e236] [cursor=pointer]:
+        - /url: tel:+13035587090
+  - contentinfo [ref=f158e237]:
+    - generic [ref=f158e238]:
+      - generic [ref=f158e239]:
+        - generic [ref=f158e240]:
+          - img "Colorado Skin Pathology" [ref=f158e241]
+          - paragraph [ref=f158e242]: Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.
+          - generic [ref=f158e243]:
+            - link "Colorado Skin Pathology on Facebook" [ref=f158e244] [cursor=pointer]:
+              - /url: https://www.facebook.com/CoSkinPath/
+            - link "Colorado Skin Pathology on LinkedIn" [ref=f158e247] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/colorado-skin-path
+        - generic [ref=f158e250]:
+          - heading "Contact" [level=2] [ref=f158e251]
+          - paragraph [ref=f158e252]: 206 W County Line Road, Suite 245Highlands Ranch, CO 80129
+          - paragraph [ref=f158e253]:
+            - 'link "Phone: 303.558.7090" [ref=f158e254] [cursor=pointer]':
+              - /url: tel:+13035587090
+            - text: "Fax: 303.997.2115"
+            - link "lab@coskinpath.com" [ref=f158e255] [cursor=pointer]:
+              - /url: mailto:lab@coskinpath.com
+        - generic [ref=f158e256]:
+          - heading "Navigate" [level=2] [ref=f158e257]
+          - paragraph [ref=f158e258]:
+            - link "Home" [ref=f158e259] [cursor=pointer]:
+              - /url: home.html
+            - link "About" [ref=f158e260] [cursor=pointer]:
+              - /url: about.html
+            - generic [ref=f158e261]: Services
+            - link "Dermatopathology" [ref=f158e262] [cursor=pointer]:
+              - /url: dermatopathology.html
+            - link "Histology Laboratory Services" [ref=f158e263] [cursor=pointer]:
+              - /url: histology.html
+            - link "Immunohistochemistry (IHC) & Special Stains" [ref=f158e264] [cursor=pointer]:
+              - /url: ihc-special-stains.html
+            - link "Consultations & Second Opinions" [ref=f158e265] [cursor=pointer]:
+              - /url: consultations-second-opinions.html
+            - link "Contact" [ref=f158e266] [cursor=pointer]:
+              - /url: contact.html
+        - generic [ref=f158e267]:
+          - heading "Physicians" [level=2] [ref=f158e268]
+          - paragraph [ref=f158e269]:
+            - link "Physician Portal" [ref=f158e270] [cursor=pointer]:
+              - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - generic [ref=f158e271]: © 2026 Colorado Skin Pathology. All rights reserved.

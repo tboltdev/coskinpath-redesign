@@ -1,0 +1,111 @@
+- generic [ref=f14e2]:
+  - link "Skip to main content" [ref=f14e3] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f14e4]:
+    - generic [ref=f14e5]:
+      - link "Colorado Skin Pathology — home" [ref=f14e6] [cursor=pointer]:
+        - /url: /
+        - img "Colorado Skin Pathology" [ref=f14e7]
+      - navigation "Primary" [ref=f14e8]:
+        - list [ref=f14e9]:
+          - listitem [ref=f14e10]:
+            - link "Home" [ref=f14e11] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f14e12]:
+            - link "About" [ref=f14e13] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f14e14]:
+            - link "Services" [ref=f14e15] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f14e16]:
+            - link "For Clinicians" [ref=f14e17] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f14e18]:
+            - link "For Patients" [ref=f14e19] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f14e20]:
+            - link "Contact" [ref=f14e21] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=f14e22]:
+        - link "303.558.7090" [ref=f14e23] [cursor=pointer]:
+          - /url: tel:+13035587090
+        - link "Physician Portal" [ref=f14e26] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - main
+  - contentinfo [ref=f14e27]:
+    - generic [ref=f14e28]:
+      - generic [ref=f14e29]:
+        - generic [ref=f14e30]:
+          - link "Colorado Skin Pathology — home" [ref=f14e31] [cursor=pointer]:
+            - /url: /
+            - img "Colorado Skin Pathology" [ref=f14e32]
+          - paragraph [ref=f14e33]: Higher Level of Quality, Higher Level of Trust.
+          - generic [ref=f14e34]:
+            - link "Colorado Skin Pathology on Facebook" [ref=f14e35] [cursor=pointer]:
+              - /url: https://www.facebook.com/CoSkinPath/
+            - link "Colorado Skin Pathology on LinkedIn" [ref=f14e38] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/colorado-skin-path
+        - generic [ref=f14e41]:
+          - heading "Contact" [level=4] [ref=f14e42]
+          - list [ref=f14e43]:
+            - listitem [ref=f14e44]:
+              - generic [ref=f14e47]: 206 W County Line Road, Suite 245Highlands Ranch, CO 80129
+            - listitem [ref=f14e48]:
+              - link "303.558.7090" [ref=f14e51] [cursor=pointer]:
+                - /url: tel:+13035587090
+            - listitem [ref=f14e52]:
+              - generic [ref=f14e55]: Fax 303.997.2115
+            - listitem [ref=f14e56]:
+              - link "lab@coskinpath.com" [ref=f14e59] [cursor=pointer]:
+                - /url: mailto:lab@coskinpath.com
+        - generic [ref=f14e60]:
+          - heading "Quick Links" [level=4] [ref=f14e61]
+          - list [ref=f14e62]:
+            - listitem [ref=f14e63]:
+              - link "Home" [ref=f14e64] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f14e65]:
+              - link "About" [ref=f14e66] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f14e67]:
+              - link "Services" [ref=f14e68] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f14e69]:
+              - link "For Clinicians" [ref=f14e70] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f14e71]:
+              - link "For Patients" [ref=f14e72] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f14e73]:
+              - link "Contact" [ref=f14e74] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=f14e75]:
+          - heading "Physicians" [level=4] [ref=f14e76]
+          - paragraph [ref=f14e77]: Submit a case or check results through the LigoLab physician portal.
+          - link "Physician Portal" [ref=f14e78] [cursor=pointer]:
+            - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - generic [ref=f14e79]:
+        - generic [ref=f14e80]: © 2026 Colorado Skin Pathology. All Rights Reserved.
+        - link "Accessibility Statement" [ref=f14e81] [cursor=pointer]:
+          - /url: "#"
+  - toolbar "Responsive preview" [ref=f14e82]:
+    - generic "Drag to move" [ref=f14e83]:
+      - generic [ref=f14e84]: ⠿
+      - generic [ref=f14e85]: Responsive
+      - button "Collapse" [ref=f14e86] [cursor=pointer]: ▾
+    - button "Mobile S 360 × 740" [ref=f14e87] [cursor=pointer]:
+      - generic [ref=f14e88]: Mobile S
+      - generic [ref=f14e89]: 360 × 740
+    - button "Mobile 390 × 844" [ref=f14e90] [cursor=pointer]:
+      - generic [ref=f14e91]: Mobile
+      - generic [ref=f14e92]: 390 × 844
+    - button "Tablet 768 × 1024" [ref=f14e93] [cursor=pointer]:
+      - generic [ref=f14e94]: Tablet
+      - generic [ref=f14e95]: 768 × 1024
+    - button "Laptop 1280 × 800" [ref=f14e96] [cursor=pointer]:
+      - generic [ref=f14e97]: Laptop
+      - generic [ref=f14e98]: 1280 × 800
+  - button "💬 Comment" [ref=f14e100] [cursor=pointer]
+  - generic:
+    - img "Thunderbolt Group"
+    - generic: T-Bolt Mockup

@@ -1,0 +1,194 @@
+- generic [active] [ref=f48e1]:
+  - generic [ref=f48e3]:
+    - generic [ref=f48e4]:
+      - link "303.558.7090" [ref=f48e5] [cursor=pointer]:
+        - /url: tel:+13035587090
+      - generic [ref=f48e8]: 206 W County Line Road, Suite 245, Highlands Ranch, CO 80129
+    - link "lab@coskinpath.com" [ref=f48e10] [cursor=pointer]:
+      - /url: mailto:lab@coskinpath.com
+  - banner [ref=f48e11]:
+    - generic [ref=f48e12]:
+      - link [ref=f48e13] [cursor=pointer]:
+        - /url: home.html
+        - img "Colorado Skin Pathology" [ref=f48e14]
+      - navigation [ref=f48e15]:
+        - list [ref=f48e16]:
+          - listitem [ref=f48e17]:
+            - link "Home" [ref=f48e18] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f48e19]:
+            - link "About" [ref=f48e20] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=f48e21]:
+            - link "Services" [ref=f48e22] [cursor=pointer]:
+              - /url: home.html#services
+          - listitem [ref=f48e23]:
+            - link "For Clinicians" [ref=f48e24] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f48e25]:
+            - link "For Patients" [ref=f48e26] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f48e27]:
+            - link "Contact" [ref=f48e28] [cursor=pointer]:
+              - /url: contact.html
+      - generic [ref=f48e29]:
+        - link "Call the Lab" [ref=f48e30] [cursor=pointer]:
+          - /url: tel:+13035587090
+        - link "Physician Portal" [ref=f48e31] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - generic [ref=f48e33]:
+    - generic [ref=f48e34]:
+      - generic [ref=f48e35]: Our Testing Services
+      - heading "Histology Laboratory Services" [level=1] [ref=f48e36]
+      - paragraph [ref=f48e37]: A diagnosis is only as good as the slide it's read from. Histology — the processing, embedding, sectioning, and staining of tissue into a slide a pathologist can interpret — is where diagnostic accuracy is either built in or lost.
+      - paragraph [ref=f48e38]: Colorado Skin Pathology runs this stage on validated Leica and Milestone platforms, including Colorado's first installation of the Leica Spectra Stainer.
+      - generic [ref=f48e39]:
+        - link "Submit a Case (Physician Portal)" [ref=f48e40] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+        - link "Speak With a Pathologist" [ref=f48e41] [cursor=pointer]:
+          - /url: tel:+13035587090
+      - paragraph [ref=f48e45]: "\"Higher Level of Quality,Higher Level of Trust\""
+    - generic [ref=f48e46]:
+      - img "Leica Spectra Stainer at Colorado Skin Pathology's Highlands Ranch laboratory" [ref=f48e49]
+      - generic [ref=f48e50]: CAP-Accredited
+      - generic [ref=f48e53]: Board-Certified
+      - generic [ref=f48e56]: First Leica Spectra Stainer in CO
+  - generic [ref=f48e60]:
+    - img "College of American Pathologists accreditation" [ref=f48e62]
+    - generic [ref=f48e63]:
+      - generic [ref=f48e64]: CAP-Accredited Laboratory
+      - generic [ref=f48e66]: Board-Certified Dermatopathologists
+      - generic [ref=f48e68]: First Leica Spectra Stainer Installation in Colorado
+      - generic [ref=f48e70]: Highlands Ranch, CO
+    - generic [ref=f48e71]: "\"Higher Level of Quality, Higher Level of Trust\""
+  - generic [ref=f48e73]:
+    - generic [ref=f48e74]:
+      - generic [ref=f48e75]: Our Process
+      - heading "From Specimen to Slide" [level=2] [ref=f48e76]
+      - paragraph [ref=f48e77]: "Every biopsy that arrives at Colorado Skin Pathology moves through the same sequence before a pathologist ever looks at it:"
+    - generic [ref=f48e78]:
+      - generic [ref=f48e79]: "1"
+      - generic [ref=f48e80]:
+        - heading "Processing" [level=4] [ref=f48e81]
+        - paragraph [ref=f48e82]: Tissue is fixed and processed through a graded series of reagents on Milestone tissue-processing systems, preparing it for embedding.
+    - generic [ref=f48e83]:
+      - generic [ref=f48e84]: "2"
+      - generic [ref=f48e85]:
+        - heading "Embedding" [level=4] [ref=f48e86]
+        - paragraph [ref=f48e87]: Processed tissue is oriented and embedded in paraffin, a step where orientation errors can misrepresent margins or depth if not done carefully.
+    - generic [ref=f48e88]:
+      - generic [ref=f48e89]: "3"
+      - generic [ref=f48e90]:
+        - heading "Sectioning" [level=4] [ref=f48e91]
+        - paragraph [ref=f48e92]: The embedded tissue is cut into sections thin enough for light to pass through, typically a few microns thick. Section thickness and consistency directly affect what a pathologist can and cannot see.
+    - generic [ref=f48e93]:
+      - generic [ref=f48e94]: "4"
+      - generic [ref=f48e95]:
+        - heading "Staining" [level=4] [ref=f48e96]
+        - paragraph [ref=f48e97]: Sections are stained, most often with hematoxylin and eosin (H&E), to make cellular and tissue structures visible under the microscope.
+    - paragraph [ref=f48e98]: Each step compounds. A processing shortcut shows up as an artifact at embedding. A sectioning inconsistency shows up as uneven staining. None of it is visible to the referring physician — only its effect on the report is.
+  - generic [ref=f48e100]:
+    - generic [ref=f48e101]:
+      - generic [ref=f48e102]: Our Instrumentation
+      - heading "Precision Chosen Deliberately, Not Defaulted To" [level=2] [ref=f48e103]
+      - paragraph [ref=f48e104]: Consistent staining and tissue preparation help dermatopathologists evaluate subtle features, including borderline melanocytic lesions and inflammatory infiltrates, with greater confidence. Rather than relying on case-by-case variability, these validated systems support repeatable, standardized slide quality.
+    - generic [ref=f48e105]:
+      - heading "Validated Histology Platforms" [level=4] [ref=f48e106]
+      - paragraph [ref=f48e107]: "Colorado Skin Pathology uses validated histology platforms selected to support consistent, high-quality slide preparation, including:"
+      - list [ref=f48e108]:
+        - listitem [ref=f48e109]:
+          - generic [ref=f48e112]:
+            - strong [ref=f48e113]: Leica Spectra Stainer
+            - text: — Colorado's first installation, using precision agitation technology to promote consistent stain uptake and staining patterns.
+        - listitem [ref=f48e114]:
+          - generic [ref=f48e117]:
+            - strong [ref=f48e118]: Milestone tissue-processing systems
+            - text: — supporting standardized tissue processing before embedding.
+        - listitem [ref=f48e119]:
+          - generic [ref=f48e122]:
+            - strong [ref=f48e123]: Leica Bond Max platform
+            - text: — used for immunohistochemistry (IHC) and special stains when additional diagnostic information is needed.
+  - generic [ref=f48e125]:
+    - generic [ref=f48e126]:
+      - generic [ref=f48e127]: Why It Matters
+      - heading "Why Histology Quality Matters" [level=2] [ref=f48e128]
+    - generic [ref=f48e129]:
+      - img "Microscope and laboratory glassware used in histology slide evaluation" [ref=f48e131]
+      - generic [ref=f48e132]:
+        - paragraph [ref=f48e133]: The quality of a histology slide directly influences what a dermatopathologist can evaluate under the microscope. Well-prepared slides help preserve tissue architecture, maintain consistent staining, minimize processing artifacts, and accurately represent margins and depth.
+        - paragraph [ref=f48e134]: By combining standardized workflows with validated instrumentation, Colorado Skin Pathology helps provide dermatopathologists with consistently prepared slides that support accurate, confident interpretation.
+  - generic [ref=f48e136]:
+    - generic [ref=f48e137]:
+      - generic [ref=f48e138]: Related Services
+      - heading "Explore More From Our Laboratory" [level=2] [ref=f48e139]
+    - generic [ref=f48e140]:
+      - generic [ref=f48e141]:
+        - heading "Dermatopathology" [level=3] [ref=f48e146]
+        - paragraph [ref=f48e147]: Microscopic evaluation of skin biopsy specimens across inflammatory skin diseases, benign and melanocytic lesions, and cutaneous malignancies — read by a board-certified dermatopathologist, not a generalist covering multiple organ systems.
+        - link [ref=f48e148] [cursor=pointer]:
+          - /url: dermatopathology.html
+      - generic [ref=f48e152]:
+        - heading "IHC & Special Stains" [level=3] [ref=f48e157]
+        - paragraph [ref=f48e158]: IHC and special stains run on the Leica Bond Max, with multiplex antibody capability for selected applications, to resolve challenging differential diagnoses when morphology alone is not sufficient.
+        - link [ref=f48e159] [cursor=pointer]:
+          - /url: ihc-special-stains.html
+      - generic [ref=f48e163]:
+        - heading "Consultations & Second Opinions" [level=3] [ref=f48e167]
+        - paragraph [ref=f48e168]: Dermatopathology consultation for complex or diagnostically ambiguous cases requiring additional evaluation and clinicopathologic correlation with the referring physician.
+        - link [ref=f48e169] [cursor=pointer]:
+          - /url: consultations-second-opinions.html
+    - link "Physician Portal" [ref=f48e174] [cursor=pointer]:
+      - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - generic [ref=f48e176]:
+    - generic [ref=f48e177]: Take the Next Step
+    - heading "Take the Next Step with Colorado Skin Pathology" [level=2] [ref=f48e178]
+    - paragraph [ref=f48e179]: Whether you're evaluating a new dermatopathology laboratory or looking to establish a trusted pathology partnership, our team is here to answer your questions and discuss how Colorado Skin Pathology can support your practice.
+    - generic [ref=f48e180]:
+      - link "Submit a Case" [ref=f48e181] [cursor=pointer]:
+        - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - link "Connect With Our Team" [ref=f48e182] [cursor=pointer]:
+        - /url: tel:+13035587090
+  - contentinfo [ref=f48e183]:
+    - generic [ref=f48e184]:
+      - generic [ref=f48e185]:
+        - generic [ref=f48e186]:
+          - img "Colorado Skin Pathology" [ref=f48e187]
+          - paragraph [ref=f48e188]: Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.
+          - generic [ref=f48e189]:
+            - link "Colorado Skin Pathology on Facebook" [ref=f48e190] [cursor=pointer]:
+              - /url: https://www.facebook.com/CoSkinPath/
+            - link "Colorado Skin Pathology on LinkedIn" [ref=f48e193] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/colorado-skin-path
+        - generic [ref=f48e196]:
+          - heading "Contact" [level=4] [ref=f48e197]
+          - paragraph [ref=f48e198]: 206 W County Line Road, Suite 245Highlands Ranch, CO 80129
+          - paragraph [ref=f48e199]:
+            - 'link "Phone: 303.558.7090" [ref=f48e200] [cursor=pointer]':
+              - /url: tel:+13035587090
+            - text: "Fax: 303.997.2115"
+            - link "lab@coskinpath.com" [ref=f48e201] [cursor=pointer]:
+              - /url: mailto:lab@coskinpath.com
+        - generic [ref=f48e202]:
+          - heading "Navigate" [level=4] [ref=f48e203]
+          - paragraph [ref=f48e204]:
+            - link "Home" [ref=f48e205] [cursor=pointer]:
+              - /url: home.html
+            - link "About" [ref=f48e206] [cursor=pointer]:
+              - /url: about.html
+            - link "Services" [ref=f48e207] [cursor=pointer]:
+              - /url: home.html#services
+            - link "For Clinicians" [ref=f48e208] [cursor=pointer]:
+              - /url: "#"
+            - link "For Patients" [ref=f48e209] [cursor=pointer]:
+              - /url: "#"
+            - link "Contact" [ref=f48e210] [cursor=pointer]:
+              - /url: contact.html
+        - generic [ref=f48e211]:
+          - heading "Physicians" [level=4] [ref=f48e212]
+          - paragraph [ref=f48e213]:
+            - link "Physician Portal" [ref=f48e214] [cursor=pointer]:
+              - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - generic [ref=f48e215]:
+        - generic [ref=f48e216]: © 2026 Colorado Skin Pathology. All rights reserved.
+        - link "Accessibility Statement" [ref=f48e217] [cursor=pointer]:
+          - /url: "#"

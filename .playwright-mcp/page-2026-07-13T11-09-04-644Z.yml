@@ -1,0 +1,132 @@
+- generic [active] [ref=f154e1]:
+  - generic [ref=f154e3]:
+    - generic [ref=f154e4]:
+      - link "303.558.7090" [ref=f154e5] [cursor=pointer]:
+        - /url: tel:+13035587090
+      - generic [ref=f154e8]: 206 W County Line Road, Suite 245, Highlands Ranch, CO 80129
+    - link "lab@coskinpath.com" [ref=f154e10] [cursor=pointer]:
+      - /url: mailto:lab@coskinpath.com
+  - banner [ref=f154e11]:
+    - generic [ref=f154e12]:
+      - link [ref=f154e13] [cursor=pointer]:
+        - /url: home.html
+        - img "Colorado Skin Pathology" [ref=f154e14]
+      - navigation [ref=f154e15]:
+        - list [ref=f154e16]:
+          - listitem [ref=f154e17]:
+            - link "Home" [ref=f154e18] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f154e19]:
+            - link "About" [ref=f154e20] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=f154e21]:
+            - button "Services" [ref=f154e22] [cursor=pointer]
+          - listitem [ref=f154e25]:
+            - link "Contact" [ref=f154e26] [cursor=pointer]:
+              - /url: contact.html
+      - generic [ref=f154e27]:
+        - link "Call the Lab" [ref=f154e28] [cursor=pointer]:
+          - /url: tel:+13035587090
+        - link "Physician Portal" [ref=f154e29] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - generic [ref=f154e30]:
+    - img "A gloved hand on the fine-focus knob of a microscope, with a stained tissue section clipped on the stage" [ref=f154e32]
+    - generic [ref=f154e34]:
+      - heading "Immunohistochemistry (IHC) & Special Stains" [level=1] [ref=f154e35]
+      - paragraph [ref=f154e36]: Some differentials cannot be settled by morphology alone. When an H&E section leaves a genuine question open — a melanocytic lesion with ambiguous features, a poorly differentiated tumor of uncertain lineage, an infiltrate that could be reactive or neoplastic — immunohistochemistry and special stains supply the additional evidence. Colorado Skin Pathology runs IHC on the Leica Bond Max, with multiplex antibody capability for selected applications, and every protocol is independently validated and verified before it is used on a clinical case.
+      - generic [ref=f154e37]:
+        - link "Submit a Case" [ref=f154e38] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+        - link "Connect With Our Team" [ref=f154e39] [cursor=pointer]:
+          - /url: tel:+13035587090
+  - generic [ref=f154e41]:
+    - heading "Two Tools, One Standard" [level=2] [ref=f154e43]
+    - generic [ref=f154e44]:
+      - paragraph [ref=f154e50]:
+        - strong [ref=f154e51]: Immunohistochemistry (IHC)
+        - text: uses labeled antibodies to detect specific proteins within a tissue section, revealing information about a cell's origin, lineage, or behavior that isn't visible on a standard H&E stain. Colorado Skin Pathology runs IHC on a
+        - strong [ref=f154e52]: Leica Bond Max
+        - text: platform, which supports multiplex antibody capability for selected applications — allowing more than one marker to be evaluated on a single section where the case calls for it.
+      - paragraph [ref=f154e58]:
+        - strong [ref=f154e59]: Special stains
+        - text: — histochemical stains beyond H&E, such as those used to highlight fungal organisms, connective tissue, or specific cellular elements — remain a workhorse tool in dermatopathology precisely because they answer narrow, specific questions quickly.
+    - paragraph [ref=f154e60]: Both are used selectively, ordered by the interpreting dermatopathologist when the differential warrants them — not applied by default to every case.
+  - generic [ref=f154e62]:
+    - generic [ref=f154e63]:
+      - heading "Where Morphology Alone Leaves a Question Open" [level=2] [ref=f154e64]
+      - paragraph [ref=f154e65]: "IHC earns its place in a workup when the H&E findings are genuinely ambiguous, not as a routine add-on. Common scenarios in dermatopathology include:"
+    - list [ref=f154e66]:
+      - listitem [ref=f154e67]:
+        - paragraph [ref=f154e73]:
+          - strong [ref=f154e74]: Melanocytic lesions with ambiguous features.
+          - text: When a melanocytic proliferation sits in a gray zone between a benign nevus and melanoma, immunostains for melanocytic differentiation and proliferation activity can help clarify the distinction alongside the morphologic findings.
+      - listitem [ref=f154e75]:
+        - paragraph [ref=f154e81]:
+          - strong [ref=f154e82]: Poorly differentiated malignancies.
+          - text: When a tumor's cell of origin isn't apparent from architecture and cytology alone, lineage-specific immunostains can help establish whether the process is epithelial, melanocytic, or of another origin — which directly affects how the case is classified and reported.
+      - listitem [ref=f154e83]:
+        - paragraph [ref=f154e89]:
+          - strong [ref=f154e90]: Lymphoid infiltrates.
+          - text: Distinguishing a reactive lymphoid infiltrate from a cutaneous lymphoproliferative process can require immunophenotyping to characterize the population involved, in conjunction with the clinical picture.
+    - paragraph [ref=f154e91]:
+      - text: In each case, IHC doesn't replace the pathologist's morphologic judgment — see the
+      - link "Dermatopathology service page" [ref=f154e92] [cursor=pointer]:
+        - /url: dermatopathology.html
+      - text: for how that judgment is applied — it gives it additional evidence to work with.
+  - generic [ref=f154e95]:
+    - heading "Every Protocol Verified, Not Assumed" [level=2] [ref=f154e97]
+    - generic [ref=f154e99]:
+      - paragraph [ref=f154e100]: An IHC result is only as trustworthy as the protocol behind it. At Colorado Skin Pathology, every special stain and antibody protocol is independently validated and verified before it is used on a clinical case — confirming that the stain performs as expected on known positive and negative tissue before it is ever run on a patient specimen.
+      - paragraph [ref=f154e101]: That is a deliberate contrast with running an antibody or stain on a vendor's default calibration and assuming it transfers cleanly to a new laboratory's tissue-processing conditions, reagents, and equipment. Validation is a laboratory-specific exercise, and it is treated as one here.
+  - generic [ref=f154e103]:
+    - heading "Take the Next Step with Colorado Skin Pathology" [level=2] [ref=f154e104]
+    - paragraph [ref=f154e105]: Whether you're evaluating a new dermatopathology laboratory or looking to establish a trusted pathology partnership, our team is here to answer your questions and discuss how Colorado Skin Pathology can support your practice.
+    - generic [ref=f154e106]:
+      - link "Submit a Case" [ref=f154e107] [cursor=pointer]:
+        - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - link "Connect With Our Team" [ref=f154e108] [cursor=pointer]:
+        - /url: tel:+13035587090
+  - contentinfo [ref=f154e109]:
+    - generic [ref=f154e110]:
+      - generic [ref=f154e111]:
+        - generic [ref=f154e112]:
+          - img "Colorado Skin Pathology" [ref=f154e113]
+          - paragraph [ref=f154e114]: Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.
+          - generic [ref=f154e115]:
+            - link "Colorado Skin Pathology on Facebook" [ref=f154e116] [cursor=pointer]:
+              - /url: https://www.facebook.com/CoSkinPath/
+            - link "Colorado Skin Pathology on LinkedIn" [ref=f154e119] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/colorado-skin-path
+        - generic [ref=f154e122]:
+          - heading "Contact" [level=2] [ref=f154e123]
+          - paragraph [ref=f154e124]: 206 W County Line Road, Suite 245Highlands Ranch, CO 80129
+          - paragraph [ref=f154e125]:
+            - 'link "Phone: 303.558.7090" [ref=f154e126] [cursor=pointer]':
+              - /url: tel:+13035587090
+            - text: "Fax: 303.997.2115"
+            - link "lab@coskinpath.com" [ref=f154e127] [cursor=pointer]:
+              - /url: mailto:lab@coskinpath.com
+        - generic [ref=f154e128]:
+          - heading "Navigate" [level=2] [ref=f154e129]
+          - paragraph [ref=f154e130]:
+            - link "Home" [ref=f154e131] [cursor=pointer]:
+              - /url: home.html
+            - link "About" [ref=f154e132] [cursor=pointer]:
+              - /url: about.html
+            - generic [ref=f154e133]: Services
+            - link "Dermatopathology" [ref=f154e134] [cursor=pointer]:
+              - /url: dermatopathology.html
+            - link "Histology Laboratory Services" [ref=f154e135] [cursor=pointer]:
+              - /url: histology.html
+            - link "Immunohistochemistry (IHC) & Special Stains" [ref=f154e136] [cursor=pointer]:
+              - /url: ihc-special-stains.html
+            - link "Consultations & Second Opinions" [ref=f154e137] [cursor=pointer]:
+              - /url: consultations-second-opinions.html
+            - link "Contact" [ref=f154e138] [cursor=pointer]:
+              - /url: contact.html
+        - generic [ref=f154e139]:
+          - heading "Physicians" [level=2] [ref=f154e140]
+          - paragraph [ref=f154e141]:
+            - link "Physician Portal" [ref=f154e142] [cursor=pointer]:
+              - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - generic [ref=f154e143]: © 2026 Colorado Skin Pathology. All rights reserved.

@@ -1,0 +1,120 @@
+- generic [active] [ref=f145e1]:
+  - generic [ref=f145e3]:
+    - generic [ref=f145e4]:
+      - link "303.558.7090" [ref=f145e5] [cursor=pointer]:
+        - /url: tel:+13035587090
+      - generic [ref=f145e8]: 206 W County Line Road, Suite 245, Highlands Ranch, CO 80129
+    - link "lab@coskinpath.com" [ref=f145e10] [cursor=pointer]:
+      - /url: mailto:lab@coskinpath.com
+  - banner [ref=f145e11]:
+    - generic [ref=f145e12]:
+      - link [ref=f145e13] [cursor=pointer]:
+        - /url: home.html
+        - img "Colorado Skin Pathology" [ref=f145e14]
+      - navigation [ref=f145e15]:
+        - list [ref=f145e16]:
+          - listitem [ref=f145e17]:
+            - link "Home" [ref=f145e18] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f145e19]:
+            - link "About" [ref=f145e20] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=f145e21]:
+            - button "Services" [ref=f145e22] [cursor=pointer]
+          - listitem [ref=f145e25]:
+            - link "Contact" [ref=f145e26] [cursor=pointer]:
+              - /url: contact.html
+      - generic [ref=f145e27]:
+        - link "Call the Lab" [ref=f145e28] [cursor=pointer]:
+          - /url: tel:+13035587090
+        - link "Physician Portal" [ref=f145e29] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - generic [ref=f145e30]:
+    - img "The Colorado Skin Pathology laboratory bench with its instrumentation" [ref=f145e32]
+    - generic [ref=f145e34]:
+      - generic [ref=f145e35]: Contact Colorado Skin Pathology
+      - heading "Let's Build a Better Pathology Partnership" [level=1] [ref=f145e36]
+      - paragraph [ref=f145e37]: Whether you're looking for a specialized dermatopathology laboratory, have questions about our services, or are exploring a new diagnostic partner, we're here to help. Connect with our team to learn how Colorado Skin Pathology can support your practice with responsive collaboration and dependable diagnostic services.
+  - generic [ref=f145e39]:
+    - generic [ref=f145e40]:
+      - heading "Get in Touch" [level=2] [ref=f145e41]
+      - paragraph [ref=f145e42]: Have questions about our laboratory services or are interested in partnering with Colorado Skin Pathology? Complete the form below, and let's start the conversation.
+    - generic [ref=f145e43]:
+      - generic [ref=f145e45]:
+        - generic [ref=f145e46]:
+          - generic [ref=f145e47]:
+            - generic [ref=f145e48]: Full Name
+            - textbox "Full Name" [ref=f145e49]
+          - generic [ref=f145e50]:
+            - generic [ref=f145e51]: Email Address
+            - textbox "Email Address" [ref=f145e52]
+          - generic [ref=f145e53]:
+            - generic [ref=f145e54]: Phone Number
+            - textbox "Phone Number" [ref=f145e55]
+          - generic [ref=f145e56]:
+            - generic [ref=f145e57]: Request Type
+            - combobox "Request Type" [ref=f145e58]:
+              - option "Select a request type" [disabled] [selected]
+          - generic [ref=f145e59]:
+            - generic [ref=f145e60]: Message
+            - textbox "Message" [ref=f145e61]
+        - button "Send Message" [ref=f145e62] [cursor=pointer]
+      - generic [ref=f145e63]:
+        - generic [ref=f145e64]:
+          - heading "Colorado Skin Pathology" [level=3] [ref=f145e65]
+          - paragraph [ref=f145e70]: 206 W County Line Road, Suite 245Highlands Ranch, CO 80129
+          - paragraph [ref=f145e74]:
+            - 'link "Phone: 303.558.7090" [ref=f145e75] [cursor=pointer]':
+              - /url: tel:+13035587090
+            - text: "Fax: 303.997.2115"
+          - paragraph [ref=f145e80]:
+            - link "lab@coskinpath.com" [ref=f145e81] [cursor=pointer]:
+              - /url: mailto:lab@coskinpath.com
+          - link "Physician Portal" [ref=f145e82] [cursor=pointer]:
+            - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+        - iframe [ref=f145e84]:
+          
+  - contentinfo [ref=f145e85]:
+    - generic [ref=f145e86]:
+      - generic [ref=f145e87]:
+        - generic [ref=f145e88]:
+          - img "Colorado Skin Pathology" [ref=f145e89]
+          - paragraph [ref=f145e90]: Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.
+          - generic [ref=f145e91]:
+            - link "Colorado Skin Pathology on Facebook" [ref=f145e92] [cursor=pointer]:
+              - /url: https://www.facebook.com/CoSkinPath/
+            - link "Colorado Skin Pathology on LinkedIn" [ref=f145e95] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/colorado-skin-path
+        - generic [ref=f145e98]:
+          - heading "Contact" [level=2] [ref=f145e99]
+          - paragraph [ref=f145e100]: 206 W County Line Road, Suite 245Highlands Ranch, CO 80129
+          - paragraph [ref=f145e101]:
+            - 'link "Phone: 303.558.7090" [ref=f145e102] [cursor=pointer]':
+              - /url: tel:+13035587090
+            - text: "Fax: 303.997.2115"
+            - link "lab@coskinpath.com" [ref=f145e103] [cursor=pointer]:
+              - /url: mailto:lab@coskinpath.com
+        - generic [ref=f145e104]:
+          - heading "Navigate" [level=2] [ref=f145e105]
+          - paragraph [ref=f145e106]:
+            - link "Home" [ref=f145e107] [cursor=pointer]:
+              - /url: home.html
+            - link "About" [ref=f145e108] [cursor=pointer]:
+              - /url: about.html
+            - generic [ref=f145e109]: Services
+            - link "Dermatopathology" [ref=f145e110] [cursor=pointer]:
+              - /url: dermatopathology.html
+            - link "Histology Laboratory Services" [ref=f145e111] [cursor=pointer]:
+              - /url: histology.html
+            - link "Immunohistochemistry (IHC) & Special Stains" [ref=f145e112] [cursor=pointer]:
+              - /url: ihc-special-stains.html
+            - link "Consultations & Second Opinions" [ref=f145e113] [cursor=pointer]:
+              - /url: consultations-second-opinions.html
+            - link "Contact" [ref=f145e114] [cursor=pointer]:
+              - /url: contact.html
+        - generic [ref=f145e115]:
+          - heading "Physicians" [level=2] [ref=f145e116]
+          - paragraph [ref=f145e117]:
+            - link "Physician Portal" [ref=f145e118] [cursor=pointer]:
+              - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - generic [ref=f145e119]: © 2026 Colorado Skin Pathology. All rights reserved.

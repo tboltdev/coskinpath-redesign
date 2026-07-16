@@ -1,0 +1,414 @@
+- generic [active]:
+  - generic [ref=f23e1]:
+    - banner [ref=f23e2]:
+      - navigation [ref=f23e4]:
+        - link [ref=f23e5] [cursor=pointer]:
+          - /url: index.html
+          - figure [ref=f23e6]:
+            - img "logo-icon" [ref=f23e7]
+        - list [ref=f23e9]:
+          - listitem [ref=f23e10]:
+            - link "Home" [ref=f23e11] [cursor=pointer]:
+              - /url: index.html
+          - listitem [ref=f23e12]:
+            - link "About" [ref=f23e13] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=f23e14]:
+            - link "Services" [ref=f23e15] [cursor=pointer]:
+              - /url: services.html
+          - listitem [ref=f23e16]:
+            - button "Pages" [ref=f23e17] [cursor=pointer]
+          - listitem [ref=f23e18]:
+            - button "Blog" [ref=f23e19] [cursor=pointer]
+          - listitem [ref=f23e20]:
+            - link "Pricing" [ref=f23e21] [cursor=pointer]:
+              - /url: pricing.html
+        - list [ref=f23e23]:
+          - listitem [ref=f23e24]:
+            - figure [ref=f23e25]:
+              - img "image" [ref=f23e26]
+            - link "+5689 2589 6325" [ref=f23e27] [cursor=pointer]:
+              - /url: tel:+568925896325
+          - listitem [ref=f23e29]:
+            - link [ref=f23e30] [cursor=pointer]:
+              - /url: contact.html
+              - text: Contact Us
+              - img "up-right-arrow" [ref=f23e32]
+    - generic [ref=f23e35]:
+      - generic [ref=f23e36]:
+        - figure:
+          - img "vector" [ref=f23e37]
+        - generic [ref=f23e38]:
+          - generic [ref=f23e39]: 24/7 Service Avaialble
+          - heading "Accurate Testing. Reliable Results." [level=1] [ref=f23e40]
+          - paragraph [ref=f23e41]: Trusted, Certified & Accurate Results for Medical & Environmental Analysis.
+          - link [ref=f23e42] [cursor=pointer]:
+            - /url: login.html
+            - text: Get a Test
+            - img "up-right-arrow" [ref=f23e44]
+          - link [ref=f23e45] [cursor=pointer]:
+            - /url: services.html
+            - text: View Services
+            - img "up-right-arrow" [ref=f23e47]
+        - generic [ref=f23e48]:
+          - link [ref=f23e50] [cursor=pointer]:
+            - /url: https://video-previews.elements.envatousercontent.com/9719cd1d-e687-4a9a-ab2b-368674345304/watermarked_preview/watermarked_preview.mp4
+            - figure [ref=f23e52]:
+              - img "video-icon" [ref=f23e53]
+          - generic [ref=f23e54]:
+            - generic [ref=f23e55]:
+              - img "icon" [ref=f23e56]
+              - img "icon" [ref=f23e57]
+              - img "icon" [ref=f23e58]
+              - img "icon" [ref=f23e59]
+            - generic [ref=f23e60]:
+              - generic [ref=f23e61]: "1"
+              - generic [ref=f23e62]: k
+              - superscript [ref=f23e63]: +
+              - generic [ref=f23e64]: Happy clients with positive reviews.
+      - generic:
+        - generic [ref=f23e65]:
+          - generic [ref=f23e66]: 
+          - text: Blood Test
+        - generic [ref=f23e67]:
+          - generic [ref=f23e68]: 
+          - text: Medical Test
+        - generic [ref=f23e69]:
+          - generic [ref=f23e70]: 
+          - text: Diabetes Test
+      - link [ref=f23e72] [cursor=pointer]:
+        - /url: "#about"
+        - figure [ref=f23e73]:
+          - img "image" [ref=f23e74]
+  - generic [ref=f23e77]:
+    - generic [ref=f23e78]:
+      - generic [ref=f23e79]: About Us
+      - heading "Delivering Trusted Laboratory Testing Through Scientific Expertise." [level=2] [ref=f23e80]
+    - generic [ref=f23e81]:
+      - generic [ref=f23e83]:
+        - heading "Combining Advanced Diagnostics With Decades of Experience." [level=5] [ref=f23e84]
+        - paragraph [ref=f23e85]: At the heart of our laboratory is a commitment to accuracy, innovation, and patient care. By combining state-of-the-art diagnostic equipment with a highly skilled team of medical professionals, we ensure that every test result is both reliable and timely.
+        - link [ref=f23e86] [cursor=pointer]:
+          - /url: about.html
+          - text: Read More
+          - img "up-right-arrow" [ref=f23e88]
+      - generic [ref=f23e90]:
+        - figure [ref=f23e91]:
+          - img "icon" [ref=f23e92]
+        - figure [ref=f23e93]:
+          - img "image" [ref=f23e94]
+        - generic [ref=f23e95]:
+          - figure [ref=f23e96]:
+            - img "image" [ref=f23e97]
+          - generic [ref=f23e98]:
+            - generic [ref=f23e99]:
+              - generic [ref=f23e100]: "1"
+              - generic [ref=f23e101]: +
+              - paragraph [ref=f23e102]: Tests Done
+            - generic [ref=f23e103]:
+              - generic [ref=f23e104]: "1"
+              - generic [ref=f23e105]: +
+              - paragraph [ref=f23e106]: Employees
+            - generic [ref=f23e107]:
+              - generic [ref=f23e108]: "1"
+              - generic [ref=f23e109]: +
+              - paragraph [ref=f23e110]: Years Experience
+  - generic [ref=f23e112]:
+    - figure:
+      - img "vector" [ref=f23e113]
+    - generic [ref=f23e114]:
+      - generic [ref=f23e115]:
+        - generic [ref=f23e117]:
+          - generic [ref=f23e118]: Our Testing Services
+          - heading "We Offer a Wide Range of Clinical & Diagnostic Tests" [level=2] [ref=f23e119]
+        - paragraph [ref=f23e122]: Our lab provides accurate, fast, and comprehensive testing services. From routine checkups to specialized diagnostics, we cover it all. Trusted by healthcare providers and patients alike for reliable results every time.
+      - generic [ref=f23e123]:
+        - text:  
+        - generic [ref=f23e174]:
+          - button [ref=f23e175] [cursor=pointer]
+          - button [ref=f23e177] [cursor=pointer]
+          - button [ref=f23e179] [cursor=pointer]
+  - link [ref=f23e189] [cursor=pointer]:
+    - /url: https://video-previews.elements.envatousercontent.com/9719cd1d-e687-4a9a-ab2b-368674345304/watermarked_preview/watermarked_preview.mp4
+    - figure [ref=f23e191]:
+      - img "video-icon" [ref=f23e192]
+  - generic [ref=f23e195]:
+    - generic [ref=f23e196]:
+      - generic [ref=f23e197]: Pricing Plans
+      - heading "Choose From Our Standard Packages or Customize Your Test Panel." [level=2] [ref=f23e198]
+    - generic [ref=f23e199]:
+      - generic [ref=f23e201]:
+        - generic [ref=f23e202]:
+          - figure [ref=f23e203]:
+            - img "icon" [ref=f23e204]
+          - heading "Basic" [level=4] [ref=f23e205]
+          - paragraph [ref=f23e206]: A simple package for essential health monitoring.
+          - generic [ref=f23e207]:
+            - generic [ref=f23e208]: "Starting at:"
+            - superscript: $
+            - generic [ref=f23e209]: "49"
+            - generic [ref=f23e210]: /mo
+        - generic [ref=f23e211]:
+          - list [ref=f23e212]:
+            - listitem [ref=f23e213]:
+              - generic [ref=f23e214]: 
+              - text: Complete Blood Count (CBC)
+            - listitem [ref=f23e215]:
+              - generic [ref=f23e216]: 
+              - text: Blood Sugar (Fasting)
+            - listitem [ref=f23e217]:
+              - generic [ref=f23e218]: 
+              - text: Lipid Profile (Cholesterol)
+            - listitem [ref=f23e219]:
+              - generic [ref=f23e220]: 
+              - text: Kidney Function Test
+          - link [ref=f23e221] [cursor=pointer]:
+            - /url: pricing.html
+            - text: Get Started
+            - img "up-right-arrow" [ref=f23e223]
+      - generic [ref=f23e225]:
+        - generic [ref=f23e226]:
+          - figure [ref=f23e227]:
+            - img "icon" [ref=f23e228]
+          - heading "Standard" [level=4] [ref=f23e229]
+          - paragraph [ref=f23e230]: A comprehensive panel covering key health indicators.
+          - generic [ref=f23e231]:
+            - generic [ref=f23e232]: "Starting at:"
+            - superscript: $
+            - generic [ref=f23e233]: "79"
+            - generic [ref=f23e234]: /mo
+        - generic [ref=f23e235]:
+          - list [ref=f23e236]:
+            - listitem [ref=f23e237]:
+              - generic [ref=f23e238]: 
+              - text: Liver Function Test
+            - listitem [ref=f23e239]:
+              - generic [ref=f23e240]: 
+              - text: Thyroid Profile (T3, T4, TSH)
+            - listitem [ref=f23e241]:
+              - generic [ref=f23e242]: 
+              - text: Vitamin D & B12 Screening
+            - listitem [ref=f23e243]:
+              - generic [ref=f23e244]: 
+              - text: Priority Support & Reporting
+          - link [ref=f23e245] [cursor=pointer]:
+            - /url: pricing.html
+            - text: Get Started
+            - img "up-right-arrow" [ref=f23e247]
+      - generic [ref=f23e249]:
+        - generic [ref=f23e250]:
+          - figure [ref=f23e251]:
+            - img "icon" [ref=f23e252]
+          - heading "Advanced" [level=4] [ref=f23e253]
+          - paragraph [ref=f23e254]: An in-depth package for complete health insights.
+          - generic [ref=f23e255]:
+            - generic [ref=f23e256]: "Starting at:"
+            - superscript: $
+            - generic [ref=f23e257]: "99"
+            - generic [ref=f23e258]: /mo
+        - generic [ref=f23e259]:
+          - list [ref=f23e260]:
+            - listitem [ref=f23e261]:
+              - generic [ref=f23e262]: 
+              - text: All Standard Package Tests
+            - listitem [ref=f23e263]:
+              - generic [ref=f23e264]: 
+              - text: Iron & Ferritin Levels
+            - listitem [ref=f23e265]:
+              - generic [ref=f23e266]: 
+              - text: Cardiac Risk Markers
+            - listitem [ref=f23e267]:
+              - generic [ref=f23e268]: 
+              - text: Consultation with Lab Expert
+          - link [ref=f23e269] [cursor=pointer]:
+            - /url: pricing.html
+            - text: Get Started
+            - img "up-right-arrow" [ref=f23e271]
+  - generic [ref=f23e273]:
+    - figure:
+      - img "vector" [ref=f23e274]
+    - generic [ref=f23e276]:
+      - generic [ref=f23e278]:
+        - figure [ref=f23e279]:
+          - img "image" [ref=f23e280]
+        - generic [ref=f23e281]:
+          - heading "Opening Hours" [level=6] [ref=f23e282]
+          - list [ref=f23e283]:
+            - listitem [ref=f23e284]:
+              - generic [ref=f23e285]: Monday - Friday
+              - generic [ref=f23e286]: 8:00 am - 9:00 pm
+            - listitem [ref=f23e287]:
+              - generic [ref=f23e288]: Saturday
+              - generic [ref=f23e289]: 9:00 am - 6:00 pm
+            - listitem [ref=f23e290]:
+              - generic [ref=f23e291]: Sunday
+              - generic [ref=f23e292]: Closed
+      - generic [ref=f23e294]:
+        - generic [ref=f23e295]:
+          - generic [ref=f23e296]: Why Choose Us
+          - heading "Delivering Trusted Lab Results Through Expertise." [level=2] [ref=f23e297]
+          - paragraph [ref=f23e298]: Our laboratory combines advanced diagnostic technology with a team of certified professionals to ensure every test result is accurate and reliable We prioritize speed compromising quality, delivering results that support.
+        - generic [ref=f23e299]:
+          - list [ref=f23e300]:
+            - listitem [ref=f23e301]:
+              - figure [ref=f23e302]:
+                - img "icon" [ref=f23e303]
+              - generic [ref=f23e304]:
+                - heading "Certified & Accredited Labs" [level=6] [ref=f23e305]
+                - paragraph [ref=f23e306]: All tests are performed in ISO-certified.
+            - listitem [ref=f23e307]:
+              - figure [ref=f23e308]:
+                - img "icon" [ref=f23e309]
+              - generic [ref=f23e310]:
+                - heading "Secure Online Reports" [level=6] [ref=f23e311]
+                - paragraph [ref=f23e312]: Access your test results anytime anywhere.
+            - listitem [ref=f23e313]:
+              - figure [ref=f23e314]:
+                - img "icon" [ref=f23e315]
+              - generic [ref=f23e316]:
+                - heading "Experienced Pathologists" [level=6] [ref=f23e317]
+                - paragraph [ref=f23e318]: Our team of highly qualified pathologists.
+          - figure [ref=f23e319]:
+            - img "image" [ref=f23e320]
+  - generic [ref=f23e323]:
+    - generic [ref=f23e324]:
+      - generic [ref=f23e325]: Clients Reviews
+      - heading "What Our Patients Say About Their Experience With Us" [level=2] [ref=f23e326]
+    - generic [ref=f23e327]:
+      - text:  
+      - generic [ref=f23e354]:
+        - button [ref=f23e355] [cursor=pointer]
+        - button [ref=f23e357] [cursor=pointer]
+        - button [ref=f23e359] [cursor=pointer]
+  - generic [ref=f23e362]:
+    - figure:
+      - img "vector" [ref=f23e363]
+    - generic [ref=f23e364]:
+      - generic [ref=f23e365]:
+        - generic [ref=f23e367]:
+          - generic [ref=f23e368]: Latest Blog Posts
+          - heading "Expert Articles on Wellness, Testing & Prevention" [level=2] [ref=f23e369]
+        - paragraph [ref=f23e372]: Stay informed with expert-written articles covering a wide range of health topics—from routine lab tests and disease prevention to wellness tips and the latest advancements in diagnostics. Our blog is designed to help you understand your health better,
+      - generic [ref=f23e373]:
+        - generic [ref=f23e375]:
+          - figure [ref=f23e376]:
+            - img "article" [ref=f23e377]
+          - generic [ref=f23e378]:
+            - generic [ref=f23e379]: By Admin | May 1, 2025
+            - link [ref=f23e380] [cursor=pointer]:
+              - /url: single-blog.html
+              - heading "Understanding Your Blood Test Results." [level=5] [ref=f23e381]
+            - link "Read more" [ref=f23e382] [cursor=pointer]:
+              - /url: single-blog.html
+        - generic [ref=f23e384]:
+          - figure [ref=f23e385]:
+            - img "article" [ref=f23e386]
+          - generic [ref=f23e387]:
+            - generic [ref=f23e388]: By Admin | June 3, 2025
+            - link [ref=f23e389] [cursor=pointer]:
+              - /url: single-blog.html
+              - heading "Importance of Regular Health Screenings After 30." [level=5] [ref=f23e390]
+            - link "Read more" [ref=f23e391] [cursor=pointer]:
+              - /url: single-blog.html
+        - generic [ref=f23e393]:
+          - figure [ref=f23e394]:
+            - img "article" [ref=f23e395]
+          - generic [ref=f23e396]:
+            - generic [ref=f23e397]: By Admin | Apr 4, 2025
+            - link [ref=f23e398] [cursor=pointer]:
+              - /url: single-blog.html
+              - heading "Lab Testing Help Personalize Wellness Plan." [level=5] [ref=f23e399]
+            - link "Read more" [ref=f23e400] [cursor=pointer]:
+              - /url: single-blog.html
+  - generic [ref=f23e404]:
+    - generic [ref=f23e405]:
+      - generic [ref=f23e406]: Get Started
+      - heading "Take Control of Your Health With Trusted, Reliable Lab Testing" [level=2] [ref=f23e407]
+    - generic [ref=f23e408]:
+      - link [ref=f23e409] [cursor=pointer]:
+        - /url: login.html
+        - text: Get a Test
+        - img "up-right-arrow" [ref=f23e411]
+      - link [ref=f23e412] [cursor=pointer]:
+        - /url: join-now.html
+        - text: Learn More
+        - img "up-right-arrow" [ref=f23e414]
+  - generic [ref=f23e417]:
+    - figure:
+      - img "vector" [ref=f23e418]
+    - figure:
+      - img "vector" [ref=f23e419]
+    - generic [ref=f23e420]:
+      - generic [ref=f23e422]:
+        - generic [ref=f23e424]:
+          - link [ref=f23e425] [cursor=pointer]:
+            - /url: ./index.html
+            - figure [ref=f23e426]:
+              - img "image" [ref=f23e427]
+          - paragraph [ref=f23e428]: Subscribe to Our Newsletter For Latest Updates.
+          - generic [ref=f23e429]:
+            - generic [ref=f23e430]:
+              - textbox "Enter Email Address" [ref=f23e431]
+              - button [ref=f23e432] [cursor=pointer]:
+                - text: Subscribe
+                - img "up-right-arrow" [ref=f23e434]
+            - generic [ref=f23e436] [cursor=pointer]:
+              - text: I agree to the
+              - link "Privacy Policy" [ref=f23e437]:
+                - /url: privacy-policy.html
+              - text: .
+        - generic [ref=f23e439]:
+          - heading "Navigation" [level=6] [ref=f23e440]
+          - list [ref=f23e441]:
+            - listitem [ref=f23e442]:
+              - generic [ref=f23e443]: 
+              - link "Home" [ref=f23e444] [cursor=pointer]:
+                - /url: index.html
+            - listitem [ref=f23e445]:
+              - generic [ref=f23e446]: 
+              - link "About" [ref=f23e447] [cursor=pointer]:
+                - /url: about.html
+            - listitem [ref=f23e448]:
+              - generic [ref=f23e449]: 
+              - link "Services" [ref=f23e450] [cursor=pointer]:
+                - /url: services.html
+            - listitem [ref=f23e451]:
+              - generic [ref=f23e452]: 
+              - link "Pricing" [ref=f23e453] [cursor=pointer]:
+                - /url: pricing.html
+            - listitem [ref=f23e454]:
+              - generic [ref=f23e455]: 
+              - link "Blog" [ref=f23e456] [cursor=pointer]:
+                - /url: blog.html
+        - generic [ref=f23e458]:
+          - heading "Contact Info" [level=6] [ref=f23e459]
+          - list [ref=f23e460]:
+            - listitem [ref=f23e461]:
+              - generic [ref=f23e462]: 
+              - link "+61 3 8376 6284" [ref=f23e463] [cursor=pointer]:
+                - /url: tel:+61383766284
+            - listitem [ref=f23e464]:
+              - generic [ref=f23e465]: 
+              - link "Info@helixis.com" [ref=f23e466] [cursor=pointer]:
+                - /url: mailto:Info@helixis.com
+            - listitem [ref=f23e467]:
+              - generic [ref=f23e468]: 
+              - link "551 Swanston Street, Melbourne Victoria 3053 Australia" [ref=f23e469] [cursor=pointer]:
+                - /url: https://maps.app.goo.gl/4914bKV6VTJbfvPd7
+            - listitem [ref=f23e470]:
+              - generic [ref=f23e471]: 
+              - paragraph [ref=f23e472]: "Mon - Sat: 9:00 am to 6:00 pm"
+        - generic [ref=f23e474]:
+          - heading "Follow Us" [level=6] [ref=f23e475]
+          - list [ref=f23e476]:
+            - listitem [ref=f23e477]:
+              - link "" [ref=f23e478] [cursor=pointer]:
+                - /url: https://www.facebook.com/
+            - listitem [ref=f23e480]:
+              - link [ref=f23e481] [cursor=pointer]:
+                - /url: https://instagram.com/
+                - generic [ref=f23e482]: 
+            - listitem [ref=f23e483]:
+              - link "" [ref=f23e484] [cursor=pointer]:
+                - /url: https://www.linkedin.com/
+      - paragraph [ref=f23e487]: Copyright © 2025 Helixis. All Rights Reserved.

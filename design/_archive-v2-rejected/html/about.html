@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Colorado Skin Pathology | Our Dermatopathologists</title>
+<meta name="description" content="Meet Dr. Hilary Sillik and Dr. Sarolta Szabo. An independent, CAP-accredited dermatopathology lab in Highlands Ranch, CO, serving Denver-area physicians.">
+<link rel="icon" href="assets/CoSkinPath-Logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   COLORADO SKIN PATHOLOGY — DESIGN TOKENS
+   Single source of truth. See /design/DESIGN.md for the full token table.
+   (Identical token system to home.html — shared design system.)
+   ========================================================================== */
+:root{
+  --color-maroon-900:#63001b;
+  --color-garnet-700:#7d1417;
+  --color-garnet-800:#5c0f11;
+  --color-plum-700:#741b47;
+  --color-plum-500:#a64d79;
+  --color-plum-300:#c17ba0;
+  --color-surface-tint:#faf3f6;
+  --color-border:#e8dee3;
+  --color-ink-900:#222222;
+  --color-body-700:#424242;
+  --color-white:#ffffff;
+  --color-surface:#ffffff;
+  --color-focus:#7d1417;
+
+  --font-heading:'Raleway', sans-serif;
+  --font-body:'Raleway', sans-serif;
+  --font-ui:'Lato', sans-serif;
+
+  --text-display:3.25rem;   --lh-display:1.1;
+  --text-h1:2.5rem;         --lh-h1:1.15;
+  --text-h2:2rem;           --lh-h2:1.25;
+  --text-h3:1.375rem;       --lh-h3:1.35;
+  --text-h4:1.0625rem;      --lh-h4:1.4;
+  --text-body-lg:1.125rem;  --lh-body-lg:1.7;
+  --text-body:1rem;         --lh-body:1.75;
+  --text-caption:0.875rem;  --lh-caption:1.5;
+  --text-nav:0.75rem;
+  --text-button:0.9375rem;
+
+  --space-1:4px;  --space-2:8px;  --space-3:12px; --space-4:16px;
+  --space-5:24px; --space-6:32px; --space-7:48px; --space-8:64px;
+  --space-9:96px; --space-10:128px;
+
+  --radius-sm:4px; --radius-md:8px; --radius-lg:16px; --radius-xl:24px; --radius-full:999px;
+
+  --shadow-xs:0 1px 2px rgba(34,17,23,0.06);
+  --shadow-sm:0 2px 8px rgba(34,17,23,0.08);
+  --shadow-md:0 8px 24px rgba(99,0,27,0.10);
+  --shadow-lg:0 16px 40px rgba(99,0,27,0.16);
+  --shadow-header:0 2px 16px rgba(34,17,23,0.08);
+
+  --transition-fast:150ms cubic-bezier(.4,0,.2,1);
+  --transition-base:220ms cubic-bezier(.4,0,.2,1);
+  --transition-slow:420ms cubic-bezier(.4,0,.2,1);
+
+  --container-max:1280px;
+  --container-pad:clamp(20px, 5vw, 64px);
+  --header-h:88px;
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  font-size:var(--text-body);
+  line-height:var(--lh-body);
+  color:var(--color-body-700);
+  background:var(--color-surface);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{font-family:var(--font-heading);color:var(--color-maroon-900);margin:0 0 var(--space-4);}
+h1{font-size:var(--text-display);line-height:var(--lh-display);font-weight:800;letter-spacing:-0.01em;}
+h2{font-size:var(--text-h2);line-height:var(--lh-h2);font-weight:700;}
+h3{font-size:var(--text-h3);line-height:var(--lh-h3);font-weight:700;}
+h4{font-size:var(--text-h4);line-height:var(--lh-h4);font-weight:700;}
+p{margin:0 0 var(--space-4);}
+p:last-child{margin-bottom:0;}
+.body-lg{font-size:var(--text-body-lg);line-height:var(--lh-body-lg);}
+strong{color:var(--color-maroon-900);font-weight:700;}
+
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--color-maroon-900);color:#fff;padding:var(--space-3) var(--space-5);z-index:200;border-radius:0 0 var(--radius-md) 0;}
+.skip-link:focus{left:0;}
+
+:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px;border-radius:var(--radius-sm);}
+
+.container{max-width:var(--container-max);margin:0 auto;padding-left:var(--container-pad);padding-right:var(--container-pad);}
+.icon{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);
+  font-family:var(--font-ui);font-size:var(--text-button);font-weight:700;letter-spacing:0.01em;
+  padding:14px 28px;border-radius:var(--radius-md);border:2px solid transparent;
+  cursor:pointer;white-space:nowrap;
+  transition:background var(--transition-base), color var(--transition-base), border-color var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
+}
+.btn-primary{background:var(--color-garnet-700);color:#fff;box-shadow:var(--shadow-xs);}
+.btn-primary:hover{background:var(--color-garnet-800);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+.btn-primary:active{transform:translateY(0);box-shadow:var(--shadow-xs);}
+.btn-outline{background:transparent;color:var(--color-maroon-900);border-color:var(--color-maroon-900);}
+.btn-outline:hover{background:var(--color-maroon-900);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-md);}
+.btn-on-dark{background:#fff;color:var(--color-garnet-700);}
+.btn-on-dark:hover{background:var(--color-plum-300);color:var(--color-maroon-900);transform:translateY(-2px);}
+.btn-outline-on-dark{background:transparent;color:#fff;border-color:rgba(255,255,255,0.65);}
+.btn-outline-on-dark:hover{background:#fff;color:var(--color-maroon-900);border-color:#fff;transform:translateY(-2px);}
+
+.site-header{
+  position:sticky;top:0;z-index:100;background:#fff;
+  border-bottom:1px solid var(--color-border);
+  transition:box-shadow var(--transition-base), padding var(--transition-base);
+}
+.site-header.is-scrolled{box-shadow:var(--shadow-header);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--space-5);height:var(--header-h);}
+.logo img{height:40px;width:auto;}
+.main-nav{display:flex;align-items:center;gap:var(--space-6);}
+.nav-list{display:flex;align-items:center;gap:var(--space-5);}
+.nav-list a{
+  font-family:var(--font-ui);font-size:var(--text-nav);font-weight:700;text-transform:uppercase;letter-spacing:0.06em;
+  color:var(--color-ink-900);padding:var(--space-2) 0;position:relative;
+  transition:color var(--transition-base);
+}
+.nav-list a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--color-plum-700);
+  transition:width var(--transition-base);
+}
+.nav-list a:hover, .nav-list a:focus-visible{color:var(--color-plum-700);}
+.nav-list a:hover::after, .nav-list a:focus-visible::after, .nav-list a[aria-current="page"]::after{width:100%;}
+.nav-list a[aria-current="page"]{color:var(--color-garnet-700);}
+.header-actions{display:flex;align-items:center;gap:var(--space-5);}
+.phone-link{display:flex;align-items:center;gap:var(--space-2);font-family:var(--font-ui);font-weight:700;font-size:0.9375rem;color:var(--color-ink-900);transition:color var(--transition-base);}
+.phone-link:hover{color:var(--color-garnet-700);}
+.phone-link .icon{font-size:1.1rem;color:var(--color-garnet-700);}
+.mobile-nav-toggle{display:none;background:none;border:none;padding:var(--space-2);cursor:pointer;color:var(--color-maroon-900);}
+.mobile-nav-toggle .icon{width:28px;height:28px;}
+.mobile-nav-toggle .icon-close{display:none;}
+.mobile-nav-toggle[aria-expanded="true"] .icon-menu{display:none;}
+.mobile-nav-toggle[aria-expanded="true"] .icon-close{display:block;}
+
+.hero{padding:var(--space-9) 0 var(--space-8);background:linear-gradient(180deg,#fff 0%, var(--color-surface-tint) 100%);}
+.hero-inner{display:grid;grid-template-columns:1.05fr 0.95fr;gap:var(--space-9);align-items:center;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:var(--space-4);margin-top:var(--space-6);}
+.hero-media{position:relative;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);}
+.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+.hero-badge-wrap{position:absolute;bottom:var(--space-5);left:var(--space-5);background:#fff;border-radius:var(--radius-md);padding:var(--space-3) var(--space-4);box-shadow:var(--shadow-md);display:flex;align-items:center;gap:var(--space-3);}
+.hero-badge-wrap img{height:34px;width:auto;}
+.hero-badge-text{font-family:var(--font-ui);font-size:0.75rem;font-weight:700;color:var(--color-ink-900);line-height:1.3;}
+
+.trust-bar{background:var(--color-maroon-900);color:#fff;padding:var(--space-6) 0;}
+.trust-bar-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-5);}
+.trust-list{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3) var(--space-6);}
+.trust-list li{display:flex;align-items:center;gap:var(--space-2);font-family:var(--font-ui);font-size:0.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:#fff;}
+.trust-list li .icon{color:var(--color-plum-300);font-size:1rem;flex-shrink:0;}
+.trust-quote{font-family:var(--font-heading);font-style:italic;font-size:1.125rem;color:var(--color-plum-300);white-space:nowrap;}
+
+.section{padding:var(--space-9) 0;}
+.section-alt{background:var(--color-surface-tint);}
+.section-header{max-width:760px;margin:0 auto var(--space-7);text-align:center;}
+.section-header.align-left{text-align:left;margin-left:0;}
+.eyebrow{font-family:var(--font-ui);font-size:var(--text-nav);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-garnet-700);margin-bottom:var(--space-3);display:block;}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-9);align-items:center;}
+.split-reverse{direction:rtl;}
+.split-reverse > *{direction:ltr;}
+.split-media{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md);position:relative;height:100%;min-height:320px;}
+.split-media img{width:100%;height:100%;object-fit:cover;}
+.split-caption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg, rgba(99,0,27,0.82) 0%, rgba(99,0,27,0) 100%);color:#fff;padding:var(--space-6) var(--space-5) var(--space-4);font-family:var(--font-ui);font-size:var(--text-caption);font-weight:700;}
+.placeholder-tag{position:absolute;top:var(--space-3);right:var(--space-3);background:rgba(255,255,255,0.92);color:var(--color-ink-900);font-family:var(--font-ui);font-size:0.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;padding:6px 10px;border-radius:var(--radius-full);z-index:2;}
+.photo-tinted{filter:grayscale(35%) sepia(12%) saturate(150%) hue-rotate(300deg) brightness(0.97);}
+
+.icon-list{display:grid;grid-template-columns:repeat(2, 1fr);gap:var(--space-4) var(--space-6);}
+.icon-list.single-col{grid-template-columns:1fr;max-width:760px;}
+.icon-list-item{display:flex;gap:var(--space-3);align-items:flex-start;}
+.icon-list-item .icon{color:var(--color-garnet-700);flex-shrink:0;margin-top:3px;font-size:1.25rem;background:var(--color-surface-tint);border-radius:var(--radius-full);padding:5px;box-sizing:content-box;}
+.icon-list-item p{margin:0;}
+.list-lead{font-family:var(--font-ui);font-weight:700;color:var(--color-ink-900);text-transform:uppercase;font-size:0.8125rem;letter-spacing:0.04em;margin-bottom:var(--space-4);display:block;}
+
+.card-grid{display:grid;grid-template-columns:repeat(4, 1fr);gap:var(--space-5);}
+.service-card{
+  background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-lg);
+  padding:var(--space-6) var(--space-5);display:flex;flex-direction:column;height:100%;
+  transition:transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--color-plum-300);}
+.card-icon{width:52px;height:52px;border-radius:var(--radius-md);background:var(--color-maroon-900);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:var(--space-5);transition:background var(--transition-base), transform var(--transition-base);}
+.card-icon .icon{font-size:1.5rem;}
+.service-card:hover .card-icon{background:var(--color-garnet-700);transform:scale(1.06);}
+.service-card h3{font-size:1.1875rem;margin-bottom:var(--space-3);}
+.service-card p{font-size:0.9375rem;line-height:1.65;flex-grow:1;}
+.card-link{margin-top:var(--space-4);font-family:var(--font-ui);font-weight:700;font-size:0.875rem;color:var(--color-garnet-700);display:inline-flex;align-items:center;gap:6px;}
+.card-link span{transition:transform var(--transition-base);display:inline-block;}
+.service-card:hover .card-link span{transform:translateX(4px);}
+
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:var(--space-6);}
+.feature-item{display:flex;gap:var(--space-4);}
+.feature-icon{width:48px;height:48px;border-radius:var(--radius-full);background:var(--color-surface-tint);color:var(--color-plum-700);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.feature-icon .icon{font-size:1.375rem;}
+.feature-item h3{font-size:1.125rem;margin-bottom:var(--space-2);}
+.feature-item p{font-size:0.9375rem;}
+
+.chip-list{display:flex;flex-wrap:wrap;gap:var(--space-3);}
+.chip{
+  font-family:var(--font-ui);font-size:0.875rem;font-weight:700;color:var(--color-maroon-900);
+  background:#fff;border:1.5px solid var(--color-plum-300);border-radius:var(--radius-full);
+  padding:10px 20px;transition:background var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+}
+.chip:hover{background:var(--color-maroon-900);border-color:var(--color-maroon-900);color:#fff;}
+
+.cta-band{background:var(--color-maroon-900);color:#fff;padding:var(--space-9) 0;text-align:center;}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,0.85);max-width:640px;margin-left:auto;margin-right:auto;}
+.cta-band-actions{display:flex;flex-wrap:wrap;gap:var(--space-4);justify-content:center;margin-top:var(--space-6);}
+
+.site-footer{background:#1c0009;color:rgba(255,255,255,0.75);padding:var(--space-8) 0 var(--space-5);}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:var(--space-7);padding-bottom:var(--space-7);border-bottom:1px solid rgba(255,255,255,0.12);}
+.footer-logo img{height:38px;width:auto;margin-bottom:var(--space-4);}
+.footer-col h4{color:#fff;font-family:var(--font-ui);font-size:0.8125rem;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:var(--space-4);}
+.footer-col p{font-size:0.9375rem;line-height:1.7;color:rgba(255,255,255,0.75);}
+.footer-col ul{display:flex;flex-direction:column;gap:var(--space-3);}
+.footer-col a{font-size:0.9375rem;color:rgba(255,255,255,0.75);transition:color var(--transition-base);}
+.footer-col a:hover{color:var(--color-plum-300);}
+.footer-nap li{display:flex;gap:var(--space-3);align-items:flex-start;}
+.footer-nap .icon{color:var(--color-plum-300);flex-shrink:0;margin-top:3px;}
+.footer-social{display:flex;gap:var(--space-3);margin-top:var(--space-4);}
+.footer-social a{width:38px;height:38px;border-radius:var(--radius-full);border:1px solid rgba(255,255,255,0.25);display:flex;align-items:center;justify-content:center;transition:background var(--transition-base), border-color var(--transition-base);}
+.footer-social a:hover{background:var(--color-garnet-700);border-color:var(--color-garnet-700);}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-3);padding-top:var(--space-5);font-size:0.8125rem;color:rgba(255,255,255,0.55);}
+.footer-bottom a{color:rgba(255,255,255,0.55);}
+.footer-bottom a:hover{color:#fff;}
+
+.reveal{opacity:1;transform:none;transition:opacity var(--transition-slow), transform var(--transition-slow);}
+/* Note: scroll-reveal entrance motion is documented as an interaction spec in DESIGN.md for the React/WP build; the static handoff HTML ships in its resting (fully visible) state so screenshots and no-JS contexts render correctly. */
+.reveal.is-visible{opacity:1;transform:translateY(0);}
+@media (prefers-reduced-motion: reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+
+/* ---------- About-specific: team cards ---------- */
+.team-grid{display:grid;grid-template-columns:repeat(2, 1fr);gap:var(--space-7);}
+.team-card{background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-7);box-shadow:var(--shadow-sm);transition:box-shadow var(--transition-base), transform var(--transition-base);}
+.team-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px);}
+.team-photo, .team-avatar-placeholder{width:112px;height:112px;border-radius:var(--radius-full);object-fit:cover;margin-bottom:var(--space-5);border:3px solid var(--color-plum-300);}
+.team-avatar-placeholder{display:flex;align-items:center;justify-content:center;background:var(--color-maroon-900);color:#fff;font-family:var(--font-heading);font-weight:800;font-size:1.75rem;letter-spacing:0.02em;}
+.team-name{margin-bottom:var(--space-1);}
+.team-credential{font-family:var(--font-ui);font-weight:700;font-size:0.875rem;color:var(--color-garnet-700);text-transform:uppercase;letter-spacing:0.03em;margin-bottom:var(--space-5);display:block;}
+.team-bio p{font-size:0.9375rem;line-height:1.75;}
+
+@media (max-width:1024px){
+  :root{--text-display:2.5rem;--text-h2:1.625rem;}
+  .card-grid{grid-template-columns:repeat(2, 1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .split-reverse{direction:ltr;}
+  .icon-list{grid-template-columns:1fr;}
+  .team-grid{grid-template-columns:1fr;}
+}
+@media (max-width:860px){
+  .main-nav{position:fixed;top:var(--header-h);left:0;right:0;bottom:0;background:#fff;flex-direction:column;align-items:stretch;padding:var(--space-6) var(--container-pad);gap:var(--space-6);transform:translateX(100%);transition:transform var(--transition-base);overflow-y:auto;}
+  .main-nav.is-open{transform:translateX(0);}
+  .nav-list{flex-direction:column;align-items:flex-start;gap:var(--space-5);}
+  .header-actions .phone-link{display:none;}
+  .mobile-nav-toggle{display:block;}
+}
+@media (max-width:640px){
+  .trust-bar-inner{flex-direction:column;align-items:flex-start;}
+  .trust-quote{white-space:normal;}
+  .card-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:var(--space-6);}
+  .cta-band-actions{flex-direction:column;align-items:stretch;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  h1{font-size:2rem;}
+  h2{font-size:1.5rem;}
+  .container{padding-left:20px;padding-right:20px;}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="icon-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol>
+  <symbol id="icon-microscope" viewBox="0 0 24 24"><path d="M9 19h8M12 19v-4M8 3l4 4M6 15a6 6 0 1 1 8.66 5.37M14 12l3-3M17 9l3 3-2 2-3-3z"/></symbol>
+  <symbol id="icon-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 8l9 5 9-5"/></symbol>
+  <symbol id="icon-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-6 10a1.5 1.5 0 0 0 1.3 2.3h13.4A1.5 1.5 0 0 0 20 19L14 9V3M8 15h8"/></symbol>
+  <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+  <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="icon-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="icon-handshake" viewBox="0 0 24 24"><path d="M11 17l-2 2a2 2 0 0 1-3-3l5-5 2 2 4-4 4 4-4 4M8 12L3 7l3-3 5 5M13 13l3 3"/></symbol>
+  <symbol id="icon-grid" viewBox="0 0 24 24"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z"/></symbol>
+  <symbol id="icon-building" viewBox="0 0 24 24"><path d="M3 21h18M6 21V5l6-2 6 2v16M10 9h1M13 9h1M10 13h1M13 13h1M10 17h1M13 17h1"/></symbol>
+  <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2.2z"/></symbol>
+  <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 6l8 7 8-7"/></symbol>
+  <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="icon-fb" viewBox="0 0 24 24"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H8v3h2v6h3v-6h3l1-3h-4v-2a1 1 0 0 1 1-1z"/></symbol>
+  <symbol id="icon-in" viewBox="0 0 24 24"><path d="M4 4h4v16H4zM6 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM11 9h4v11h-4zM11 13a4 4 0 0 1 8 0v7h-4v-6a1.5 1.5 0 0 0-3 0"/></symbol>
+  <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="icon-close" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+  <symbol id="icon-fax" viewBox="0 0 24 24"><path d="M6 3h9l3 3v6H6zM6 12H4a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2M15 21H9v-6h6z"/></symbol>
+</svg>
+
+<!-- ============================= HEADER (shared shell) ============================= -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="home.html" aria-label="Colorado Skin Pathology — home">
+      <img src="assets/CoSkinPath-Logo.png" alt="Colorado Skin Pathology">
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">For Clinicians</a></li>
+        <li><a href="#">For Patients</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="phone-link" href="tel:+13035587090"><svg class="icon"><use href="#icon-phone"/></svg>303.558.7090</a>
+      <a class="btn btn-primary" href="https://csp.ligolab.com:5001/LigoLabServer/connect/login" target="_blank" rel="noopener">Physician Portal</a>
+      <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+        <svg class="icon icon-menu"><use href="#icon-menu"/></svg>
+        <svg class="icon icon-close"><use href="#icon-close"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================= HERO ============================= -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content reveal">
+        <h1>Dedicated to Specialized Dermatopathology</h1>
+        <p class="body-lg">Colorado Skin Pathology is an independent dermatopathology laboratory in Highlands Ranch, Colorado, dedicated exclusively to the diagnosis of diseases of the skin, hair, and nails. We support dermatologists, surgeons, and referring physicians across the Denver metro and the Front Range.</p>
+        <p class="body-lg">Every skin biopsy represents an important step in patient care. Our laboratory combines subspecialty expertise, advanced laboratory technology, and a collaborative approach to provide clinically meaningful pathology services that support informed diagnostic and treatment decisions.</p>
+        <p>Whether evaluating routine specimens or more complex dermatologic conditions, Colorado Skin Pathology is committed to delivering dependable laboratory services while fostering strong partnerships with the healthcare providers we serve.</p>
+      </div>
+      <div class="hero-media reveal">
+        <span class="placeholder-tag">Placeholder photography</span>
+        <img class="photo-tinted" src="assets/placeholder-lab-tubes.jpg" alt="Laboratory specimen tubes in a rack (placeholder — to be replaced with client-supplied lab photography)">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= TRUST BAR ============================= -->
+  <section class="trust-bar">
+    <div class="container trust-bar-inner">
+      <ul class="trust-list">
+        <li><svg class="icon"><use href="#icon-shield"/></svg>CAP-Accredited Laboratory</li>
+        <li><svg class="icon"><use href="#icon-users"/></svg>Board-Certified Dermatopathologists</li>
+        <li><svg class="icon"><use href="#icon-microscope"/></svg>First Leica Spectra Stainer Installation in Colorado</li>
+        <li><svg class="icon"><use href="#icon-pin"/></svg>Highlands Ranch, CO</li>
+      </ul>
+      <p class="trust-quote">&ldquo;Higher Level of Quality, Higher Level of Trust&rdquo;</p>
+    </div>
+  </section>
+
+  <!-- ============================= FIRST SECTION: Our Approach ============================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header align-left reveal" style="max-width:820px;">
+        <h2>Our Approach: Focused Expertise. Meaningful Collaboration.</h2>
+        <p class="body-lg">At Colorado Skin Pathology, we believe dermatopathology is more than the microscopic evaluation of tissue — it is an essential part of the clinical decision-making process. Our approach is built around supporting referring physicians through every stage of the diagnostic process.</p>
+      </div>
+      <span class="list-lead">We do this by focusing on:</span>
+      <ul class="icon-list reveal">
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Specialized Dermatopathology</strong> &mdash; Dedicated exclusively to the diagnosis of diseases affecting the skin, hair, and nails. No other organ system competes for bench time or attention.</p></li>
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Clinical Collaboration</strong> &mdash; Integrating clinical information with microscopic findings to support meaningful pathology interpretation, by physicians who understand the treatment decisions downstream of the report.</p></li>
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Clear Communication</strong> &mdash; Referring providers work with a small, named physician team rather than an anonymous national network.</p></li>
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Consistent Laboratory Standards</strong> &mdash; Following validated laboratory procedures that support dependable diagnostic evaluation.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================= SECOND SECTION: Our Laboratory ============================= -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="split reveal">
+        <div>
+          <h2>Our Laboratory: Built on Precision and Consistency</h2>
+          <p>At Colorado Skin Pathology, our laboratory is equipped with advanced Leica and Milestone technology to support consistent tissue processing, slide preparation, and diagnostic evaluation. We were the first laboratory in Colorado to install the <strong>Leica Spectra Stainer</strong>, utilizing precision agitation technology to promote even reagent distribution and consistent tissue staining.</p>
+          <p>Our <strong>Leica Bond Max</strong> platform supports precise and efficient immunohistochemistry (IHC) staining, including multiplex antibody capabilities for selected applications. To maintain high laboratory standards, all special stains and immunohistochemistry antibody protocols are independently validated and verified before clinical use — not deployed on a vendor's default calibration.</p>
+        </div>
+        <div class="split-media">
+          <img src="assets/Lab_Stainer_2019.jpg" alt="Leica Spectra Stainer at Colorado Skin Pathology">
+          <div class="split-caption">First Leica Spectra Stainer Installation in Colorado</div>
+        </div>
+      </div>
+      <div style="margin-top:var(--space-8);">
+        <h3>Laboratory Highlights</h3>
+        <ul class="icon-list reveal" style="margin-top:var(--space-5);">
+          <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p>Advanced Leica &amp; Milestone Systems</p></li>
+          <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p>First Leica Spectra Stainer Installation in Colorado</p></li>
+          <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p>Leica Bond Max for Immunohistochemistry (IHC)</p></li>
+          <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p>Independently Validated Special Stains &amp; IHC Protocols</p></li>
+          <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p>CAP-Accredited Laboratory</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= THIRD SECTION: Meet Our Leadership ============================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Meet Our Leadership</h2>
+      </div>
+      <div class="team-grid">
+        <article class="team-card reveal">
+          <img class="team-photo" src="assets/HSillik-headshot.jpg" alt="Dr. Hilary Sillik, MD">
+          <h3 class="team-name">Dr. Hilary Sillik, MD</h3>
+          <span class="team-credential">Board-Certified Dermatopathologist &amp; Pathologist</span>
+          <div class="team-bio">
+            <p>Dr. Hilary Sillik is board-certified in both dermatopathology and pathology. She earned her medical degree and completed her residency in anatomic and clinical pathology at the <strong>University of Colorado</strong>, where she developed a strong foundation in diagnostic pathology.</p>
+            <p>She subsequently completed a <strong>Surgical Pathology Fellowship</strong> at <strong>MD Anderson Cancer Center</strong>, followed by a <strong>Dermatopathology Fellowship</strong> at the University of Colorado. During her fellowship, she also began her academic career as a faculty member, contributing to medical education and academic pathology.</p>
+            <p>Dr. Sillik later served as an attending pathologist at <strong>Denver Health</strong>, where she spent six years actively involved in patient care, resident education, and research. Throughout her career, she has remained committed to advancing dermatopathology through teaching, collaboration, and continued professional development.</p>
+            <p>In recognition of her contributions to pathology, Dr. Sillik was named one of <em>5280</em> Magazine's Top Doctors in Pathology.</p>
+          </div>
+        </article>
+        <article class="team-card reveal">
+          <div class="team-avatar-placeholder" aria-hidden="true">SS</div>
+          <h3 class="team-name">Dr. Sarolta K. Szabo, MD</h3>
+          <span class="team-credential">Laboratory Director</span>
+          <div class="team-bio">
+            <p>Dr. Sarolta K. Szabo is a board-certified dermatologist and dermatologic surgeon — an unusual background for a laboratory director, and a deliberate one. She has diagnosed and treated skin disease directly, performed dermatologic surgery, and made the same downstream treatment calls that referring physicians make every day on the strength of a pathology report.</p>
+            <p>She earned her medical degree <strong>cum laude</strong> from the <strong>University of Szeged Medical School</strong> in Hungary, where she received multiple awards for academic achievement and clinical research during her medical training.</p>
+            <p>She completed her internship in Internal Medicine and residency in Dermatology at <strong>Case Western Reserve University</strong> in Cleveland, Ohio. During her residency, she received several distinguished honors, including an award from the <strong>National Institutes of Health (NIH)</strong> and an <strong>Award of Excellence in Dermatopathology</strong> from the <strong>American Society for Dermatopathology</strong>. She also served as <strong>Academic Chief Resident</strong> during her final year of training.</p>
+            <p>Throughout her career, Dr. Szabo has remained active in clinical research, medical education, and professional organizations. As <strong>Laboratory Director</strong> at Colorado Skin Pathology, she brings a treating dermatologist's vantage point to every operational and quality decision the laboratory makes.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= FOURTH SECTION: Why CoSkinPath ============================= -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header align-left reveal" style="max-width:820px;">
+        <h2>Why Colorado Skin Pathology</h2>
+        <p class="body-lg">Colorado Skin Pathology is built around the needs of referring healthcare providers. Our laboratory combines specialized dermatopathology expertise with advanced laboratory capabilities to support physicians throughout the diagnostic process.</p>
+      </div>
+      <span class="list-lead">Our commitment is reflected in:</span>
+      <ul class="icon-list reveal">
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Specialized Dermatopathology</strong> focused exclusively on diseases of the skin, hair, and nails.</p></li>
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Experienced Physician Leadership</strong> with advanced training in dermatopathology, pathology, and dermatology &mdash; physicians you can name.</p></li>
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Advanced Laboratory Technology</strong> supporting histology and immunohistochemistry workflows, including Colorado's first Leica Spectra Stainer.</p></li>
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Collaborative Communication</strong> that promotes meaningful clinicopathologic correlation.</p></li>
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Validated Laboratory Processes</strong> designed to support consistent and dependable diagnostic evaluation.</p></li>
+        <li class="icon-list-item"><svg class="icon"><use href="#icon-check"/></svg><p><strong>Local and Independent</strong> &mdash; based in Highlands Ranch, serving Denver metro and the Front Range.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================= FINAL CTA ============================= -->
+  <section class="cta-band">
+    <div class="container reveal">
+      <h2>Take the Next Step with Colorado Skin Pathology</h2>
+      <p>Whether you're exploring a new dermatopathology laboratory or looking to establish a trusted pathology partnership, our team is here to answer your questions and discuss how Colorado Skin Pathology can support your practice.</p>
+      <div class="cta-band-actions">
+        <a class="btn btn-on-dark" href="#">Connect With Our Team</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================= FOOTER (shared shell) ============================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="footer-logo" href="home.html" aria-label="Colorado Skin Pathology — home">
+          <img src="assets/CoSkinPath-Logo-White.png" alt="Colorado Skin Pathology">
+        </a>
+        <p>Higher Level of Quality, Higher Level of Trust.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/CoSkinPath/" target="_blank" rel="noopener" aria-label="Colorado Skin Pathology on Facebook"><svg class="icon"><use href="#icon-fb"/></svg></a>
+          <a href="https://www.linkedin.com/company/colorado-skin-path" target="_blank" rel="noopener" aria-label="Colorado Skin Pathology on LinkedIn"><svg class="icon"><use href="#icon-in"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-nap">
+          <li><svg class="icon"><use href="#icon-pin"/></svg><span>206 W County Line Road, Suite 245<br>Highlands Ranch, CO 80129</span></li>
+          <li><svg class="icon"><use href="#icon-phone"/></svg><a href="tel:+13035587090">303.558.7090</a></li>
+          <li><svg class="icon"><use href="#icon-fax"/></svg><span>Fax 303.997.2115</span></li>
+          <li><svg class="icon"><use href="#icon-mail"/></svg><a href="mailto:lab@coskinpath.com">lab@coskinpath.com</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">For Clinicians</a></li>
+          <li><a href="#">For Patients</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Physicians</h4>
+        <p>Submit a case or check results through the LigoLab physician portal.</p>
+        <a class="btn btn-outline-on-dark" style="margin-top:var(--space-4);" href="https://csp.ligolab.com:5001/LigoLabServer/connect/login" target="_blank" rel="noopener">Physician Portal</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Colorado Skin Pathology. All Rights Reserved.</span>
+      <a href="#">Accessibility Statement</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var header = document.getElementById('site-header');
+  window.addEventListener('scroll', function(){
+    header.classList.toggle('is-scrolled', window.scrollY > 8);
+  });
+
+  var toggle = document.getElementById('mobile-nav-toggle');
+  var nav = document.getElementById('main-nav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+
+  if ('IntersectionObserver' in window) {
+    var revealEls = document.querySelectorAll('.reveal');
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.15, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('is-visible'); });
+  }
+</script>
+</body>
+</html>

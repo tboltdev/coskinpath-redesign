@@ -1,0 +1,1334 @@
+- generic [active] [ref=f27e1]:
+  - banner [ref=f27e12]:
+    - generic [ref=f27e15]:
+      - list [ref=f27e16]:
+        - listitem [ref=f27e17]:
+          - link "info@nischinto.com" [ref=f27e20] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f27e21]:
+          - link "+01 - 234 567 890" [ref=f27e28] [cursor=pointer]:
+            - /url: "#"
+      - link "Appointment" [ref=f27e29] [cursor=pointer]:
+        - /url: "#appointment"
+    - generic [ref=f27e32]:
+      - link [ref=f27e34] [cursor=pointer]:
+        - /url: /nischinto/
+        - img "Nischinto" [ref=f27e35]
+      - list [ref=f27e38]:
+        - listitem [ref=f27e39]:
+          - link "Home" [ref=f27e40] [cursor=pointer]:
+            - /url: "#home"
+        - listitem [ref=f27e41]:
+          - link "About" [ref=f27e42] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=f27e43]:
+          - link "Department" [ref=f27e44] [cursor=pointer]:
+            - /url: "#department"
+        - listitem [ref=f27e45]:
+          - link "Doctors" [ref=f27e46] [cursor=pointer]:
+            - /url: "#doctors"
+        - listitem [ref=f27e47]:
+          - link "Gallery" [ref=f27e48] [cursor=pointer]:
+            - /url: "#gallery"
+        - listitem [ref=f27e49]:
+          - link "Pricing" [ref=f27e50] [cursor=pointer]:
+            - /url: "#price"
+        - listitem [ref=f27e51]:
+          - link "Blog" [ref=f27e52] [cursor=pointer]:
+            - /url: "#blog"
+        - listitem [ref=f27e53]:
+          - link "Contact" [ref=f27e54] [cursor=pointer]:
+            - /url: "#contact"
+  - generic [ref=f27e55]:
+    - generic [ref=f27e56]:
+      - generic [ref=f27e57]:
+        - generic [ref=f27e59]:
+          - heading "Take best quality treatment for Crutches. Laboratory. . Cardiology. Dentist. Neurology." [level=1] [ref=f27e61]:
+            - text: Take best quality treatment for
+            - generic [ref=f27e62]:
+              - generic [ref=f27e63]: Crutches.
+              - generic [ref=f27e64]: Laboratory. .
+              - generic [ref=f27e65]: Cardiology.
+              - generic [ref=f27e66]: Dentist.
+              - generic [ref=f27e67]: Neurology.
+          - generic [ref=f27e68]: The art of medicine consists in amusing the patient while nature cures the disease. Treatment without prevention is simply unsustainable.
+          - link "Appointment" [ref=f27e70] [cursor=pointer]:
+            - /url: "#appointment"
+        - list [ref=f27e73]:
+          - listitem [ref=f27e74]:
+            - link "" [ref=f27e75] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e77]:
+            - link "" [ref=f27e78] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e80]:
+            - link "" [ref=f27e81] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e83]:
+            - link "" [ref=f27e84] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=f27e86]:
+        - generic [ref=f27e90]:
+          - tabpanel [ref=f27e91]:
+            - img "Hero img" [ref=f27e95]
+          - tabpanel [ref=f27e96]
+          - tabpanel [ref=f27e101]
+        - tablist [ref=f27e107]
+        - text:  
+      - img "hero shape" [ref=f27e109]
+    - generic [ref=f27e113]:
+      - generic [ref=f27e115]:
+        - heading "Qualified Doctors" [level=2] [ref=f27e120]
+        - generic [ref=f27e121]: Lorem ipsum dolor sit amet consectet adipis sed do eiusmod tempor inc ididunt utid labore.
+      - generic [ref=f27e123]:
+        - heading "24 Hours Service" [level=2] [ref=f27e130]
+        - generic [ref=f27e131]: Lorem ipsum dolor sit amet consectet adipis sed do eiusmod tempor inc ididunt utid labore.
+      - generic [ref=f27e133]:
+        - heading "Need Emergency" [level=2] [ref=f27e148]
+        - generic [ref=f27e149]: Lorem ipsum dolor sit amet consectet adipis sed do eiusmod tempor inc ididunt utid labore.
+    - generic [ref=f27e150]:
+      - img "shape" [ref=f27e152]
+      - generic [ref=f27e155]:
+        - heading "Who We Are" [level=2] [ref=f27e156]
+        - img "icon" [ref=f27e159]
+        - generic [ref=f27e160]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+      - generic [ref=f27e167]:
+        - heading "A hospital is a health care institution providing patient treatment with specialized medical" [level=2] [ref=f27e168]
+        - generic [ref=f27e170]:
+          - paragraph [ref=f27e171]: Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incidid unt labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamc laboris nisi ut aliquip. Commodo consequat.
+          - paragraph [ref=f27e172]: Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incidid unt labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamc laboris nisi ut aliquip. Commodo consequat. Sed do eiusmod tempor incidid unt labore et dolore magna aliqua.
+        - generic [ref=f27e174]:
+          - img "avatar" [ref=f27e176]
+          - generic [ref=f27e177]:
+            - heading "David Ambrose" [level=4] [ref=f27e178]
+            - generic [ref=f27e179]: Founder & Director
+    - generic [ref=f27e180]:
+      - generic [ref=f27e183]:
+        - heading "Our department" [level=2] [ref=f27e184]
+        - img "icon" [ref=f27e187]
+        - generic [ref=f27e188]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+      - generic [ref=f27e191]:
+        - list [ref=f27e192]:
+          - listitem [ref=f27e193]:
+            - link "Crutches" [ref=f27e194] [cursor=pointer]:
+              - /url: "#Crutches"
+          - listitem [ref=f27e200]:
+            - link "X-ray" [ref=f27e201] [cursor=pointer]:
+              - /url: "#X-ray"
+          - listitem [ref=f27e212]:
+            - link "Pulmonary" [ref=f27e213] [cursor=pointer]:
+              - /url: "#Pulmonary"
+          - listitem [ref=f27e218]:
+            - link "Cardiology" [ref=f27e219] [cursor=pointer]:
+              - /url: "#Cardiology"
+          - listitem [ref=f27e226]:
+            - link "Dental care" [ref=f27e227] [cursor=pointer]:
+              - /url: "#DentalCare"
+          - listitem [ref=f27e233]:
+            - link "Neurology" [ref=f27e234] [cursor=pointer]:
+              - /url: "#Neurology"
+        - generic [ref=f27e243]:
+          - img "service" [ref=f27e246]
+          - generic [ref=f27e249]:
+            - generic [ref=f27e250]:
+              - heading "Welcome to our Crutches" [level=2] [ref=f27e251]
+              - heading "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magni nemo libero debitis vitae sapiente quos." [level=4] [ref=f27e252]
+              - generic [ref=f27e253]: Oillum abrem deleniti adipisci suscipit dignissimos. remaining essentially unchanged. It was popularised in the with the . Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            - link "Read More" [ref=f27e255] [cursor=pointer]:
+              - /url: "#"
+    - generic [ref=f27e257]:
+      - img "shape1" [ref=f27e259]
+      - img "shape3" [ref=f27e261]
+      - generic [ref=f27e264]:
+        - heading "Make an appointment" [level=2] [ref=f27e265]
+        - img "icon" [ref=f27e268]
+        - generic [ref=f27e269]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+      - generic [ref=f27e275]:
+        - generic [ref=f27e277]:
+          - generic [ref=f27e278]: Full Name
+          - textbox "Jhon Doe" [ref=f27e279]
+        - generic [ref=f27e281]:
+          - generic [ref=f27e282]: Email Address
+          - textbox "example@gmail.com" [ref=f27e283]
+        - generic [ref=f27e285]:
+          - generic [ref=f27e286]: Phone Number
+          - textbox "+00 141 23 234" [ref=f27e287]
+        - generic [ref=f27e289]:
+          - generic [ref=f27e290]: Booking Date
+          - textbox "dd/mm/yy" [ref=f27e291]
+          - generic [ref=f27e292]: 
+        - generic [ref=f27e295]:
+          - generic [ref=f27e296]: Department
+          - generic [ref=f27e297]:
+            - combobox [ref=f27e298]
+            - combobox [ref=f27e301] [cursor=pointer]:
+              - textbox [ref=f27e302]:
+                - generic [ref=f27e303]: Select department
+        - generic [ref=f27e305]:
+          - generic [ref=f27e306]: Doctor
+          - generic [ref=f27e307]:
+            - combobox [ref=f27e308]
+            - combobox [ref=f27e311] [cursor=pointer]:
+              - textbox [ref=f27e312]:
+                - generic [ref=f27e313]: Select doctor
+        - generic [ref=f27e315]:
+          - generic [ref=f27e316]: Message
+          - textbox "Write something here..." [ref=f27e317]
+        - button "Appointment" [ref=f27e319] [cursor=pointer]
+    - generic [ref=f27e320]:
+      - generic [ref=f27e323]:
+        - heading "Meet our specialists" [level=2] [ref=f27e324]
+        - img "icon" [ref=f27e327]
+        - generic [ref=f27e328]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+      - generic [ref=f27e335]:
+        - generic [ref=f27e339]:
+          - generic [ref=f27e340]:
+            - link [ref=f27e341] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e342]: 
+            - list [ref=f27e345]:
+              - listitem [ref=f27e346]: 
+              - listitem [ref=f27e347]: 
+              - listitem [ref=f27e348]: 
+              - listitem [ref=f27e349]: 
+              - listitem [ref=f27e350]: 
+          - generic [ref=f27e352]:
+            - heading [level=3] [ref=f27e353]:
+              - link [ref=f27e354] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Philip Bailey
+            - generic [ref=f27e355]: Urology
+        - generic [ref=f27e359]:
+          - generic [ref=f27e360]:
+            - link [ref=f27e362] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e363]: 
+            - list [ref=f27e366]:
+              - listitem [ref=f27e367]: 
+              - listitem [ref=f27e368]: 
+              - listitem [ref=f27e369]: 
+              - listitem [ref=f27e370]: 
+              - listitem [ref=f27e371]: 
+          - generic [ref=f27e373]:
+            - heading [level=3] [ref=f27e374]:
+              - link [ref=f27e375] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Vera Hasson
+            - generic [ref=f27e376]: Cardiology
+        - generic [ref=f27e380]:
+          - generic [ref=f27e381]:
+            - link [ref=f27e383] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e384]: 
+            - list [ref=f27e387]:
+              - listitem [ref=f27e388]: 
+              - listitem [ref=f27e389]: 
+              - listitem [ref=f27e390]: 
+              - listitem [ref=f27e391]: 
+              - listitem [ref=f27e392]: 
+          - generic [ref=f27e394]:
+            - heading [level=3] [ref=f27e395]:
+              - link [ref=f27e396] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Matthew Hill
+            - generic [ref=f27e397]: Neurosurgery
+        - generic [ref=f27e401]:
+          - generic [ref=f27e402]:
+            - link [ref=f27e404] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e405]: 
+            - list [ref=f27e408]:
+              - listitem [ref=f27e409]: 
+              - listitem [ref=f27e410]: 
+              - listitem [ref=f27e411]: 
+              - listitem [ref=f27e412]: 
+              - listitem [ref=f27e413]: 
+          - generic [ref=f27e415]:
+            - heading [level=3] [ref=f27e416]:
+              - link [ref=f27e417] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Jeanette Hoff
+            - generic [ref=f27e418]: Surgery
+        - tabpanel [ref=f27e419]:
+          - generic [ref=f27e422]:
+            - generic [ref=f27e423]:
+              - link "" [ref=f27e424] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+              - generic [ref=f27e426]:
+                - img "shape" [ref=f27e427]
+                - list [ref=f27e428]:
+                  - listitem [ref=f27e429]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e430]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e431]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e432]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e433]:
+                    - link "":
+                      - /url: "#"
+            - generic [ref=f27e435]:
+              - heading [level=3] [ref=f27e436]:
+                - link "Dr. Philip Bailey" [ref=f27e437] [cursor=pointer]:
+                  - /url: /nischinto/doctor-profile
+              - generic [ref=f27e438]: Urology
+        - tabpanel [ref=f27e439]:
+          - generic [ref=f27e442]:
+            - generic [ref=f27e443]:
+              - img "member2" [ref=f27e444]
+              - link "" [ref=f27e445] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+              - generic [ref=f27e447]:
+                - img "shape" [ref=f27e448]
+                - list [ref=f27e449]:
+                  - listitem [ref=f27e450]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e451]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e452]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e453]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e454]:
+                    - link "":
+                      - /url: "#"
+            - generic [ref=f27e456]:
+              - heading [level=3] [ref=f27e457]:
+                - link "Dr. Vera Hasson" [ref=f27e458] [cursor=pointer]:
+                  - /url: /nischinto/doctor-profile
+              - generic [ref=f27e459]: Cardiology
+        - tabpanel [ref=f27e460]:
+          - generic [ref=f27e463]:
+            - generic [ref=f27e464]:
+              - img "member3" [ref=f27e465]
+              - link "" [ref=f27e466] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+              - generic [ref=f27e468]:
+                - img "shape" [ref=f27e469]
+                - list [ref=f27e470]:
+                  - listitem [ref=f27e471]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e472]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e473]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e474]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e475]:
+                    - link "":
+                      - /url: "#"
+            - generic [ref=f27e477]:
+              - heading [level=3] [ref=f27e478]:
+                - link "Dr. Matthew Hill" [ref=f27e479] [cursor=pointer]:
+                  - /url: /nischinto/doctor-profile
+              - generic [ref=f27e480]: Neurosurgery
+        - tabpanel [ref=f27e481]:
+          - generic [ref=f27e484]:
+            - generic [ref=f27e485]:
+              - img "member4" [ref=f27e486]
+              - link "" [ref=f27e487] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+              - generic [ref=f27e489]:
+                - img "shape" [ref=f27e490]
+                - list [ref=f27e491]:
+                  - listitem [ref=f27e492]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e493]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e494]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e495]:
+                    - link "":
+                      - /url: "#"
+                  - listitem [ref=f27e496]:
+                    - link "":
+                      - /url: "#"
+            - generic [ref=f27e498]:
+              - heading [level=3] [ref=f27e499]:
+                - link "Dr. Jeanette Hoff" [ref=f27e500] [cursor=pointer]:
+                  - /url: /nischinto/doctor-profile
+              - generic [ref=f27e501]: Surgery
+        - tabpanel [ref=f27e502]:
+          - generic [ref=f27e505]:
+            - generic [ref=f27e506]:
+              - link [ref=f27e507] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - generic [ref=f27e508]: 
+              - list [ref=f27e511]:
+                - listitem [ref=f27e512]: 
+                - listitem [ref=f27e513]: 
+                - listitem [ref=f27e514]: 
+                - listitem [ref=f27e515]: 
+                - listitem [ref=f27e516]: 
+            - generic [ref=f27e518]:
+              - heading [level=3] [ref=f27e519]:
+                - link [ref=f27e520] [cursor=pointer]:
+                  - /url: /nischinto/doctor-profile
+                  - text: Dr. Philip Bailey
+              - generic [ref=f27e521]: Urology
+        - tabpanel [ref=f27e522]:
+          - generic [ref=f27e525]:
+            - generic [ref=f27e526]:
+              - link [ref=f27e528] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - generic [ref=f27e529]: 
+              - list [ref=f27e532]:
+                - listitem [ref=f27e533]: 
+                - listitem [ref=f27e534]: 
+                - listitem [ref=f27e535]: 
+                - listitem [ref=f27e536]: 
+                - listitem [ref=f27e537]: 
+            - generic [ref=f27e539]:
+              - heading [level=3] [ref=f27e540]:
+                - link [ref=f27e541] [cursor=pointer]:
+                  - /url: /nischinto/doctor-profile
+                  - text: Dr. Vera Hasson
+              - generic [ref=f27e542]: Cardiology
+        - tabpanel [ref=f27e543]:
+          - generic [ref=f27e546]:
+            - generic [ref=f27e547]:
+              - link [ref=f27e549] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - generic [ref=f27e550]: 
+              - list [ref=f27e553]:
+                - listitem [ref=f27e554]: 
+                - listitem [ref=f27e555]: 
+                - listitem [ref=f27e556]: 
+                - listitem [ref=f27e557]: 
+                - listitem [ref=f27e558]: 
+            - generic [ref=f27e560]:
+              - heading [level=3] [ref=f27e561]:
+                - link [ref=f27e562] [cursor=pointer]:
+                  - /url: /nischinto/doctor-profile
+                  - text: Dr. Matthew Hill
+              - generic [ref=f27e563]: Neurosurgery
+        - tabpanel [ref=f27e564]:
+          - generic [ref=f27e567]:
+            - generic [ref=f27e568]:
+              - link [ref=f27e570] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - generic [ref=f27e571]: 
+              - list [ref=f27e574]:
+                - listitem [ref=f27e575]: 
+                - listitem [ref=f27e576]: 
+                - listitem [ref=f27e577]: 
+                - listitem [ref=f27e578]: 
+                - listitem [ref=f27e579]: 
+            - generic [ref=f27e581]:
+              - heading [level=3] [ref=f27e582]:
+                - link [ref=f27e583] [cursor=pointer]:
+                  - /url: /nischinto/doctor-profile
+                  - text: Dr. Jeanette Hoff
+              - generic [ref=f27e584]: Surgery
+        - generic [ref=f27e588]:
+          - generic [ref=f27e589]:
+            - link [ref=f27e590] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e591]: 
+            - list [ref=f27e594]:
+              - listitem [ref=f27e595]: 
+              - listitem [ref=f27e596]: 
+              - listitem [ref=f27e597]: 
+              - listitem [ref=f27e598]: 
+              - listitem [ref=f27e599]: 
+          - generic [ref=f27e601]:
+            - heading [level=3] [ref=f27e602]:
+              - link [ref=f27e603] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Philip Bailey
+            - generic [ref=f27e604]: Urology
+        - generic [ref=f27e608]:
+          - generic [ref=f27e609]:
+            - link [ref=f27e611] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e612]: 
+            - list [ref=f27e615]:
+              - listitem [ref=f27e616]: 
+              - listitem [ref=f27e617]: 
+              - listitem [ref=f27e618]: 
+              - listitem [ref=f27e619]: 
+              - listitem [ref=f27e620]: 
+          - generic [ref=f27e622]:
+            - heading [level=3] [ref=f27e623]:
+              - link [ref=f27e624] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Vera Hasson
+            - generic [ref=f27e625]: Cardiology
+        - generic [ref=f27e629]:
+          - generic [ref=f27e630]:
+            - link [ref=f27e632] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e633]: 
+            - list [ref=f27e636]:
+              - listitem [ref=f27e637]: 
+              - listitem [ref=f27e638]: 
+              - listitem [ref=f27e639]: 
+              - listitem [ref=f27e640]: 
+              - listitem [ref=f27e641]: 
+          - generic [ref=f27e643]:
+            - heading [level=3] [ref=f27e644]:
+              - link [ref=f27e645] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Matthew Hill
+            - generic [ref=f27e646]: Neurosurgery
+        - generic [ref=f27e650]:
+          - generic [ref=f27e651]:
+            - link [ref=f27e653] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e654]: 
+            - list [ref=f27e657]:
+              - listitem [ref=f27e658]: 
+              - listitem [ref=f27e659]: 
+              - listitem [ref=f27e660]: 
+              - listitem [ref=f27e661]: 
+              - listitem [ref=f27e662]: 
+          - generic [ref=f27e664]:
+            - heading [level=3] [ref=f27e665]:
+              - link [ref=f27e666] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Jeanette Hoff
+            - generic [ref=f27e667]: Surgery
+        - generic [ref=f27e671]:
+          - generic [ref=f27e672]:
+            - link [ref=f27e673] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e674]: 
+            - list [ref=f27e677]:
+              - listitem [ref=f27e678]: 
+              - listitem [ref=f27e679]: 
+              - listitem [ref=f27e680]: 
+              - listitem [ref=f27e681]: 
+              - listitem [ref=f27e682]: 
+          - generic [ref=f27e684]:
+            - heading [level=3] [ref=f27e685]:
+              - link [ref=f27e686] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Philip Bailey
+            - generic [ref=f27e687]: Urology
+        - generic [ref=f27e691]:
+          - generic [ref=f27e692]:
+            - link [ref=f27e694] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e695]: 
+            - list [ref=f27e698]:
+              - listitem [ref=f27e699]: 
+              - listitem [ref=f27e700]: 
+              - listitem [ref=f27e701]: 
+              - listitem [ref=f27e702]: 
+              - listitem [ref=f27e703]: 
+          - generic [ref=f27e705]:
+            - heading [level=3] [ref=f27e706]:
+              - link [ref=f27e707] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Vera Hasson
+            - generic [ref=f27e708]: Cardiology
+        - generic [ref=f27e712]:
+          - generic [ref=f27e713]:
+            - link [ref=f27e715] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e716]: 
+            - list [ref=f27e719]:
+              - listitem [ref=f27e720]: 
+              - listitem [ref=f27e721]: 
+              - listitem [ref=f27e722]: 
+              - listitem [ref=f27e723]: 
+              - listitem [ref=f27e724]: 
+          - generic [ref=f27e726]:
+            - heading [level=3] [ref=f27e727]:
+              - link [ref=f27e728] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Matthew Hill
+            - generic [ref=f27e729]: Neurosurgery
+        - generic [ref=f27e733]:
+          - generic [ref=f27e734]:
+            - link [ref=f27e736] [cursor=pointer]:
+              - /url: /nischinto/doctor-profile
+              - generic [ref=f27e737]: 
+            - list [ref=f27e740]:
+              - listitem [ref=f27e741]: 
+              - listitem [ref=f27e742]: 
+              - listitem [ref=f27e743]: 
+              - listitem [ref=f27e744]: 
+              - listitem [ref=f27e745]: 
+          - generic [ref=f27e747]:
+            - heading [level=3] [ref=f27e748]:
+              - link [ref=f27e749] [cursor=pointer]:
+                - /url: /nischinto/doctor-profile
+                - text: Dr. Jeanette Hoff
+            - generic [ref=f27e750]: Surgery
+    - separator [ref=f27e752]
+    - generic [ref=f27e753]:
+      - generic [ref=f27e756]:
+        - heading "View our gallery" [level=2] [ref=f27e757]
+        - img "icon" [ref=f27e760]
+        - generic [ref=f27e761]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+      - generic [ref=f27e764]:
+        - list [ref=f27e766]:
+          - listitem [ref=f27e767]:
+            - link "All" [ref=f27e768] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e769]:
+            - link "Cardiology" [ref=f27e770] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e771]:
+            - link "Neurology" [ref=f27e772] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e773]:
+            - link "Urology" [ref=f27e774] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e775]:
+            - link "Pulmonary" [ref=f27e776] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e777]:
+            - link "Traumatology" [ref=f27e778] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f27e779]:
+          - link "project1 " [ref=f27e781] [cursor=pointer]:
+            - /url: assets/img/project1_lg.jpg
+            - img "project1" [ref=f27e783]
+            - generic [ref=f27e784]: 
+          - link "project2 " [ref=f27e787] [cursor=pointer]:
+            - /url: assets/img/project2_lg.jpg
+            - img "project2" [ref=f27e789]
+            - generic [ref=f27e790]: 
+          - link "project3 " [ref=f27e793] [cursor=pointer]:
+            - /url: assets/img/project3_lg.jpg
+            - img "project3" [ref=f27e795]
+            - generic [ref=f27e796]: 
+          - link "project4 " [ref=f27e799] [cursor=pointer]:
+            - /url: assets/img/project4_lg.jpg
+            - img "project4" [ref=f27e801]
+            - generic [ref=f27e802]: 
+          - link "project5 " [ref=f27e805] [cursor=pointer]:
+            - /url: assets/img/project5_lg.jpg
+            - img "project5" [ref=f27e807]
+            - generic [ref=f27e808]: 
+          - link "project6 " [ref=f27e811] [cursor=pointer]:
+            - /url: assets/img/project6_lg.jpg
+            - img "project6" [ref=f27e813]
+            - generic [ref=f27e814]: 
+          - link "project6 " [ref=f27e817] [cursor=pointer]:
+            - /url: assets/img/project7_lg.jpg
+            - img "project6" [ref=f27e819]
+            - generic [ref=f27e820]: 
+    - generic [ref=f27e826]:
+      - heading "Before and after procedures" [level=2] [ref=f27e827]
+      - img "icon" [ref=f27e830]
+      - generic [ref=f27e831]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+    - generic [ref=f27e841]:
+      - generic [ref=f27e844]:
+        - heading "What peoble say?" [level=2] [ref=f27e845]
+        - img "icon" [ref=f27e848]
+        - generic [ref=f27e849]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+      - generic [ref=f27e856]:
+        - generic [ref=f27e860]:
+          - generic [ref=f27e864]:
+            - heading [level=4] [ref=f27e865]: Ralph Jones
+            - generic [ref=f27e866]: UX Designer
+          - generic [ref=f27e867]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+          - generic [ref=f27e868]: 
+        - generic [ref=f27e873]:
+          - generic [ref=f27e877]:
+            - heading [level=4] [ref=f27e878]: Francis Jara
+            - generic [ref=f27e879]: Biographer
+          - generic [ref=f27e880]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+          - generic [ref=f27e881]: 
+        - generic [ref=f27e886]:
+          - generic [ref=f27e890]:
+            - heading [level=4] [ref=f27e891]: David Baer
+            - generic [ref=f27e892]: Executive
+          - generic [ref=f27e893]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+          - generic [ref=f27e894]: 
+        - tabpanel [ref=f27e896]:
+          - generic [ref=f27e899]:
+            - generic [ref=f27e900]:
+              - img "avatar1" [ref=f27e902]
+              - generic [ref=f27e903]:
+                - heading "Ralph Jones" [level=4] [ref=f27e904]
+                - generic [ref=f27e905]: UX Designer
+            - generic [ref=f27e906]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+            - generic [ref=f27e907]: 
+        - tabpanel [ref=f27e909]:
+          - generic [ref=f27e912]:
+            - generic [ref=f27e913]:
+              - img "avatar2" [ref=f27e915]
+              - generic [ref=f27e916]:
+                - heading "Francis Jara" [level=4] [ref=f27e917]
+                - generic [ref=f27e918]: Biographer
+            - generic [ref=f27e919]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+            - generic [ref=f27e920]: 
+        - tabpanel [ref=f27e922]:
+          - generic [ref=f27e925]:
+            - generic [ref=f27e926]:
+              - img "avatar3" [ref=f27e928]
+              - generic [ref=f27e929]:
+                - heading "David Baer" [level=4] [ref=f27e930]
+                - generic [ref=f27e931]: Executive
+            - generic [ref=f27e932]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+            - generic [ref=f27e933]: 
+        - tabpanel [ref=f27e935]:
+          - generic [ref=f27e938]:
+            - generic [ref=f27e942]:
+              - heading [level=4] [ref=f27e943]: Ralph Jones
+              - generic [ref=f27e944]: UX Designer
+            - generic [ref=f27e945]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+            - generic [ref=f27e946]: 
+        - tabpanel [ref=f27e948]:
+          - generic [ref=f27e951]:
+            - generic [ref=f27e955]:
+              - heading [level=4] [ref=f27e956]: Francis Jara
+              - generic [ref=f27e957]: Biographer
+            - generic [ref=f27e958]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+            - generic [ref=f27e959]: 
+        - tabpanel [ref=f27e961]:
+          - generic [ref=f27e964]:
+            - generic [ref=f27e968]:
+              - heading [level=4] [ref=f27e969]: David Baer
+              - generic [ref=f27e970]: Executive
+            - generic [ref=f27e971]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+            - generic [ref=f27e972]: 
+        - generic [ref=f27e977]:
+          - generic [ref=f27e981]:
+            - heading [level=4] [ref=f27e982]: Ralph Jones
+            - generic [ref=f27e983]: UX Designer
+          - generic [ref=f27e984]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+          - generic [ref=f27e985]: 
+        - generic [ref=f27e990]:
+          - generic [ref=f27e994]:
+            - heading [level=4] [ref=f27e995]: Francis Jara
+            - generic [ref=f27e996]: Biographer
+          - generic [ref=f27e997]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+          - generic [ref=f27e998]: 
+        - generic [ref=f27e1003]:
+          - generic [ref=f27e1007]:
+            - heading [level=4] [ref=f27e1008]: David Baer
+            - generic [ref=f27e1009]: Executive
+          - generic [ref=f27e1010]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+          - generic [ref=f27e1011]: 
+        - generic [ref=f27e1016]:
+          - generic [ref=f27e1020]:
+            - heading [level=4] [ref=f27e1021]: Ralph Jones
+            - generic [ref=f27e1022]: UX Designer
+          - generic [ref=f27e1023]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+          - generic [ref=f27e1024]: 
+        - generic [ref=f27e1029]:
+          - generic [ref=f27e1033]:
+            - heading [level=4] [ref=f27e1034]: Francis Jara
+            - generic [ref=f27e1035]: Biographer
+          - generic [ref=f27e1036]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+          - generic [ref=f27e1037]: 
+        - generic [ref=f27e1042]:
+          - generic [ref=f27e1046]:
+            - heading [level=4] [ref=f27e1047]: David Baer
+            - generic [ref=f27e1048]: Executive
+          - generic [ref=f27e1049]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+          - generic [ref=f27e1050]: 
+    - generic [ref=f27e1053]:
+      - img "shape1" [ref=f27e1055]
+      - generic [ref=f27e1058]:
+        - generic [ref=f27e1060]:
+          - generic [ref=f27e1062]:
+            - heading "1" [level=2] [ref=f27e1071]
+            - generic [ref=f27e1072]: Years of experience
+          - generic [ref=f27e1075]:
+            - heading "6" [level=2] [ref=f27e1100]
+            - generic [ref=f27e1101]: Happy Patients
+          - generic [ref=f27e1104]:
+            - heading "1" [level=2] [ref=f27e1109]
+            - generic [ref=f27e1110]: Qualified Doctors
+          - generic [ref=f27e1113]:
+            - heading "1" [level=2] [ref=f27e1119]
+            - generic [ref=f27e1120]: Hospital Rooms
+        - link [ref=f27e1123] [cursor=pointer]:
+          - /url: https://www.youtube.com/embed/jRcfE2xxSAw?autoplay=1
+    - generic [ref=f27e1131]:
+      - generic [ref=f27e1134]:
+        - heading "Show your pricing plans" [level=2] [ref=f27e1135]
+        - img "icon" [ref=f27e1138]
+        - generic [ref=f27e1139]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+      - generic [ref=f27e1146]:
+        - generic [ref=f27e1150]:
+          - heading [level=2] [ref=f27e1152]: $39
+          - generic [ref=f27e1154]:
+            - heading [level=2] [ref=f27e1155]: Blood Test
+            - list [ref=f27e1156]:
+              - listitem [ref=f27e1157]:
+                - generic [ref=f27e1158]: 
+                - text: First Description
+              - listitem [ref=f27e1159]:
+                - generic [ref=f27e1160]: 
+                - text: Second Description
+              - listitem [ref=f27e1161]:
+                - generic [ref=f27e1162]: 
+                - text: Third Description
+              - listitem [ref=f27e1163]:
+                - generic [ref=f27e1164]: 
+                - text: Fourth Description
+              - listitem [ref=f27e1165]:
+                - generic [ref=f27e1166]: 
+                - text: Fifth Description
+            - link [ref=f27e1168] [cursor=pointer]:
+              - /url: "#"
+              - text: Contact Now
+        - generic [ref=f27e1173]:
+          - heading [level=2] [ref=f27e1175]: $150
+          - generic [ref=f27e1177]:
+            - heading [level=2] [ref=f27e1178]: Hemoglobin Test
+            - list [ref=f27e1179]:
+              - listitem [ref=f27e1180]:
+                - generic [ref=f27e1181]: 
+                - text: First Description
+              - listitem [ref=f27e1182]:
+                - generic [ref=f27e1183]: 
+                - text: Second Description
+              - listitem [ref=f27e1184]:
+                - generic [ref=f27e1185]: 
+                - text: Third Description
+              - listitem [ref=f27e1186]:
+                - generic [ref=f27e1187]: 
+                - text: Fourth Description
+              - listitem [ref=f27e1188]:
+                - generic [ref=f27e1189]: 
+                - text: Fifth Description
+            - link [ref=f27e1191] [cursor=pointer]:
+              - /url: "#"
+              - text: Contact Now
+        - generic [ref=f27e1196]:
+          - heading [level=2] [ref=f27e1198]: $89
+          - generic [ref=f27e1200]:
+            - heading [level=2] [ref=f27e1201]: Homocysteine
+            - list [ref=f27e1202]:
+              - listitem [ref=f27e1203]:
+                - generic [ref=f27e1204]: 
+                - text: First Description
+              - listitem [ref=f27e1205]:
+                - generic [ref=f27e1206]: 
+                - text: Second Description
+              - listitem [ref=f27e1207]:
+                - generic [ref=f27e1208]: 
+                - text: Third Description
+              - listitem [ref=f27e1209]:
+                - generic [ref=f27e1210]: 
+                - text: Fourth Description
+              - listitem [ref=f27e1211]:
+                - generic [ref=f27e1212]: 
+                - text: Fifth Description
+            - link [ref=f27e1214] [cursor=pointer]:
+              - /url: "#"
+              - text: Contact Now
+        - tabpanel [ref=f27e1216]:
+          - generic [ref=f27e1219]:
+            - generic [ref=f27e1220]:
+              - heading "$39" [level=2] [ref=f27e1221]
+              - img "shape" [ref=f27e1222]
+            - generic [ref=f27e1223]:
+              - heading "Blood Test" [level=2] [ref=f27e1224]
+              - list [ref=f27e1225]:
+                - listitem [ref=f27e1226]:
+                  - generic [ref=f27e1227]: 
+                  - text: First Description
+                - listitem [ref=f27e1228]:
+                  - generic [ref=f27e1229]: 
+                  - text: Second Description
+                - listitem [ref=f27e1230]:
+                  - generic [ref=f27e1231]: 
+                  - text: Third Description
+                - listitem [ref=f27e1232]:
+                  - generic [ref=f27e1233]: 
+                  - text: Fourth Description
+                - listitem [ref=f27e1234]:
+                  - generic [ref=f27e1235]: 
+                  - text: Fifth Description
+              - link "Contact Now" [ref=f27e1237] [cursor=pointer]:
+                - /url: "#"
+        - tabpanel [ref=f27e1239]:
+          - generic [ref=f27e1242]:
+            - generic [ref=f27e1243]:
+              - heading "$150" [level=2] [ref=f27e1244]
+              - img "shape" [ref=f27e1245]
+            - generic [ref=f27e1246]:
+              - heading "Hemoglobin Test" [level=2] [ref=f27e1247]
+              - list [ref=f27e1248]:
+                - listitem [ref=f27e1249]:
+                  - generic [ref=f27e1250]: 
+                  - text: First Description
+                - listitem [ref=f27e1251]:
+                  - generic [ref=f27e1252]: 
+                  - text: Second Description
+                - listitem [ref=f27e1253]:
+                  - generic [ref=f27e1254]: 
+                  - text: Third Description
+                - listitem [ref=f27e1255]:
+                  - generic [ref=f27e1256]: 
+                  - text: Fourth Description
+                - listitem [ref=f27e1257]:
+                  - generic [ref=f27e1258]: 
+                  - text: Fifth Description
+              - link "Contact Now" [ref=f27e1260] [cursor=pointer]:
+                - /url: "#"
+        - tabpanel [ref=f27e1262]:
+          - generic [ref=f27e1265]:
+            - generic [ref=f27e1266]:
+              - heading "$89" [level=2] [ref=f27e1267]
+              - img "shape" [ref=f27e1268]
+            - generic [ref=f27e1269]:
+              - heading "Homocysteine" [level=2] [ref=f27e1270]
+              - list [ref=f27e1271]:
+                - listitem [ref=f27e1272]:
+                  - generic [ref=f27e1273]: 
+                  - text: First Description
+                - listitem [ref=f27e1274]:
+                  - generic [ref=f27e1275]: 
+                  - text: Second Description
+                - listitem [ref=f27e1276]:
+                  - generic [ref=f27e1277]: 
+                  - text: Third Description
+                - listitem [ref=f27e1278]:
+                  - generic [ref=f27e1279]: 
+                  - text: Fourth Description
+                - listitem [ref=f27e1280]:
+                  - generic [ref=f27e1281]: 
+                  - text: Fifth Description
+              - link "Contact Now" [ref=f27e1283] [cursor=pointer]:
+                - /url: "#"
+        - tabpanel [ref=f27e1285]:
+          - generic [ref=f27e1288]:
+            - heading [level=2] [ref=f27e1290]: $39
+            - generic [ref=f27e1292]:
+              - heading [level=2] [ref=f27e1293]: Blood Test
+              - list [ref=f27e1294]:
+                - listitem [ref=f27e1295]:
+                  - generic [ref=f27e1296]: 
+                  - text: First Description
+                - listitem [ref=f27e1297]:
+                  - generic [ref=f27e1298]: 
+                  - text: Second Description
+                - listitem [ref=f27e1299]:
+                  - generic [ref=f27e1300]: 
+                  - text: Third Description
+                - listitem [ref=f27e1301]:
+                  - generic [ref=f27e1302]: 
+                  - text: Fourth Description
+                - listitem [ref=f27e1303]:
+                  - generic [ref=f27e1304]: 
+                  - text: Fifth Description
+              - link [ref=f27e1306] [cursor=pointer]:
+                - /url: "#"
+                - text: Contact Now
+        - tabpanel [ref=f27e1308]:
+          - generic [ref=f27e1311]:
+            - heading [level=2] [ref=f27e1313]: $150
+            - generic [ref=f27e1315]:
+              - heading [level=2] [ref=f27e1316]: Hemoglobin Test
+              - list [ref=f27e1317]:
+                - listitem [ref=f27e1318]:
+                  - generic [ref=f27e1319]: 
+                  - text: First Description
+                - listitem [ref=f27e1320]:
+                  - generic [ref=f27e1321]: 
+                  - text: Second Description
+                - listitem [ref=f27e1322]:
+                  - generic [ref=f27e1323]: 
+                  - text: Third Description
+                - listitem [ref=f27e1324]:
+                  - generic [ref=f27e1325]: 
+                  - text: Fourth Description
+                - listitem [ref=f27e1326]:
+                  - generic [ref=f27e1327]: 
+                  - text: Fifth Description
+              - link [ref=f27e1329] [cursor=pointer]:
+                - /url: "#"
+                - text: Contact Now
+        - tabpanel [ref=f27e1331]:
+          - generic [ref=f27e1334]:
+            - heading [level=2] [ref=f27e1336]: $89
+            - generic [ref=f27e1338]:
+              - heading [level=2] [ref=f27e1339]: Homocysteine
+              - list [ref=f27e1340]:
+                - listitem [ref=f27e1341]:
+                  - generic [ref=f27e1342]: 
+                  - text: First Description
+                - listitem [ref=f27e1343]:
+                  - generic [ref=f27e1344]: 
+                  - text: Second Description
+                - listitem [ref=f27e1345]:
+                  - generic [ref=f27e1346]: 
+                  - text: Third Description
+                - listitem [ref=f27e1347]:
+                  - generic [ref=f27e1348]: 
+                  - text: Fourth Description
+                - listitem [ref=f27e1349]:
+                  - generic [ref=f27e1350]: 
+                  - text: Fifth Description
+              - link [ref=f27e1352] [cursor=pointer]:
+                - /url: "#"
+                - text: Contact Now
+        - generic [ref=f27e1357]:
+          - heading [level=2] [ref=f27e1359]: $39
+          - generic [ref=f27e1361]:
+            - heading [level=2] [ref=f27e1362]: Blood Test
+            - list [ref=f27e1363]:
+              - listitem [ref=f27e1364]:
+                - generic [ref=f27e1365]: 
+                - text: First Description
+              - listitem [ref=f27e1366]:
+                - generic [ref=f27e1367]: 
+                - text: Second Description
+              - listitem [ref=f27e1368]:
+                - generic [ref=f27e1369]: 
+                - text: Third Description
+              - listitem [ref=f27e1370]:
+                - generic [ref=f27e1371]: 
+                - text: Fourth Description
+              - listitem [ref=f27e1372]:
+                - generic [ref=f27e1373]: 
+                - text: Fifth Description
+            - link [ref=f27e1375] [cursor=pointer]:
+              - /url: "#"
+              - text: Contact Now
+        - generic [ref=f27e1380]:
+          - heading [level=2] [ref=f27e1382]: $150
+          - generic [ref=f27e1384]:
+            - heading [level=2] [ref=f27e1385]: Hemoglobin Test
+            - list [ref=f27e1386]:
+              - listitem [ref=f27e1387]:
+                - generic [ref=f27e1388]: 
+                - text: First Description
+              - listitem [ref=f27e1389]:
+                - generic [ref=f27e1390]: 
+                - text: Second Description
+              - listitem [ref=f27e1391]:
+                - generic [ref=f27e1392]: 
+                - text: Third Description
+              - listitem [ref=f27e1393]:
+                - generic [ref=f27e1394]: 
+                - text: Fourth Description
+              - listitem [ref=f27e1395]:
+                - generic [ref=f27e1396]: 
+                - text: Fifth Description
+            - link [ref=f27e1398] [cursor=pointer]:
+              - /url: "#"
+              - text: Contact Now
+        - generic [ref=f27e1403]:
+          - heading [level=2] [ref=f27e1405]: $89
+          - generic [ref=f27e1407]:
+            - heading [level=2] [ref=f27e1408]: Homocysteine
+            - list [ref=f27e1409]:
+              - listitem [ref=f27e1410]:
+                - generic [ref=f27e1411]: 
+                - text: First Description
+              - listitem [ref=f27e1412]:
+                - generic [ref=f27e1413]: 
+                - text: Second Description
+              - listitem [ref=f27e1414]:
+                - generic [ref=f27e1415]: 
+                - text: Third Description
+              - listitem [ref=f27e1416]:
+                - generic [ref=f27e1417]: 
+                - text: Fourth Description
+              - listitem [ref=f27e1418]:
+                - generic [ref=f27e1419]: 
+                - text: Fifth Description
+            - link [ref=f27e1421] [cursor=pointer]:
+              - /url: "#"
+              - text: Contact Now
+        - generic [ref=f27e1426]:
+          - heading [level=2] [ref=f27e1428]: $39
+          - generic [ref=f27e1430]:
+            - heading [level=2] [ref=f27e1431]: Blood Test
+            - list [ref=f27e1432]:
+              - listitem [ref=f27e1433]:
+                - generic [ref=f27e1434]: 
+                - text: First Description
+              - listitem [ref=f27e1435]:
+                - generic [ref=f27e1436]: 
+                - text: Second Description
+              - listitem [ref=f27e1437]:
+                - generic [ref=f27e1438]: 
+                - text: Third Description
+              - listitem [ref=f27e1439]:
+                - generic [ref=f27e1440]: 
+                - text: Fourth Description
+              - listitem [ref=f27e1441]:
+                - generic [ref=f27e1442]: 
+                - text: Fifth Description
+            - link [ref=f27e1444] [cursor=pointer]:
+              - /url: "#"
+              - text: Contact Now
+        - generic [ref=f27e1449]:
+          - heading [level=2] [ref=f27e1451]: $150
+          - generic [ref=f27e1453]:
+            - heading [level=2] [ref=f27e1454]: Hemoglobin Test
+            - list [ref=f27e1455]:
+              - listitem [ref=f27e1456]:
+                - generic [ref=f27e1457]: 
+                - text: First Description
+              - listitem [ref=f27e1458]:
+                - generic [ref=f27e1459]: 
+                - text: Second Description
+              - listitem [ref=f27e1460]:
+                - generic [ref=f27e1461]: 
+                - text: Third Description
+              - listitem [ref=f27e1462]:
+                - generic [ref=f27e1463]: 
+                - text: Fourth Description
+              - listitem [ref=f27e1464]:
+                - generic [ref=f27e1465]: 
+                - text: Fifth Description
+            - link [ref=f27e1467] [cursor=pointer]:
+              - /url: "#"
+              - text: Contact Now
+        - generic [ref=f27e1472]:
+          - heading [level=2] [ref=f27e1474]: $89
+          - generic [ref=f27e1476]:
+            - heading [level=2] [ref=f27e1477]: Homocysteine
+            - list [ref=f27e1478]:
+              - listitem [ref=f27e1479]:
+                - generic [ref=f27e1480]: 
+                - text: First Description
+              - listitem [ref=f27e1481]:
+                - generic [ref=f27e1482]: 
+                - text: Second Description
+              - listitem [ref=f27e1483]:
+                - generic [ref=f27e1484]: 
+                - text: Third Description
+              - listitem [ref=f27e1485]:
+                - generic [ref=f27e1486]: 
+                - text: Fourth Description
+              - listitem [ref=f27e1487]:
+                - generic [ref=f27e1488]: 
+                - text: Fifth Description
+            - link [ref=f27e1490] [cursor=pointer]:
+              - /url: "#"
+              - text: Contact Now
+    - generic [ref=f27e1493]:
+      - img "shape1" [ref=f27e1495]
+      - generic [ref=f27e1498]:
+        - img "Faq Image" [ref=f27e1503]
+        - generic [ref=f27e1504]:
+          - heading "Just Answer the Questions" [level=2] [ref=f27e1505]
+          - generic [ref=f27e1506]:
+            - generic [ref=f27e1507]:
+              - generic:
+                - text: What is Medi solution?
+                - generic: 
+              - generic [ref=f27e1508]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+            - generic [ref=f27e1510] [cursor=pointer]:
+              - text: How do I get a refill on my prescription?
+              - generic [ref=f27e1511]: 
+            - generic [ref=f27e1513] [cursor=pointer]:
+              - text: How competent our total treatment?
+              - generic [ref=f27e1514]: 
+            - generic [ref=f27e1516] [cursor=pointer]:
+              - text: If I get sick what should I do?
+              - generic [ref=f27e1517]: 
+            - generic [ref=f27e1519] [cursor=pointer]:
+              - text: What is emergency cary to your hospital?
+              - generic [ref=f27e1520]: 
+    - generic [ref=f27e1522]:
+      - generic [ref=f27e1524]:
+        - heading "Subscribe & stay updated" [level=2] [ref=f27e1525]
+        - img "icon" [ref=f27e1528]
+        - generic [ref=f27e1529]: Sign up to our newsletter and be the first to know about latest news, special offers, events, and discounts.
+      - generic [ref=f27e1534]:
+        - generic [ref=f27e1535]:
+          - textbox [ref=f27e1536]:
+            - /placeholder: Enter Your Email Address
+          - button "" [ref=f27e1537] [cursor=pointer]
+        - generic [ref=f27e1539]: (+01) - 234 567 890
+    - generic [ref=f27e1541]:
+      - generic [ref=f27e1544]:
+        - heading "Latest News" [level=2] [ref=f27e1545]
+        - img "icon" [ref=f27e1548]
+        - generic [ref=f27e1549]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+      - generic [ref=f27e1552]:
+        - generic [ref=f27e1554]:
+          - link "blog1 " [ref=f27e1555] [cursor=pointer]:
+            - /url: /nischinto/blog-details-right-sidebar
+            - img "blog1" [ref=f27e1556]
+            - generic [ref=f27e1557]: 
+          - generic [ref=f27e1559]:
+            - heading [level=2] [ref=f27e1560]:
+              - link "Working in emergency medicine" [ref=f27e1561] [cursor=pointer]:
+                - /url: /nischinto/blog-details-right-sidebar
+            - generic [ref=f27e1562]:
+              - generic [ref=f27e1563]: Aug 21, 2020
+              - generic [ref=f27e1564]:
+                - text: "Posted by:"
+                - link "James Lewis" [ref=f27e1565] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=f27e1566]: Lorem Ipsum is simply dummy text of the print ing and typesetting industry. lorem Ipsum the industry's standard dummy text.
+          - link "Read More" [ref=f27e1568] [cursor=pointer]:
+            - /url: /nischinto/blog-details-right-sidebar
+        - generic [ref=f27e1570]:
+          - link "blog1 " [ref=f27e1571] [cursor=pointer]:
+            - /url: /nischinto/blog-details-right-sidebar
+            - img "blog1" [ref=f27e1572]
+            - generic [ref=f27e1573]: 
+          - generic [ref=f27e1575]:
+            - heading [level=2] [ref=f27e1576]:
+              - link "Individual treatment & assistance" [ref=f27e1577] [cursor=pointer]:
+                - /url: /nischinto/blog-details-right-sidebar
+            - generic [ref=f27e1578]:
+              - generic [ref=f27e1579]: Aug 22, 2020
+              - generic [ref=f27e1580]:
+                - text: "Posted by:"
+                - link "William Juarez" [ref=f27e1581] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=f27e1582]: Lorem Ipsum is simply dummy text of the print ing and typesetting industry. lorem Ipsum the industry's standard dummy text.
+          - link "Read More" [ref=f27e1584] [cursor=pointer]:
+            - /url: /nischinto/blog-details-right-sidebar
+        - generic [ref=f27e1586]:
+          - link "blog1 " [ref=f27e1587] [cursor=pointer]:
+            - /url: /nischinto/blog-details-right-sidebar
+            - img "blog1" [ref=f27e1588]
+            - generic [ref=f27e1589]: 
+          - generic [ref=f27e1591]:
+            - heading [level=2] [ref=f27e1592]:
+              - link "Child’s first hospital visit" [ref=f27e1593] [cursor=pointer]:
+                - /url: /nischinto/blog-details-right-sidebar
+            - generic [ref=f27e1594]:
+              - generic [ref=f27e1595]: Aug 23, 2020
+              - generic [ref=f27e1596]:
+                - text: "Posted by:"
+                - link "Albert Brian" [ref=f27e1597] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=f27e1598]: Lorem Ipsum is simply dummy text of the print ing and typesetting industry. lorem Ipsum the industry's standard dummy text.
+          - link "Read More" [ref=f27e1600] [cursor=pointer]:
+            - /url: /nischinto/blog-details-right-sidebar
+    - generic [ref=f27e1609]:
+      - tabpanel [ref=f27e1630]:
+        - img "client1" [ref=f27e1634]
+      - tabpanel [ref=f27e1635]:
+        - img "client2" [ref=f27e1639]
+      - tabpanel [ref=f27e1640]:
+        - img "client3" [ref=f27e1644]
+      - tabpanel [ref=f27e1645]:
+        - img "client4" [ref=f27e1649]
+      - tabpanel [ref=f27e1650]
+      - tabpanel [ref=f27e1655]
+      - tabpanel [ref=f27e1660]
+      - tabpanel [ref=f27e1665]
+      - tabpanel [ref=f27e1670]
+      - tabpanel [ref=f27e1675]
+    - generic [ref=f27e1731]:
+      - img "shape1" [ref=f27e1733]
+      - img "shape2" [ref=f27e1735]
+      - generic [ref=f27e1738]:
+        - heading "Stay connect with us" [level=2] [ref=f27e1739]
+        - img "icon" [ref=f27e1742]
+        - generic [ref=f27e1743]: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum the industry's standard dummy text.
+      - generic [ref=f27e1748]:
+        - generic [ref=f27e1750]:
+          - generic [ref=f27e1751]: Full Name
+          - textbox "Jhon Doe" [ref=f27e1752]
+        - generic [ref=f27e1754]:
+          - generic [ref=f27e1755]: Email Address
+          - textbox "example@gmail.com" [ref=f27e1756]
+        - generic [ref=f27e1758]:
+          - generic [ref=f27e1759]: Subject
+          - textbox "Write subject" [ref=f27e1760]
+        - generic [ref=f27e1762]:
+          - generic [ref=f27e1763]: Phone
+          - textbox "+00 376 12 465" [ref=f27e1764]
+        - generic [ref=f27e1766]:
+          - generic [ref=f27e1767]: Your Message
+          - textbox "Write something here..." [ref=f27e1768]
+        - button "Send message" [ref=f27e1772] [cursor=pointer]
+    - iframe [ref=f27e1775]:
+      
+  - contentinfo [ref=f27e1776]:
+    - generic [ref=f27e1779]:
+      - generic [ref=f27e1782]:
+        - img "Nischinto" [ref=f27e1783]
+        - generic [ref=f27e1785]: Lorem ipsum dolor sit consectet adipisicing sed do eiusmod temp incididunt ut labore. Lorem Ipsum is simply dummy.
+        - list [ref=f27e1787]:
+          - listitem [ref=f27e1788]:
+            - link "" [ref=f27e1789] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e1791]:
+            - link "" [ref=f27e1792] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e1794]:
+            - link "" [ref=f27e1795] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f27e1797]:
+            - link "" [ref=f27e1798] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=f27e1801]:
+        - heading "Useful Links" [level=2] [ref=f27e1802]
+        - list [ref=f27e1803]:
+          - listitem [ref=f27e1804]:
+            - link " FAQs" [ref=f27e1805] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f27e1806]: 
+              - text: FAQs
+          - listitem [ref=f27e1807]:
+            - link " Blog" [ref=f27e1808] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f27e1809]: 
+              - text: Blog
+          - listitem [ref=f27e1810]:
+            - link " Weekly timetable" [ref=f27e1811] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f27e1812]: 
+              - text: Weekly timetable
+          - listitem [ref=f27e1813]:
+            - link " Terms & Conditions" [ref=f27e1814] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f27e1815]: 
+              - text: Terms & Conditions
+      - generic [ref=f27e1817]:
+        - heading "Departments" [level=2] [ref=f27e1818]
+        - list [ref=f27e1819]:
+          - listitem [ref=f27e1820]:
+            - link " Rehabilitation" [ref=f27e1821] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f27e1822]: 
+              - text: Rehabilitation
+          - listitem [ref=f27e1823]:
+            - link " Laboratory Analysis" [ref=f27e1824] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f27e1825]: 
+              - text: Laboratory Analysis
+          - listitem [ref=f27e1826]:
+            - link " Face Lift Surgery" [ref=f27e1827] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f27e1828]: 
+              - text: Face Lift Surgery
+          - listitem [ref=f27e1829]:
+            - link " Liposuction" [ref=f27e1830] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f27e1831]: 
+              - text: Liposuction
+      - generic [ref=f27e1833]:
+        - heading "Contacts" [level=2] [ref=f27e1834]
+        - list [ref=f27e1835]:
+          - listitem [ref=f27e1836]:
+            - generic [ref=f27e1837]: "Address:"
+            - text: 1223 Fulton Street San Diego CA 941-23 USA
+          - listitem [ref=f27e1838]:
+            - generic [ref=f27e1839]: "Email:"
+            - text: nischinto@Gmail.Com
+          - listitem [ref=f27e1840]:
+            - generic [ref=f27e1841]: "Phone:"
+            - text: (+01) - 234 567 890 (+01) - 345 678 901
+    - generic [ref=f27e1844]:
+      - generic [ref=f27e1845]: Copyright 2021. Design by Laralink
+      - generic [ref=f27e1847]: 

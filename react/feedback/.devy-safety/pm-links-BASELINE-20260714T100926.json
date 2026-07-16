@@ -1,0 +1,50 @@
+{
+  "c_4eb6afd2": {
+    "cardId": 524,
+    "status": "done",
+    "resolved": true,
+    "synced": "2026-07-10"
+  },
+  "c_8de6d3b5": {
+    "cardId": 525,
+    "status": "done",
+    "resolved": true,
+    "synced": "2026-07-10"
+  },
+  "c_6008680f": {
+    "cardId": 526,
+    "status": "done",
+    "resolved": true,
+    "synced": "2026-07-10"
+  },
+  "c_b61c149d": {
+    "cardId": 527,
+    "status": "done",
+    "resolved": true,
+    "synced": "2026-07-10"
+  },
+  "c_da0f69fe": {
+    "cardId": 529,
+    "status": "done",
+    "resolved": true,
+    "synced": "2026-07-10"
+  },
+  "c_6eb7de52": {
+    "cardId": 609,
+    "status": "done",
+    "resolved": true,
+    "synced": "2026-07-14"
+  },
+  "c_e5eb1eb1": {
+    "cardId": 610,
+    "status": "working",
+    "resolved": true,
+    "synced": "2026-07-14"
+  },
+  "c_2b577aeb": {
+    "cardId": 611,
+    "status": "done",
+    "resolved": true,
+    "synced": "2026-07-14"
+  }
+}

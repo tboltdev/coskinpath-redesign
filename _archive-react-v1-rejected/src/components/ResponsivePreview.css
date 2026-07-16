@@ -1,0 +1,58 @@
+/* Responsive preview dev tool — Colorado Skin Pathology palette (maroon dock, garnet active).
+   Stripped from production via the import.meta.env.DEV guard in the component. */
+.rp-dock {
+  position: fixed; right: 0; top: 50%; transform: translateY(-50%);
+  z-index: 99998; display: flex; flex-direction: column; gap: 4px;
+  background: rgba(99, 0, 27, 0.95); padding: 8px; border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.34);
+  font-family: 'Lato', system-ui, sans-serif;
+}
+.rp-dock__handle {
+  display: flex; align-items: center; gap: 6px; cursor: move; user-select: none; touch-action: none;
+  padding: 2px 2px 6px; margin-bottom: 4px; border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+.rp-dock__grip { color: #fff; opacity: 0.45; font-size: 12px; line-height: 1; }
+.rp-dock__title {
+  color: #fff; font-size: 10px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.75;
+}
+.rp-dock__collapse {
+  margin-left: auto; background: transparent; border: none; color: #fff; opacity: 0.7;
+  cursor: pointer; font-size: 11px; line-height: 1; padding: 2px 4px; border-radius: 4px;
+}
+.rp-dock__collapse:hover { opacity: 1; background: rgba(255, 255, 255, 0.12); }
+.rp-btn {
+  display: flex; flex-direction: column; align-items: center; gap: 1px;
+  background: rgba(255, 255, 255, 0.08); border: 1px solid transparent; color: #fff;
+  padding: 7px 10px; border-radius: 6px; cursor: pointer; min-width: 80px;
+  font-family: inherit; transition: background 0.15s, border-color 0.15s;
+}
+.rp-btn:hover { background: rgba(255, 255, 255, 0.16); }
+.rp-btn.is-active { background: #7d1417; border-color: #fff; }
+.rp-btn__label { font-size: 12px; font-weight: 700; }
+.rp-btn__sub { font-size: 10px; opacity: 0.8; }
+.rp-overlay {
+  position: fixed; inset: 0; z-index: 99999; display: flex; align-items: center; justify-content: center;
+  background: rgba(20, 4, 9, 0.86); backdrop-filter: blur(3px); padding: 20px; overflow: auto;
+  font-family: 'Lato', system-ui, sans-serif;
+}
+.rp-stage { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: auto; }
+.rp-bar { display: flex; align-items: center; gap: 16px; color: #fff; flex-wrap: wrap; justify-content: center; }
+.rp-bar__name { font-weight: 700; font-size: 15px; }
+.rp-bar__dims { font-size: 13px; opacity: 0.8; }
+.rp-bar__btn {
+  background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.25); color: #fff;
+  padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; font-family: inherit;
+}
+.rp-bar__btn:hover { background: #7d1417; border-color: transparent; }
+.rp-device {
+  flex-shrink: 0; background: #fff; border: 10px solid #1c0009; border-radius: 28px; overflow: hidden;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+}
+.rp-frame { width: 100%; height: 100%; border: 0; display: block; background: #fff; }
+
+/* Inside the preview iframe: hide scrollbars but keep scrolling working. */
+html.rp-frame-doc { scrollbar-width: none; -ms-overflow-style: none; }
+html.rp-frame-doc::-webkit-scrollbar { width: 0; height: 0; display: none; }
+html.rp-frame-doc body { scrollbar-width: none; -ms-overflow-style: none; }
+html.rp-frame-doc body::-webkit-scrollbar { width: 0; height: 0; display: none; }

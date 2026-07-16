@@ -1,0 +1,8 @@
+[    3566ms] [LOG] JQMIGRATE: Migrate is installed, version 1.4.1 @ https://www.coskinpath.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1:1
+[    3613ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.coskinpath.com/:0
+[    3613ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.coskinpath.com/:0
+[    3613ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.coskinpath.com/:0
+[    6395ms] [LOG] JQMIGRATE: Migrate is installed, version 1.4.1 @ https://www.coskinpath.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1:1
+[    6427ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.coskinpath.com/about-us/:0
+[    6427ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.coskinpath.com/about-us/:0
+[    6427ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.coskinpath.com/about-us/:0

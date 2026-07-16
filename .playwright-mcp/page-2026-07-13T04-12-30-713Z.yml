@@ -1,0 +1,182 @@
+- generic [active] [ref=f112e1]:
+  - generic [ref=f112e3]:
+    - generic [ref=f112e4]:
+      - link "303.558.7090" [ref=f112e5] [cursor=pointer]:
+        - /url: tel:+13035587090
+      - generic [ref=f112e8]: 206 W County Line Road, Suite 245, Highlands Ranch, CO 80129
+    - link "lab@coskinpath.com" [ref=f112e10] [cursor=pointer]:
+      - /url: mailto:lab@coskinpath.com
+  - banner [ref=f112e11]:
+    - generic [ref=f112e12]:
+      - link [ref=f112e13] [cursor=pointer]:
+        - /url: home.html
+        - img "Colorado Skin Pathology" [ref=f112e14]
+      - navigation [ref=f112e15]:
+        - list [ref=f112e16]:
+          - listitem [ref=f112e17]:
+            - link "Home" [ref=f112e18] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f112e19]:
+            - link "About" [ref=f112e20] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=f112e21]:
+            - button "Services" [ref=f112e22] [cursor=pointer]
+          - listitem [ref=f112e25]:
+            - link "Contact" [ref=f112e26] [cursor=pointer]:
+              - /url: contact.html
+      - link "Physician Portal" [ref=f112e28] [cursor=pointer]:
+        - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - generic [ref=f112e29]:
+    - img "A glass specimen slide held on the stage of a microscope, the objective lens lowered onto it" [ref=f112e31]
+    - generic [ref=f112e33]:
+      - heading "Dermatopathology" [level=1] [ref=f112e34]
+      - paragraph [ref=f112e35]: The diagnostic read is the service. Slide preparation and ancillary stains support it, but the interpretation itself — the microscopic evaluation of a skin biopsy specimen and the diagnosis that follows — is what a referring physician is relying on when they choose a laboratory.
+      - paragraph [ref=f112e36]: Colorado Skin Pathology evaluates skin, hair, and nail specimens exclusively, correlating morphologic findings with the clinical history supplied at submission.
+      - generic [ref=f112e37]:
+        - link "Submit a Case" [ref=f112e38] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+        - link "Connect With Our Team" [ref=f112e39] [cursor=pointer]:
+          - /url: tel:+13035587090
+  - generic [ref=f112e41]:
+    - generic [ref=f112e42]:
+      - heading "What Colorado Skin Pathology Reads" [level=2] [ref=f112e43]
+      - paragraph [ref=f112e44]: "Colorado Skin Pathology's dermatopathologists evaluate the full range of specimens a general dermatology and Mohs practice generates, including:"
+    - list [ref=f112e45]:
+      - listitem [ref=f112e46]:
+        - paragraph [ref=f112e51]:
+          - strong [ref=f112e52]: Inflammatory dermatoses
+          - text: — distinguishing among overlapping inflammatory patterns, and separating inflammatory mimics from lymphoproliferative disease.
+      - listitem [ref=f112e53]:
+        - paragraph [ref=f112e61]:
+          - strong [ref=f112e62]: Benign and melanocytic lesions
+          - text: — nevi and other melanocytic proliferations, read with the differential toward melanoma held in view at every step.
+      - listitem [ref=f112e63]:
+        - paragraph [ref=f112e68]:
+          - strong [ref=f112e69]: Cutaneous malignancies
+          - text: — basal cell carcinoma, squamous cell carcinoma, and melanoma, with comment on margins and other prognostically relevant features where the specimen and clinical context call for it.
+      - listitem [ref=f112e70]:
+        - paragraph [ref=f112e74]:
+          - strong [ref=f112e75]: Disorders of hair and nails
+          - text: — including alopecia, where clinical history and biopsy technique matter as much as the histologic reading.
+      - listitem [ref=f112e76]:
+        - paragraph [ref=f112e84]:
+          - strong [ref=f112e85]: Cutaneous lymphoid infiltrates
+          - text: — where the distinction between a reactive process and a lymphoproliferative one carries significant clinical weight.
+  - generic [ref=f112e87]:
+    - heading "Pattern Recognition Is Built by Volume Within a Narrow Domain" [level=2] [ref=f112e89]
+    - generic [ref=f112e90]:
+      - paragraph [ref=f112e91]: A dermatopathologist who reads skin, hair, and nail specimens exclusively sees the full range of that domain's variation — common presentations, uncommon ones, and the mimics that sit between diagnoses — far more often than a general surgical pathologist for whom dermatopathology is one organ system among several rotating through the day. That repetition is what builds the pattern recognition a difficult case depends on. The subtle cytologic detail that separates a benign lesion from a malignant one, or an inflammatory dermatosis from its lymphoproliferative mimic, is easiest to catch for a physician who encounters that specific pattern routinely, in context, rather than occasionally.
+      - paragraph [ref=f112e92]: This is the argument for subspecialization on its merits, not a claim that any one approach is unsafe. It is why Colorado Skin Pathology's caseload is dermatopathology only — no other organ system competes for bench time or attention on any given day.
+  - generic [ref=f112e94]:
+    - heading "A Diagnosis You Can Act On" [level=2] [ref=f112e96]
+    - paragraph [ref=f112e98]: The report a referring physician receives from Colorado Skin Pathology reflects clinicopathologic correlation, not an isolated histologic description. Relevant clinical history submitted with the case is weighed against the morphologic findings, and the report addresses the clinical question that prompted the biopsy — not just what is present on the slide, but what it means for the patient in front of you. Where the diagnosis carries prognostic or margin-related implications, such as with a cutaneous malignancy, the report speaks to those features directly.
+  - generic [ref=f112e100]:
+    - generic [ref=f112e101]:
+      - heading "A Board-Certified Dermatopathologist" [level=2] [ref=f112e102]
+      - paragraph [ref=f112e103]: Every case is interpreted by a board-certified dermatopathologist.
+    - generic [ref=f112e104]:
+      - img "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology" [ref=f112e106]
+      - generic [ref=f112e107]:
+        - heading "Dr. Hilary Sillik, MD" [level=3] [ref=f112e108]
+        - list [ref=f112e109]:
+          - listitem [ref=f112e110]:
+            - generic [ref=f112e113]:
+              - text: Board certified in
+              - strong [ref=f112e114]: Dermatopathology
+              - text: and
+              - strong [ref=f112e115]: Pathology
+          - listitem [ref=f112e116]:
+            - generic [ref=f112e119]:
+              - text: Residency training in
+              - strong [ref=f112e120]: Anatomic and Clinical Pathology
+              - text: at the University of Colorado
+          - listitem [ref=f112e121]:
+            - generic [ref=f112e124]:
+              - text: Surgical Pathology Fellowship at
+              - strong [ref=f112e125]: MD Anderson Cancer Center
+          - listitem [ref=f112e126]:
+            - generic [ref=f112e129]:
+              - text: Six years as an attending pathologist at
+              - strong [ref=f112e130]: Denver Health
+          - listitem [ref=f112e131]:
+            - generic [ref=f112e134]:
+              - text: Named a
+              - strong [ref=f112e135]: 5280 Magazine Top Doctor in Pathology
+  - generic [ref=f112e137]:
+    - generic [ref=f112e138]:
+      - heading "How Dermatopathology Connects to the Rest of the Lab" [level=2] [ref=f112e139]
+      - paragraph [ref=f112e140]: "The diagnostic read depends on what happens before and, sometimes, after it:"
+    - list [ref=f112e141]:
+      - listitem [ref=f112e142]:
+        - paragraph [ref=f112e147]:
+          - strong [ref=f112e148]: Histology
+          - text: — the slide a dermatopathologist reads is only as good as the tissue processing, sectioning, and staining behind it. See how Colorado Skin Pathology builds slide quality in from the start.
+        - link [ref=f112e149] [cursor=pointer]:
+          - /url: histology.html
+      - listitem [ref=f112e153]:
+        - paragraph [ref=f112e158]:
+          - strong [ref=f112e159]: Immunohistochemistry (IHC) & Special Stains
+          - text: — when morphology alone doesn't settle a differential, IHC and special stains supply additional evidence before the report is finalized.
+        - link [ref=f112e160] [cursor=pointer]:
+          - /url: ihc-special-stains.html
+      - listitem [ref=f112e164]:
+        - paragraph [ref=f112e168]:
+          - strong [ref=f112e169]: Consultations & Second Opinions
+          - text: — for cases that remain diagnostically ambiguous or complex even after the initial read, Colorado Skin Pathology offers dedicated consultation and second-opinion review.
+        - link [ref=f112e170] [cursor=pointer]:
+          - /url: consultations-second-opinions.html
+  - generic [ref=f112e175]:
+    - heading "Take the Next Step with Colorado Skin Pathology" [level=2] [ref=f112e176]
+    - paragraph [ref=f112e177]: Whether you're evaluating a new dermatopathology laboratory or looking to establish a trusted pathology partnership, our team is here to answer your questions and discuss how Colorado Skin Pathology can support your practice.
+    - generic [ref=f112e178]:
+      - link "Submit a Case" [ref=f112e179] [cursor=pointer]:
+        - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - link "Connect With Our Team" [ref=f112e180] [cursor=pointer]:
+        - /url: tel:+13035587090
+  - contentinfo [ref=f112e181]:
+    - generic [ref=f112e182]:
+      - generic [ref=f112e183]:
+        - generic [ref=f112e184]:
+          - img "Colorado Skin Pathology" [ref=f112e185]
+          - paragraph [ref=f112e186]: Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.
+          - generic [ref=f112e187]:
+            - link "Colorado Skin Pathology on Facebook" [ref=f112e188] [cursor=pointer]:
+              - /url: https://www.facebook.com/CoSkinPath/
+            - link "Colorado Skin Pathology on LinkedIn" [ref=f112e191] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/colorado-skin-path
+        - generic [ref=f112e194]:
+          - heading "Contact" [level=4] [ref=f112e195]
+          - paragraph [ref=f112e196]: 206 W County Line Road, Suite 245Highlands Ranch, CO 80129
+          - paragraph [ref=f112e197]:
+            - 'link "Phone: 303.558.7090" [ref=f112e198] [cursor=pointer]':
+              - /url: tel:+13035587090
+            - text: "Fax: 303.997.2115"
+            - link "lab@coskinpath.com" [ref=f112e199] [cursor=pointer]:
+              - /url: mailto:lab@coskinpath.com
+        - generic [ref=f112e200]:
+          - heading "Navigate" [level=4] [ref=f112e201]
+          - paragraph [ref=f112e202]:
+            - link "Home" [ref=f112e203] [cursor=pointer]:
+              - /url: home.html
+            - link "About" [ref=f112e204] [cursor=pointer]:
+              - /url: about.html
+            - generic [ref=f112e205]: Services
+            - link "Dermatopathology" [ref=f112e206] [cursor=pointer]:
+              - /url: dermatopathology.html
+            - link "Histology Laboratory Services" [ref=f112e207] [cursor=pointer]:
+              - /url: histology.html
+            - link "Immunohistochemistry (IHC) & Special Stains" [ref=f112e208] [cursor=pointer]:
+              - /url: ihc-special-stains.html
+            - link "Consultations & Second Opinions" [ref=f112e209] [cursor=pointer]:
+              - /url: consultations-second-opinions.html
+            - link "Contact" [ref=f112e210] [cursor=pointer]:
+              - /url: contact.html
+        - generic [ref=f112e211]:
+          - heading "Physicians" [level=4] [ref=f112e212]
+          - paragraph [ref=f112e213]:
+            - link "Physician Portal" [ref=f112e214] [cursor=pointer]:
+              - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - generic [ref=f112e215]:
+        - generic [ref=f112e216]: © 2026 Colorado Skin Pathology. All rights reserved.
+        - link "Accessibility Statement" [ref=f112e217] [cursor=pointer]:
+          - /url: "#"

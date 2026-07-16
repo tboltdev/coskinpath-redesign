@@ -1,0 +1,275 @@
+[
+  {
+    "id": "c_4eb6afd2",
+    "route": "/",
+    "anchor": {
+      "selector": "div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1)",
+      "xPct": 3.75,
+      "yPct": 6.8181818181818175,
+      "wPct": 13.28125,
+      "hPct": 90.90909090909092,
+      "viewport": 1680
+    },
+    "authorId": "u_hhrir2yq",
+    "authorName": "Al",
+    "body": "Logo is too small - can we make this a bit bigger?",
+    "status": "resolved",
+    "createdAt": "2026-07-09T23:16:07.872Z",
+    "updatedAt": "2026-07-14T01:17:44.459Z",
+    "replies": [],
+    "resolvedAt": "2026-07-14T01:17:44.459Z"
+  },
+  {
+    "id": "c_8de6d3b5",
+    "route": "/",
+    "anchor": {
+      "selector": "[data-rp=\"home-hero\"]",
+      "xPct": 99.76190476190476,
+      "yPct": 99.47075768741207,
+      "viewport": 1680
+    },
+    "authorId": "u_hhrir2yq",
+    "authorName": "Al",
+    "body": "Can we try to have like a Hero image for section? Maybe jus tused what's on https://www.coskinpath.com/ for now. This looks old school basic design.",
+    "status": "resolved",
+    "createdAt": "2026-07-09T23:18:37.795Z",
+    "updatedAt": "2026-07-14T01:18:23.073Z",
+    "replies": [],
+    "resolvedAt": "2026-07-14T01:18:23.073Z"
+  },
+  {
+    "id": "c_6008680f",
+    "route": "/",
+    "anchor": {
+      "selector": "[data-rp=\"home-hero\"]",
+      "xPct": 17.84776902887139,
+      "yPct": 43.61241912637341,
+      "wPct": 31.23359580052493,
+      "hPct": 35.2819570460549,
+      "viewport": 1920
+    },
+    "authorId": "u_cxc5jabc",
+    "authorName": "Alfie",
+    "body": "Fix the spacing between the two paragraphs for better visual balance and consistency with the rest of the page.",
+    "status": "resolved",
+    "createdAt": "2026-07-09T23:54:03.127Z",
+    "updatedAt": "2026-07-14T01:17:56.456Z",
+    "replies": [],
+    "resolvedAt": "2026-07-14T01:17:56.456Z"
+  },
+  {
+    "id": "c_b61c149d",
+    "route": "/",
+    "anchor": {
+      "selector": "[data-rp=\"home-first\"]",
+      "xPct": 19.00262467191601,
+      "yPct": 22.231126107127793,
+      "wPct": 28.871391076115486,
+      "hPct": 33.2011809363138,
+      "viewport": 1920
+    },
+    "authorId": "u_cxc5jabc",
+    "authorName": "Alfie",
+    "body": "Fix the spacing between the two paragraphs.",
+    "status": "resolved",
+    "createdAt": "2026-07-09T23:54:55.813Z",
+    "updatedAt": "2026-07-14T01:18:05.179Z",
+    "replies": [],
+    "resolvedAt": "2026-07-14T01:18:05.179Z"
+  },
+  {
+    "id": "c_da0f69fe",
+    "route": "/",
+    "anchor": {
+      "selector": "[data-rp=\"home-providers\"]",
+      "xPct": 18.79265091863517,
+      "yPct": 24.450141681284578,
+      "wPct": 55.06561679790026,
+      "hPct": 19.43057617055728,
+      "viewport": 1920
+    },
+    "authorId": "u_cxc5jabc",
+    "authorName": "Alfie",
+    "body": "Fix the spacing between these two lines of text.",
+    "status": "resolved",
+    "createdAt": "2026-07-09T23:57:22.617Z",
+    "updatedAt": "2026-07-14T01:18:14.191Z",
+    "replies": [],
+    "resolvedAt": "2026-07-14T01:18:14.191Z"
+  },
+  {
+    "id": "c_6eb7de52",
+    "route": "/",
+    "anchor": {
+      "selector": "[data-rp=\"home-hero\"]",
+      "xPct": 12.380952380952381,
+      "yPct": 21.170212765957448,
+      "wPct": 39.40476190476191,
+      "hPct": 13.829787234042552,
+      "viewport": 1680
+    },
+    "authorId": "u_ir1m6ksk",
+    "authorName": "Al",
+    "body": "The title seems to touch the wave line - can we pull this down as \"thology\" is touching the wave line.",
+    "status": "resolved",
+    "createdAt": "2026-07-14T01:12:04.447Z",
+    "updatedAt": "2026-07-14T01:31:13.863Z",
+    "replies": [
+      {
+        "id": "r_a670f205",
+        "authorId": "devy",
+        "authorName": "Devy (AI)",
+        "body": "🤖 Pulled the hero copy block down so the headline clears the wave — 'Dermatopathology' no longer touches the curve. (no-vcs). PM card #609.",
+        "createdAt": "2026-07-14T01:31:13.850Z"
+      }
+    ],
+    "resolvedAt": "2026-07-14T01:31:13.863Z"
+  },
+  {
+    "id": "c_e5eb1eb1",
+    "route": "/histology",
+    "anchor": {
+      "selector": "[data-rp=\"histology-hero\"]",
+      "xPct": 58.00524934383202,
+      "yPct": 2,
+      "wPct": 39.00262467191601,
+      "hPct": 67.85714285714286,
+      "viewport": 1920
+    },
+    "authorId": "u_gfsbcwva",
+    "authorName": "Alfie",
+    "body": "Replace this image with this https://drive.google.com/file/d/1PYNudQ1z_MZthW_IlXl1fU3QNSepSFG8/view?usp=drive_link",
+    "status": "resolved",
+    "createdAt": "2026-07-14T01:17:31.733Z",
+    "updatedAt": "2026-07-14T02:30:58.929Z",
+    "replies": [
+      {
+        "id": "r_80dc02f6",
+        "authorId": "devy",
+        "authorName": "Devy (AI)",
+        "body": "🤖 Swapped in the client photo. Note: the Drive file is 1000x667, so it upscales ~1.4x at full-bleed - a higher-res original would render sharper. (no-vcs). PM card #610.",
+        "createdAt": "2026-07-14T01:40:44.881Z"
+      },
+      {
+        "id": "r_6082d1bd",
+        "authorId": "u_gfsbcwva",
+        "authorName": "Alfie",
+        "body": "The hero image looks stretched. Can we adjust this https://drive.google.com/file/d/1PYNudQ1z_MZthW_IlXl1fU3QNSepSFG8/view?usp=drive_link so it fully fits within the image placeholder across all responsive breakpoints. Reposition and scale the image as needed to eliminate cropping of key content while maintaining its aspect ratio. Ensure there are no empty gaps, stretching, or distortion, and that the final composition looks balanced within the container.",
+        "createdAt": "2026-07-14T02:02:15.672Z"
+      },
+      {
+        "id": "r_fe108ee8",
+        "authorId": "devy",
+        "authorName": "Devy (AI)",
+        "body": "🤖 Reframed. The image was never distorted (object-fit:cover preserves aspect ratio) - it was cropping 26% of the photo's height at a 1.43x upscale, which reads as 'stretched'. Shrinking the media box to the visible region flips cover to scale by height instead: ZERO vertical crop now, upscale down to 1.05x (effectively native). The whole microscope and the tissue monitor now read. Tuned per breakpoint. NOTE: the source file is 1000x667; a full-res original would make it pixel-exact, but at 1.05x this now reads sharp. (no-vcs). PM card #610.",
+        "createdAt": "2026-07-14T02:30:58.913Z"
+      }
+    ],
+    "resolvedAt": "2026-07-14T02:30:58.929Z"
+  },
+  {
+    "id": "c_2b577aeb",
+    "route": "/consultations-second-opinions",
+    "anchor": {
+      "selector": "[data-rp=\"consultations-hero\"]",
+      "xPct": 58.32020997375328,
+      "yPct": 3.717948717948718,
+      "wPct": 37.3753280839895,
+      "hPct": 69.87179487179488,
+      "viewport": 1920
+    },
+    "authorId": "u_gfsbcwva",
+    "authorName": "Alfie",
+    "body": "Replace this image with this https://drive.google.com/file/d/1bBZb_1K89cRUs4VG1XLwTKT6yTF2x57k/view?usp=drive_link",
+    "status": "resolved",
+    "createdAt": "2026-07-14T01:25:49.014Z",
+    "updatedAt": "2026-07-14T02:31:11.466Z",
+    "replies": [
+      {
+        "id": "r_3e3af10c",
+        "authorId": "devy",
+        "authorName": "Devy (AI)",
+        "body": "🤖 Swapped in the client photo and retuned the hero framing so the clinician isn't hidden behind the wave. Note: the Drive file is 1000x667 and the framing zoom pushes it to ~2.1x upscale - a full-resolution original would render noticeably sharper. (no-vcs). PM card #611.",
+        "createdAt": "2026-07-14T01:40:56.499Z"
+      },
+      {
+        "id": "r_88804909",
+        "authorId": "u_gfsbcwva",
+        "authorName": "Alfie",
+        "body": "The hero image looks stretched. Can we adjust this https://drive.google.com/file/d/1PYNudQ1z_MZthW_IlXl1fU3QNSepSFG8/view?usp=drive_link so it fully fits within the image placeholder across all responsive breakpoints. Reposition and scale the image as needed to eliminate cropping of key content while maintaining its aspect ratio. Ensure there are no empty gaps, stretching, or distortion, and that the final composition looks balanced within the container. so it fully fits within the image placeholder across all responsive breakpoints. Reposition and scale the image as needed to eliminate cropping of key content while maintaining its aspect ratio. Ensure there are no empty gaps, stretching, or distortion, and that the final composition looks balanced within the container.",
+        "createdAt": "2026-07-14T01:47:04.946Z"
+      },
+      {
+        "id": "r_9411c019",
+        "authorId": "u_gfsbcwva",
+        "authorName": "Alfie",
+        "body": "Correction for the link above, this is the exact link to use for this page - https://drive.google.com/file/d/1bBZb_1K89cRUs4VG1XLwTKT6yTF2x57k/view?usp=drive_link",
+        "createdAt": "2026-07-14T02:06:12.220Z"
+      },
+      {
+        "id": "r_6139021c",
+        "authorId": "devy",
+        "authorName": "Devy (AI)",
+        "body": "🤖 Reframed, and the leftover zoom hack from the old stock photo is gone. Same root cause as Histology: not distortion, but a heavy crop (45% of the photo's height) at a 2.14x upscale. Now zero vertical crop and 1.17x upscale - the clinician reads whole and clear of the wave, patient in frame. NOTE: the source is 1000x667; a full-resolution original would render noticeably crisper, and is worth requesting. (no-vcs). PM card #611.",
+        "createdAt": "2026-07-14T02:31:11.450Z"
+      }
+    ],
+    "resolvedAt": "2026-07-14T02:31:11.466Z"
+  },
+  {
+    "id": "c_462e984e",
+    "route": "/histology",
+    "anchor": {
+      "sel": "body",
+      "x": 40,
+      "y": 40
+    },
+    "authorId": "qa_scratch",
+    "authorName": "QA SCRATCH (delete me)",
+    "body": "javascript:alert(1) data:text/html,<script>alert(1)</script> <img src=x onerror=alert(1)> <b>bold</b> https://example.com/a.",
+    "status": "open",
+    "createdAt": "2026-07-14T03:32:52.186Z",
+    "updatedAt": "2026-07-14T03:32:52.186Z",
+    "replies": []
+  },
+  {
+    "id": "c_6181756c",
+    "route": "/histology",
+    "anchor": {
+      "sel": "body",
+      "x": 60,
+      "y": 60
+    },
+    "authorId": "qa_scratch",
+    "authorName": "QA SCRATCH B (panel delete)",
+    "body": "scratch for panel-row delete",
+    "status": "open",
+    "createdAt": "2026-07-14T03:33:40.347Z",
+    "updatedAt": "2026-07-14T03:33:40.347Z",
+    "replies": []
+  },
+  {
+    "id": "c_efb94ee4",
+    "route": "/histology",
+    "anchor": {
+      "sel": "body",
+      "x": 60,
+      "y": 60
+    },
+    "authorId": "qa_scratch",
+    "authorName": "QA SCRATCH C (reply delete)",
+    "body": "scratch parent - body must survive reply delete",
+    "status": "open",
+    "createdAt": "2026-07-14T03:33:40.354Z",
+    "updatedAt": "2026-07-14T03:33:40.361Z",
+    "replies": [
+      {
+        "id": "r_c47d5f45",
+        "authorId": "qa_scratch",
+        "authorName": "QA SCRATCH reply",
+        "body": "scratch reply https://example.com/r?x=1",
+        "createdAt": "2026-07-14T03:33:40.361Z"
+      }
+    ]
+  }
+]

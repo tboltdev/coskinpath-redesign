@@ -1,0 +1,650 @@
+- generic [active]:
+  - generic [ref=f22e1]:
+    - banner [ref=f22e2]:
+      - navigation [ref=f22e4]:
+        - link [ref=f22e5] [cursor=pointer]:
+          - /url: index.html
+          - figure [ref=f22e6]:
+            - img "logo-icon" [ref=f22e7]
+        - list [ref=f22e9]:
+          - listitem [ref=f22e10]:
+            - link "Home" [ref=f22e11] [cursor=pointer]:
+              - /url: index.html
+          - listitem [ref=f22e12]:
+            - link "About" [ref=f22e13] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=f22e14]:
+            - link "Services" [ref=f22e15] [cursor=pointer]:
+              - /url: services.html
+          - listitem [ref=f22e16]:
+            - button "Pages" [ref=f22e17] [cursor=pointer]
+          - listitem [ref=f22e18]:
+            - button "Blog" [ref=f22e19] [cursor=pointer]
+          - listitem [ref=f22e20]:
+            - link "Pricing" [ref=f22e21] [cursor=pointer]:
+              - /url: pricing.html
+        - list [ref=f22e23]:
+          - listitem [ref=f22e24]:
+            - figure [ref=f22e25]:
+              - img "image" [ref=f22e26]
+            - link "+5689 2589 6325" [ref=f22e27] [cursor=pointer]:
+              - /url: tel:+568925896325
+          - listitem [ref=f22e29]:
+            - link [ref=f22e30] [cursor=pointer]:
+              - /url: contact.html
+              - text: Contact Us
+              - img "up-right-arrow" [ref=f22e32]
+    - generic [ref=f22e35]:
+      - generic [ref=f22e36]:
+        - figure:
+          - img "vector" [ref=f22e37]
+        - generic [ref=f22e38]:
+          - generic [ref=f22e39]: 24/7 Service Avaialble
+          - heading "Accurate Testing. Reliable Results." [level=1] [ref=f22e40]
+          - paragraph [ref=f22e41]: Trusted, Certified & Accurate Results for Medical & Environmental Analysis.
+          - link [ref=f22e42] [cursor=pointer]:
+            - /url: login.html
+            - text: Get a Test
+            - img "up-right-arrow" [ref=f22e44]
+          - link [ref=f22e45] [cursor=pointer]:
+            - /url: services.html
+            - text: View Services
+            - img "up-right-arrow" [ref=f22e47]
+        - generic [ref=f22e48]:
+          - link [ref=f22e50] [cursor=pointer]:
+            - /url: https://video-previews.elements.envatousercontent.com/9719cd1d-e687-4a9a-ab2b-368674345304/watermarked_preview/watermarked_preview.mp4
+            - figure [ref=f22e52]:
+              - img "video-icon" [ref=f22e53]
+          - generic [ref=f22e54]:
+            - generic [ref=f22e55]:
+              - img "icon" [ref=f22e56]
+              - img "icon" [ref=f22e57]
+              - img "icon" [ref=f22e58]
+              - img "icon" [ref=f22e59]
+            - generic [ref=f22e60]:
+              - generic [ref=f22e61]: "1"
+              - generic [ref=f22e62]: k
+              - superscript [ref=f22e63]: +
+              - generic [ref=f22e64]: Happy clients with positive reviews.
+      - generic:
+        - generic [ref=f22e65]:
+          - generic [ref=f22e66]: 
+          - text: Blood Test
+        - generic [ref=f22e67]:
+          - generic [ref=f22e68]: 
+          - text: Medical Test
+        - generic [ref=f22e69]:
+          - generic [ref=f22e70]: 
+          - text: Diabetes Test
+      - link [ref=f22e72] [cursor=pointer]:
+        - /url: "#about"
+        - figure [ref=f22e73]:
+          - img "image" [ref=f22e74]
+  - generic [ref=f22e77]:
+    - generic [ref=f22e78]:
+      - generic [ref=f22e79]: About Us
+      - heading "Delivering Trusted Laboratory Testing Through Scientific Expertise." [level=2] [ref=f22e80]
+    - generic [ref=f22e81]:
+      - link [ref=f22e82] [cursor=pointer]:
+        - /url: about.html
+        - text: Read More
+        - img "up-right-arrow" [ref=f22e84]
+      - img "image" [ref=f22e85]
+      - img "image" [ref=f22e86]
+  - generic [ref=f22e88]:
+    - figure:
+      - img "vector" [ref=f22e89]
+    - generic [ref=f22e90]:
+      - generic [ref=f22e95]:
+        - figure [ref=f22e96]:
+          - img "icon" [ref=f22e97]
+        - heading "Genetic Testing" [level=5] [ref=f22e98]
+        - paragraph [ref=f22e99]: Explore inherited traits, disease risks, and ancestry through detailed DNA analysis. Our genetic testing services...
+        - link [ref=f22e100] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e101]
+      - generic [ref=f22e102]:
+        - figure [ref=f22e103]:
+          - img "icon" [ref=f22e104]
+        - heading "COVID-19 Testing" [level=5] [ref=f22e105]
+        - paragraph [ref=f22e106]: Reliable COVID-19 testing with both Rapid Antigen and RT-PCR options. Certified for travel, workplace screening...
+        - link [ref=f22e107] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e108]
+      - generic [ref=f22e109]:
+        - figure [ref=f22e110]:
+          - img "icon" [ref=f22e111]
+        - heading "Blood Testing" [level=5] [ref=f22e112]
+        - paragraph [ref=f22e113]: Comprehensive blood panels designed for all age groups, covering essential health markers...
+        - link [ref=f22e114] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e115]
+      - generic [ref=f22e116]:
+        - figure [ref=f22e117]:
+          - img "icon" [ref=f22e118]
+        - heading "Allergy Testing" [level=5] [ref=f22e119]
+        - paragraph [ref=f22e120]: Accurately identify environmental, food, and seasonal allergens through advanced blood and skin testing..
+        - link [ref=f22e121] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e122]
+      - generic [ref=f22e123]:
+        - figure [ref=f22e124]:
+          - img "icon" [ref=f22e125]
+        - heading "Genetic Testing" [level=5] [ref=f22e126]
+        - paragraph [ref=f22e127]: Explore inherited traits, disease risks, and ancestry through detailed DNA analysis. Our genetic testing services...
+        - link [ref=f22e128] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e129]
+      - generic [ref=f22e130]:
+        - figure [ref=f22e131]:
+          - img "icon" [ref=f22e132]
+        - heading "COVID-19 Testing" [level=5] [ref=f22e133]
+        - paragraph [ref=f22e134]: Reliable COVID-19 testing with both Rapid Antigen and RT-PCR options. Certified for travel, workplace screening...
+        - link [ref=f22e135] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e136]
+      - generic [ref=f22e137]:
+        - figure [ref=f22e138]:
+          - img "icon" [ref=f22e139]
+        - heading "Blood Testing" [level=5] [ref=f22e140]
+        - paragraph [ref=f22e141]: Comprehensive blood panels designed for all age groups, covering essential health markers...
+        - link [ref=f22e142] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e143]
+      - generic [ref=f22e144]:
+        - figure [ref=f22e145]:
+          - img "icon" [ref=f22e146]
+        - heading "Allergy Testing" [level=5] [ref=f22e147]
+        - paragraph [ref=f22e148]: Accurately identify environmental, food, and seasonal allergens through advanced blood and skin testing..
+        - link [ref=f22e149] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e150]
+      - generic [ref=f22e151]:
+        - figure [ref=f22e152]:
+          - img "icon" [ref=f22e153]
+        - heading "Genetic Testing" [level=5] [ref=f22e154]
+        - paragraph [ref=f22e155]: Explore inherited traits, disease risks, and ancestry through detailed DNA analysis. Our genetic testing services...
+        - link [ref=f22e156] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e157]
+      - generic [ref=f22e158]:
+        - figure [ref=f22e159]:
+          - img "icon" [ref=f22e160]
+        - heading "COVID-19 Testing" [level=5] [ref=f22e161]
+        - paragraph [ref=f22e162]: Reliable COVID-19 testing with both Rapid Antigen and RT-PCR options. Certified for travel, workplace screening...
+        - link [ref=f22e163] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e164]
+      - generic [ref=f22e165]:
+        - figure [ref=f22e166]:
+          - img "icon" [ref=f22e167]
+        - heading "Blood Testing" [level=5] [ref=f22e168]
+        - paragraph [ref=f22e169]: Comprehensive blood panels designed for all age groups, covering essential health markers...
+        - link [ref=f22e170] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e171]
+      - generic [ref=f22e172]:
+        - figure [ref=f22e173]:
+          - img "icon" [ref=f22e174]
+        - heading "Allergy Testing" [level=5] [ref=f22e175]
+        - paragraph [ref=f22e176]: Accurately identify environmental, food, and seasonal allergens through advanced blood and skin testing..
+        - link [ref=f22e177] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e178]
+      - generic [ref=f22e179]:
+        - figure [ref=f22e180]:
+          - img "icon" [ref=f22e181]
+        - heading "Genetic Testing" [level=5] [ref=f22e182]
+        - paragraph [ref=f22e183]: Explore inherited traits, disease risks, and ancestry through detailed DNA analysis. Our genetic testing services...
+        - link [ref=f22e184] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e185]
+      - generic [ref=f22e186]:
+        - figure [ref=f22e187]:
+          - img "icon" [ref=f22e188]
+        - heading "COVID-19 Testing" [level=5] [ref=f22e189]
+        - paragraph [ref=f22e190]: Reliable COVID-19 testing with both Rapid Antigen and RT-PCR options. Certified for travel, workplace screening...
+        - link [ref=f22e191] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e192]
+      - generic [ref=f22e193]:
+        - figure [ref=f22e194]:
+          - img "icon" [ref=f22e195]
+        - heading "Blood Testing" [level=5] [ref=f22e196]
+        - paragraph [ref=f22e197]: Comprehensive blood panels designed for all age groups, covering essential health markers...
+        - link [ref=f22e198] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e199]
+      - generic [ref=f22e200]:
+        - figure [ref=f22e201]:
+          - img "icon" [ref=f22e202]
+        - heading "Allergy Testing" [level=5] [ref=f22e203]
+        - paragraph [ref=f22e204]: Accurately identify environmental, food, and seasonal allergens through advanced blood and skin testing..
+        - link [ref=f22e205] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e206]
+      - generic [ref=f22e207]:
+        - figure [ref=f22e208]:
+          - img "icon" [ref=f22e209]
+        - heading "Genetic Testing" [level=5] [ref=f22e210]
+        - paragraph [ref=f22e211]: Explore inherited traits, disease risks, and ancestry through detailed DNA analysis. Our genetic testing services...
+        - link [ref=f22e212] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e213]
+      - generic [ref=f22e214]:
+        - figure [ref=f22e215]:
+          - img "icon" [ref=f22e216]
+        - heading "COVID-19 Testing" [level=5] [ref=f22e217]
+        - paragraph [ref=f22e218]: Reliable COVID-19 testing with both Rapid Antigen and RT-PCR options. Certified for travel, workplace screening...
+        - link [ref=f22e219] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e220]
+      - generic [ref=f22e221]:
+        - figure [ref=f22e222]:
+          - img "icon" [ref=f22e223]
+        - heading "Blood Testing" [level=5] [ref=f22e224]
+        - paragraph [ref=f22e225]: Comprehensive blood panels designed for all age groups, covering essential health markers...
+        - link [ref=f22e226] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e227]
+      - generic [ref=f22e228]:
+        - figure [ref=f22e229]:
+          - img "icon" [ref=f22e230]
+        - heading "Allergy Testing" [level=5] [ref=f22e231]
+        - paragraph [ref=f22e232]: Accurately identify environmental, food, and seasonal allergens through advanced blood and skin testing..
+        - link [ref=f22e233] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e234]
+      - generic [ref=f22e235]:
+        - figure [ref=f22e236]:
+          - img "icon" [ref=f22e237]
+        - heading "Genetic Testing" [level=5] [ref=f22e238]
+        - paragraph [ref=f22e239]: Explore inherited traits, disease risks, and ancestry through detailed DNA analysis. Our genetic testing services...
+        - link [ref=f22e240] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e241]
+      - generic [ref=f22e242]:
+        - figure [ref=f22e243]:
+          - img "icon" [ref=f22e244]
+        - heading "COVID-19 Testing" [level=5] [ref=f22e245]
+        - paragraph [ref=f22e246]: Reliable COVID-19 testing with both Rapid Antigen and RT-PCR options. Certified for travel, workplace screening...
+        - link [ref=f22e247] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e248]
+      - generic [ref=f22e249]:
+        - figure [ref=f22e250]:
+          - img "icon" [ref=f22e251]
+        - heading "Blood Testing" [level=5] [ref=f22e252]
+        - paragraph [ref=f22e253]: Comprehensive blood panels designed for all age groups, covering essential health markers...
+        - link [ref=f22e254] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e255]
+      - generic [ref=f22e256]:
+        - figure [ref=f22e257]:
+          - img "icon" [ref=f22e258]
+        - heading "Allergy Testing" [level=5] [ref=f22e259]
+        - paragraph [ref=f22e260]: Accurately identify environmental, food, and seasonal allergens through advanced blood and skin testing..
+        - link [ref=f22e261] [cursor=pointer]:
+          - /url: services.html
+          - img "icon" [ref=f22e262]
+  - generic [ref=f22e269]:
+    - generic [ref=f22e270]:
+      - generic [ref=f22e271]:
+        - figure [ref=f22e272]:
+          - img "icon" [ref=f22e273]
+        - heading "Basic" [level=4] [ref=f22e274]
+        - paragraph [ref=f22e275]: A simple package for essential health monitoring.
+        - generic [ref=f22e276]:
+          - generic [ref=f22e277]: "Starting at:"
+          - superscript: $
+          - generic [ref=f22e278]: "49"
+          - generic [ref=f22e279]: /mo
+      - generic [ref=f22e280]:
+        - list [ref=f22e281]:
+          - listitem [ref=f22e282]:
+            - generic [ref=f22e283]: 
+            - text: Complete Blood Count (CBC)
+          - listitem [ref=f22e284]:
+            - generic [ref=f22e285]: 
+            - text: Blood Sugar (Fasting)
+          - listitem [ref=f22e286]:
+            - generic [ref=f22e287]: 
+            - text: Lipid Profile (Cholesterol)
+          - listitem [ref=f22e288]:
+            - generic [ref=f22e289]: 
+            - text: Kidney Function Test
+        - link [ref=f22e290] [cursor=pointer]:
+          - /url: pricing.html
+          - text: Get Started
+          - img "up-right-arrow" [ref=f22e292]
+    - generic [ref=f22e293]:
+      - generic [ref=f22e294]:
+        - figure [ref=f22e295]:
+          - img "icon" [ref=f22e296]
+        - heading "Standard" [level=4] [ref=f22e297]
+        - paragraph [ref=f22e298]: A comprehensive panel covering key health indicators.
+        - generic [ref=f22e299]:
+          - generic [ref=f22e300]: "Starting at:"
+          - superscript: $
+          - generic [ref=f22e301]: "79"
+          - generic [ref=f22e302]: /mo
+      - generic [ref=f22e303]:
+        - list [ref=f22e304]:
+          - listitem [ref=f22e305]:
+            - generic [ref=f22e306]: 
+            - text: Liver Function Test
+          - listitem [ref=f22e307]:
+            - generic [ref=f22e308]: 
+            - text: Thyroid Profile (T3, T4, TSH)
+          - listitem [ref=f22e309]:
+            - generic [ref=f22e310]: 
+            - text: Vitamin D & B12 Screening
+          - listitem [ref=f22e311]:
+            - generic [ref=f22e312]: 
+            - text: Priority Support & Reporting
+        - link [ref=f22e313] [cursor=pointer]:
+          - /url: pricing.html
+          - text: Get Started
+          - img "up-right-arrow" [ref=f22e315]
+    - generic [ref=f22e316]:
+      - generic [ref=f22e317]:
+        - figure [ref=f22e318]:
+          - img "icon" [ref=f22e319]
+        - heading "Advanced" [level=4] [ref=f22e320]
+        - paragraph [ref=f22e321]: An in-depth package for complete health insights.
+        - generic [ref=f22e322]:
+          - generic [ref=f22e323]: "Starting at:"
+          - superscript: $
+          - generic [ref=f22e324]: "99"
+          - generic [ref=f22e325]: /mo
+      - generic [ref=f22e326]:
+        - list [ref=f22e327]:
+          - listitem [ref=f22e328]:
+            - generic [ref=f22e329]: 
+            - text: All Standard Package Tests
+          - listitem [ref=f22e330]:
+            - generic [ref=f22e331]: 
+            - text: Iron & Ferritin Levels
+          - listitem [ref=f22e332]:
+            - generic [ref=f22e333]: 
+            - text: Cardiac Risk Markers
+          - listitem [ref=f22e334]:
+            - generic [ref=f22e335]: 
+            - text: Consultation with Lab Expert
+        - link [ref=f22e336] [cursor=pointer]:
+          - /url: pricing.html
+          - text: Get Started
+          - img "up-right-arrow" [ref=f22e338]
+  - generic [ref=f22e340]:
+    - figure:
+      - img "vector" [ref=f22e341]
+  - generic [ref=f22e350]:
+    - generic [ref=f22e352]:
+      - figure:
+        - img "quote-icon" [ref=f22e353]
+      - generic [ref=f22e354]: 
+      - generic [ref=f22e355]: 
+      - generic [ref=f22e356]: 
+      - generic [ref=f22e357]: 
+      - generic [ref=f22e358]: 
+      - paragraph [ref=f22e359]: “The staff was friendly and made me feel comfortable during my blood test. I got my results the next day, which helped speed up my diagnosis. Highly recommend this lab!”
+      - generic [ref=f22e360]:
+        - img "image" [ref=f22e361]
+        - generic [ref=f22e362]:
+          - heading "Kevin Andrew" [level=6] [ref=f22e363]
+          - generic [ref=f22e364]: Company Manager
+    - generic [ref=f22e365]:
+      - figure:
+        - img "quote-icon" [ref=f22e366]
+      - generic [ref=f22e367]: 
+      - generic [ref=f22e368]: 
+      - generic [ref=f22e369]: 
+      - generic [ref=f22e370]: 
+      - generic [ref=f22e371]: 
+      - paragraph [ref=f22e372]: “The team at Helixis Labs was incredibly professional and thorough. Their turnaround time was fast, and the reports were detailed and easy to understand. I trust them completely with all our testing needs.”
+      - generic [ref=f22e373]:
+        - img "image" [ref=f22e374]
+        - generic [ref=f22e375]:
+          - heading "Alina Parker" [level=6] [ref=f22e376]
+          - generic [ref=f22e377]: Happy Patient
+    - generic [ref=f22e378]:
+      - figure:
+        - img "quote-icon" [ref=f22e379]
+      - generic [ref=f22e380]: 
+      - generic [ref=f22e381]: 
+      - generic [ref=f22e382]: 
+      - generic [ref=f22e383]: 
+      - generic [ref=f22e384]: 
+      - paragraph [ref=f22e385]: “The staff was friendly and made me feel comfortable during my blood test. I got my results the next day, which helped speed up my diagnosis. Highly recommend this lab!”
+      - generic [ref=f22e386]:
+        - img "image" [ref=f22e387]
+        - generic [ref=f22e388]:
+          - heading "Kevin Andrew" [level=6] [ref=f22e389]
+          - generic [ref=f22e390]: Company Manager
+    - generic [ref=f22e391]:
+      - figure:
+        - img "quote-icon" [ref=f22e392]
+      - generic [ref=f22e393]: 
+      - generic [ref=f22e394]: 
+      - generic [ref=f22e395]: 
+      - generic [ref=f22e396]: 
+      - generic [ref=f22e397]: 
+      - paragraph [ref=f22e398]: “The team at Helixis Labs was incredibly professional and thorough. Their turnaround time was fast, and the reports were detailed and easy to understand. I trust them completely with all our testing needs.”
+      - generic [ref=f22e399]:
+        - img "image" [ref=f22e400]
+        - generic [ref=f22e401]:
+          - heading "Alina Parker" [level=6] [ref=f22e402]
+          - generic [ref=f22e403]: Happy Patient
+    - generic [ref=f22e404]:
+      - figure:
+        - img "quote-icon" [ref=f22e405]
+      - generic [ref=f22e406]: 
+      - generic [ref=f22e407]: 
+      - generic [ref=f22e408]: 
+      - generic [ref=f22e409]: 
+      - generic [ref=f22e410]: 
+      - paragraph [ref=f22e411]: “The staff was friendly and made me feel comfortable during my blood test. I got my results the next day, which helped speed up my diagnosis. Highly recommend this lab!”
+      - generic [ref=f22e412]:
+        - img "image" [ref=f22e413]
+        - generic [ref=f22e414]:
+          - heading "Kevin Andrew" [level=6] [ref=f22e415]
+          - generic [ref=f22e416]: Company Manager
+    - generic [ref=f22e417]:
+      - figure:
+        - img "quote-icon" [ref=f22e418]
+      - generic [ref=f22e419]: 
+      - generic [ref=f22e420]: 
+      - generic [ref=f22e421]: 
+      - generic [ref=f22e422]: 
+      - generic [ref=f22e423]: 
+      - paragraph [ref=f22e424]: “The team at Helixis Labs was incredibly professional and thorough. Their turnaround time was fast, and the reports were detailed and easy to understand. I trust them completely with all our testing needs.”
+      - generic [ref=f22e425]:
+        - img "image" [ref=f22e426]
+        - generic [ref=f22e427]:
+          - heading "Alina Parker" [level=6] [ref=f22e428]
+          - generic [ref=f22e429]: Happy Patient
+    - generic [ref=f22e430]:
+      - figure:
+        - img "quote-icon" [ref=f22e431]
+      - generic [ref=f22e432]: 
+      - generic [ref=f22e433]: 
+      - generic [ref=f22e434]: 
+      - generic [ref=f22e435]: 
+      - generic [ref=f22e436]: 
+      - paragraph [ref=f22e437]: “The staff was friendly and made me feel comfortable during my blood test. I got my results the next day, which helped speed up my diagnosis. Highly recommend this lab!”
+      - generic [ref=f22e438]:
+        - img "image" [ref=f22e439]
+        - generic [ref=f22e440]:
+          - heading "Kevin Andrew" [level=6] [ref=f22e441]
+          - generic [ref=f22e442]: Company Manager
+    - generic [ref=f22e443]:
+      - figure:
+        - img "quote-icon" [ref=f22e444]
+      - generic [ref=f22e445]: 
+      - generic [ref=f22e446]: 
+      - generic [ref=f22e447]: 
+      - generic [ref=f22e448]: 
+      - generic [ref=f22e449]: 
+      - paragraph [ref=f22e450]: “The team at Helixis Labs was incredibly professional and thorough. Their turnaround time was fast, and the reports were detailed and easy to understand. I trust them completely with all our testing needs.”
+      - generic [ref=f22e451]:
+        - img "image" [ref=f22e452]
+        - generic [ref=f22e453]:
+          - heading "Alina Parker" [level=6] [ref=f22e454]
+          - generic [ref=f22e455]: Happy Patient
+    - generic [ref=f22e456]:
+      - figure:
+        - img "quote-icon" [ref=f22e457]
+      - generic [ref=f22e458]: 
+      - generic [ref=f22e459]: 
+      - generic [ref=f22e460]: 
+      - generic [ref=f22e461]: 
+      - generic [ref=f22e462]: 
+      - paragraph [ref=f22e463]: “The staff was friendly and made me feel comfortable during my blood test. I got my results the next day, which helped speed up my diagnosis. Highly recommend this lab!”
+      - generic [ref=f22e464]:
+        - img "image" [ref=f22e465]
+        - generic [ref=f22e466]:
+          - heading "Kevin Andrew" [level=6] [ref=f22e467]
+          - generic [ref=f22e468]: Company Manager
+    - generic [ref=f22e469]:
+      - figure:
+        - img "quote-icon" [ref=f22e470]
+      - generic [ref=f22e471]: 
+      - generic [ref=f22e472]: 
+      - generic [ref=f22e473]: 
+      - generic [ref=f22e474]: 
+      - generic [ref=f22e475]: 
+      - paragraph [ref=f22e476]: “The team at Helixis Labs was incredibly professional and thorough. Their turnaround time was fast, and the reports were detailed and easy to understand. I trust them completely with all our testing needs.”
+      - generic [ref=f22e477]:
+        - img "image" [ref=f22e478]
+        - generic [ref=f22e479]:
+          - heading "Alina Parker" [level=6] [ref=f22e480]
+          - generic [ref=f22e481]: Happy Patient
+    - generic [ref=f22e482]:
+      - figure:
+        - img "quote-icon" [ref=f22e483]
+      - generic [ref=f22e484]: 
+      - generic [ref=f22e485]: 
+      - generic [ref=f22e486]: 
+      - generic [ref=f22e487]: 
+      - generic [ref=f22e488]: 
+      - paragraph [ref=f22e489]: “The staff was friendly and made me feel comfortable during my blood test. I got my results the next day, which helped speed up my diagnosis. Highly recommend this lab!”
+      - generic [ref=f22e490]:
+        - img "image" [ref=f22e491]
+        - generic [ref=f22e492]:
+          - heading "Kevin Andrew" [level=6] [ref=f22e493]
+          - generic [ref=f22e494]: Company Manager
+    - generic [ref=f22e495]:
+      - figure:
+        - img "quote-icon" [ref=f22e496]
+      - generic [ref=f22e497]: 
+      - generic [ref=f22e498]: 
+      - generic [ref=f22e499]: 
+      - generic [ref=f22e500]: 
+      - generic [ref=f22e501]: 
+      - paragraph [ref=f22e502]: “The team at Helixis Labs was incredibly professional and thorough. Their turnaround time was fast, and the reports were detailed and easy to understand. I trust them completely with all our testing needs.”
+      - generic [ref=f22e503]:
+        - img "image" [ref=f22e504]
+        - generic [ref=f22e505]:
+          - heading "Alina Parker" [level=6] [ref=f22e506]
+          - generic [ref=f22e507]: Happy Patient
+  - generic [ref=f22e509]:
+    - figure:
+      - img "vector" [ref=f22e510]
+    - generic [ref=f22e516]:
+      - img "article" [ref=f22e517]
+      - link "Read more" [ref=f22e518] [cursor=pointer]:
+        - /url: single-blog.html
+      - img "article" [ref=f22e519]
+      - link "Read more" [ref=f22e520] [cursor=pointer]:
+        - /url: single-blog.html
+      - img "article" [ref=f22e521]
+      - link "Read more" [ref=f22e522] [cursor=pointer]:
+        - /url: single-blog.html
+  - generic [ref=f22e528]:
+    - link [ref=f22e529] [cursor=pointer]:
+      - /url: login.html
+      - text: Get a Test
+      - img "up-right-arrow" [ref=f22e531]
+    - link [ref=f22e532] [cursor=pointer]:
+      - /url: join-now.html
+      - text: Learn More
+      - img "up-right-arrow" [ref=f22e534]
+  - generic [ref=f22e537]:
+    - figure:
+      - img "vector" [ref=f22e538]
+    - figure:
+      - img "vector" [ref=f22e539]
+    - generic [ref=f22e540]:
+      - generic [ref=f22e542]:
+        - generic [ref=f22e544]:
+          - link [ref=f22e545] [cursor=pointer]:
+            - /url: ./index.html
+            - figure [ref=f22e546]:
+              - img "image" [ref=f22e547]
+          - paragraph [ref=f22e548]: Subscribe to Our Newsletter For Latest Updates.
+          - generic [ref=f22e549]:
+            - generic [ref=f22e550]:
+              - textbox "Enter Email Address" [ref=f22e551]
+              - button [ref=f22e552] [cursor=pointer]:
+                - text: Subscribe
+                - img "up-right-arrow" [ref=f22e554]
+            - generic [ref=f22e556] [cursor=pointer]:
+              - text: I agree to the
+              - link "Privacy Policy" [ref=f22e557]:
+                - /url: privacy-policy.html
+              - text: .
+        - generic [ref=f22e559]:
+          - heading "Navigation" [level=6] [ref=f22e560]
+          - list [ref=f22e561]:
+            - listitem [ref=f22e562]:
+              - generic [ref=f22e563]: 
+              - link "Home" [ref=f22e564] [cursor=pointer]:
+                - /url: index.html
+            - listitem [ref=f22e565]:
+              - generic [ref=f22e566]: 
+              - link "About" [ref=f22e567] [cursor=pointer]:
+                - /url: about.html
+            - listitem [ref=f22e568]:
+              - generic [ref=f22e569]: 
+              - link "Services" [ref=f22e570] [cursor=pointer]:
+                - /url: services.html
+            - listitem [ref=f22e571]:
+              - generic [ref=f22e572]: 
+              - link "Pricing" [ref=f22e573] [cursor=pointer]:
+                - /url: pricing.html
+            - listitem [ref=f22e574]:
+              - generic [ref=f22e575]: 
+              - link "Blog" [ref=f22e576] [cursor=pointer]:
+                - /url: blog.html
+        - generic [ref=f22e578]:
+          - heading "Contact Info" [level=6] [ref=f22e579]
+          - list [ref=f22e580]:
+            - listitem [ref=f22e581]:
+              - generic [ref=f22e582]: 
+              - link "+61 3 8376 6284" [ref=f22e583] [cursor=pointer]:
+                - /url: tel:+61383766284
+            - listitem [ref=f22e584]:
+              - generic [ref=f22e585]: 
+              - link "Info@helixis.com" [ref=f22e586] [cursor=pointer]:
+                - /url: mailto:Info@helixis.com
+            - listitem [ref=f22e587]:
+              - generic [ref=f22e588]: 
+              - link "551 Swanston Street, Melbourne Victoria 3053 Australia" [ref=f22e589] [cursor=pointer]:
+                - /url: https://maps.app.goo.gl/4914bKV6VTJbfvPd7
+            - listitem [ref=f22e590]:
+              - generic [ref=f22e591]: 
+              - paragraph [ref=f22e592]: "Mon - Sat: 9:00 am to 6:00 pm"
+        - generic [ref=f22e594]:
+          - heading "Follow Us" [level=6] [ref=f22e595]
+          - list [ref=f22e596]:
+            - listitem [ref=f22e597]:
+              - link "" [ref=f22e598] [cursor=pointer]:
+                - /url: https://www.facebook.com/
+            - listitem [ref=f22e600]:
+              - link [ref=f22e601] [cursor=pointer]:
+                - /url: https://instagram.com/
+                - generic [ref=f22e602]: 
+            - listitem [ref=f22e603]:
+              - link "" [ref=f22e604] [cursor=pointer]:
+                - /url: https://www.linkedin.com/
+      - paragraph [ref=f22e607]: Copyright © 2025 Helixis. All Rights Reserved.

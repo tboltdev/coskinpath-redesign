@@ -1,0 +1,1464 @@
+{
+ "junction": [
+  {
+   "page": "home",
+   "w": 1440,
+   "seams": 3,
+   "seamRows": [
+    {
+     "y": 1175,
+     "frac": 0.921
+    },
+    {
+     "y": 1176,
+     "frac": 0.925
+    },
+    {
+     "y": 1181,
+     "frac": 0.938
+    }
+   ],
+   "above": "rgb(251,243,246)",
+   "below": "rgb(251,243,246)",
+   "continuous": true,
+   "verdict": "FAIL",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-home-1440.png"
+  },
+  {
+   "page": "home",
+   "w": 390,
+   "seams": 7,
+   "seamRows": [
+    {
+     "y": 993,
+     "frac": 0.764
+    },
+    {
+     "y": 1040,
+     "frac": 0.759
+    },
+    {
+     "y": 1058,
+     "frac": 0.759
+    },
+    {
+     "y": 1105,
+     "frac": 0.759
+    }
+   ],
+   "above": "rgb(251,243,246)",
+   "below": "rgb(251,243,246)",
+   "continuous": true,
+   "verdict": "FAIL",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-home-390.png"
+  },
+  {
+   "page": "about",
+   "w": 1440,
+   "seams": 0,
+   "seamRows": [],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "PASS",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-about-1440.png"
+  },
+  {
+   "page": "about",
+   "w": 390,
+   "seams": 0,
+   "seamRows": [],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "PASS",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-about-390.png"
+  },
+  {
+   "page": "dermatopathology",
+   "w": 1440,
+   "seams": 0,
+   "seamRows": [],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "PASS",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-dermatopathology-1440.png"
+  },
+  {
+   "page": "dermatopathology",
+   "w": 390,
+   "seams": 8,
+   "seamRows": [
+    {
+     "y": 842,
+     "frac": 0.826
+    },
+    {
+     "y": 843,
+     "frac": 0.846
+    },
+    {
+     "y": 890,
+     "frac": 0.841
+    },
+    {
+     "y": 891,
+     "frac": 0.831
+    }
+   ],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "FAIL",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-dermatopathology-390.png"
+  },
+  {
+   "page": "histology",
+   "w": 1440,
+   "seams": 0,
+   "seamRows": [],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "PASS",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-histology-1440.png"
+  },
+  {
+   "page": "histology",
+   "w": 390,
+   "seams": 8,
+   "seamRows": [
+    {
+     "y": 803,
+     "frac": 0.826
+    },
+    {
+     "y": 804,
+     "frac": 0.846
+    },
+    {
+     "y": 851,
+     "frac": 0.841
+    },
+    {
+     "y": 852,
+     "frac": 0.831
+    }
+   ],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "FAIL",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-histology-390.png"
+  },
+  {
+   "page": "ihc-special-stains",
+   "w": 1440,
+   "seams": 0,
+   "seamRows": [],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "PASS",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-ihc-special-stains-1440.png"
+  },
+  {
+   "page": "ihc-special-stains",
+   "w": 390,
+   "seams": 10,
+   "seamRows": [
+    {
+     "y": 945,
+     "frac": 0.826
+    },
+    {
+     "y": 946,
+     "frac": 0.846
+    },
+    {
+     "y": 993,
+     "frac": 0.841
+    },
+    {
+     "y": 994,
+     "frac": 0.831
+    }
+   ],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "FAIL",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-ihc-special-stains-390.png"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 1440,
+   "seams": 0,
+   "seamRows": [],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "PASS",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-consultations-second-opinions-1440.png"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 390,
+   "seams": 8,
+   "seamRows": [
+    {
+     "y": 915,
+     "frac": 0.826
+    },
+    {
+     "y": 916,
+     "frac": 0.846
+    },
+    {
+     "y": 963,
+     "frac": 0.841
+    },
+    {
+     "y": 964,
+     "frac": 0.831
+    }
+   ],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "FAIL",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-consultations-second-opinions-390.png"
+  },
+  {
+   "page": "contact",
+   "w": 1440,
+   "seams": 0,
+   "seamRows": [],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "PASS",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-contact-1440.png"
+  },
+  {
+   "page": "contact",
+   "w": 390,
+   "seams": 0,
+   "seamRows": [],
+   "above": "rgb(247,245,246)",
+   "below": "rgb(247,245,246)",
+   "continuous": true,
+   "verdict": "PASS",
+   "file": "C:\\Users\\davec\\OneDrive\\Documents\\Claude\\projects\\coskinpath\\design\\qa\\gate-junction-contact-390.png"
+  }
+ ],
+ "gap": [
+  {
+   "page": "home",
+   "w": 1440,
+   "status": "N/A — hero not followed by .section",
+   "next": "credential-band"
+  },
+  {
+   "page": "home",
+   "w": 390,
+   "status": "N/A — hero not followed by .section",
+   "next": "credential-band"
+  },
+  {
+   "page": "about",
+   "w": 1440,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 119,
+   "firstEl": "Our Approach"
+  },
+  {
+   "page": "about",
+   "w": 390,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 39,
+   "firstEl": "Our Approach"
+  },
+  {
+   "page": "dermatopathology",
+   "w": 1440,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "What Colorado Skin Pathology Reads"
+  },
+  {
+   "page": "dermatopathology",
+   "w": 390,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "What Colorado Skin Pathology Reads"
+  },
+  {
+   "page": "histology",
+   "w": 1440,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "From Specimen to Slide"
+  },
+  {
+   "page": "histology",
+   "w": 390,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "From Specimen to Slide"
+  },
+  {
+   "page": "ihc-special-stains",
+   "w": 1440,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "Two Tools, One Standard"
+  },
+  {
+   "page": "ihc-special-stains",
+   "w": 390,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "Two Tools, One Standard"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 1440,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "Cases That Warrant a Second Review"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 390,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "Cases That Warrant a Second Review"
+  },
+  {
+   "page": "contact",
+   "w": 1440,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "Get in Touch"
+  },
+  {
+   "page": "contact",
+   "w": 390,
+   "paddingTop": "32px",
+   "heroBottomToFirstText": 32,
+   "firstEl": "Get in Touch"
+  }
+ ],
+ "photos": [
+  {
+   "page": "home",
+   "w": 1440,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Hilary Sillik, MD",
+   "alt": "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "home",
+   "w": 1440,
+   "idx": 1,
+   "src": "assets/SSzabo-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Sarolta K. Szabo, MD",
+   "alt": "Dr. Sarolta K. Szabo, MD, Laboratory Director at Colorado Skin Pathology"
+  },
+  {
+   "page": "home",
+   "w": 768,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Hilary Sillik, MD",
+   "alt": "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "home",
+   "w": 768,
+   "idx": 1,
+   "src": "assets/SSzabo-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Sarolta K. Szabo, MD",
+   "alt": "Dr. Sarolta K. Szabo, MD, Laboratory Director at Colorado Skin Pathology"
+  },
+  {
+   "page": "home",
+   "w": 390,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Hilary Sillik, MD",
+   "alt": "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "home",
+   "w": 390,
+   "idx": 1,
+   "src": "assets/SSzabo-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Sarolta K. Szabo, MD",
+   "alt": "Dr. Sarolta K. Szabo, MD, Laboratory Director at Colorado Skin Pathology"
+  },
+  {
+   "page": "about",
+   "w": 1440,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": null,
+   "alt": "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "about",
+   "w": 1440,
+   "idx": 1,
+   "src": "assets/SSzabo-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": null,
+   "alt": "Dr. Sarolta K. Szabo, MD, Laboratory Director at Colorado Skin Pathology"
+  },
+  {
+   "page": "about",
+   "w": 768,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "280x350",
+   "renderedW": 280,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": null,
+   "alt": "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "about",
+   "w": 768,
+   "idx": 1,
+   "src": "assets/SSzabo-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "280x350",
+   "renderedW": 280,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": null,
+   "alt": "Dr. Sarolta K. Szabo, MD, Laboratory Director at Colorado Skin Pathology"
+  },
+  {
+   "page": "about",
+   "w": 390,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": null,
+   "alt": "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "about",
+   "w": 390,
+   "idx": 1,
+   "src": "assets/SSzabo-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": null,
+   "alt": "Dr. Sarolta K. Szabo, MD, Laboratory Director at Colorado Skin Pathology"
+  },
+  {
+   "page": "dermatopathology",
+   "w": 1440,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Hilary Sillik, MD",
+   "alt": "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "dermatopathology",
+   "w": 768,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Hilary Sillik, MD",
+   "alt": "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "dermatopathology",
+   "w": 390,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Hilary Sillik, MD",
+   "alt": "Dr. Hilary Sillik, MD, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 1440,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Hilary Sillik",
+   "alt": "Dr. Hilary Sillik, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 1440,
+   "idx": 1,
+   "src": "assets/SSzabo-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Sarolta K. Szabo",
+   "alt": "Dr. Sarolta K. Szabo, Laboratory Director at Colorado Skin Pathology"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 768,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Hilary Sillik",
+   "alt": "Dr. Hilary Sillik, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 768,
+   "idx": 1,
+   "src": "assets/SSzabo-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Sarolta K. Szabo",
+   "alt": "Dr. Sarolta K. Szabo, Laboratory Director at Colorado Skin Pathology"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 390,
+   "idx": 0,
+   "src": "assets/HSillik-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Hilary Sillik",
+   "alt": "Dr. Hilary Sillik, board-certified dermatopathologist at Colorado Skin Pathology"
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 390,
+   "idx": 1,
+   "src": "assets/SSzabo-headshot.jpg",
+   "natural": "350x451",
+   "rendered": "300x375",
+   "renderedW": 300,
+   "upscaled": false,
+   "objectFit": "cover",
+   "objectPosition": "50% 0%",
+   "caption": "Dr. Sarolta K. Szabo",
+   "alt": "Dr. Sarolta K. Szabo, Laboratory Director at Colorado Skin Pathology"
+  }
+ ],
+ "axe": [
+  {
+   "page": "home",
+   "w": 1440,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "home",
+   "w": 390,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "home",
+   "w": 768,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "about",
+   "w": 1440,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "about",
+   "w": 390,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "about",
+   "w": 768,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "dermatopathology",
+   "w": 1440,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "dermatopathology",
+   "w": 390,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "dermatopathology",
+   "w": 768,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "histology",
+   "w": 1440,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "histology",
+   "w": 390,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "histology",
+   "w": 768,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "ihc-special-stains",
+   "w": 1440,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "ihc-special-stains",
+   "w": 390,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "ihc-special-stains",
+   "w": 768,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 1440,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 390,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 768,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "contact",
+   "w": 1440,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "contact",
+   "w": 390,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  },
+  {
+   "page": "contact",
+   "w": 768,
+   "violations": 0,
+   "incomplete": 1,
+   "worstRatio": 6.14,
+   "worstOffenders": []
+  }
+ ],
+ "links": [
+  {
+   "page": "home",
+   "deadCount": 0,
+   "dead": [],
+   "fakeCount": 0,
+   "fake": []
+  },
+  {
+   "page": "about",
+   "deadCount": 0,
+   "dead": [],
+   "fakeCount": 0,
+   "fake": []
+  },
+  {
+   "page": "dermatopathology",
+   "deadCount": 0,
+   "dead": [],
+   "fakeCount": 0,
+   "fake": []
+  },
+  {
+   "page": "histology",
+   "deadCount": 0,
+   "dead": [],
+   "fakeCount": 0,
+   "fake": []
+  },
+  {
+   "page": "ihc-special-stains",
+   "deadCount": 0,
+   "dead": [],
+   "fakeCount": 0,
+   "fake": []
+  },
+  {
+   "page": "consultations-second-opinions",
+   "deadCount": 0,
+   "dead": [],
+   "fakeCount": 0,
+   "fake": []
+  },
+  {
+   "page": "contact",
+   "deadCount": 0,
+   "dead": [],
+   "fakeCount": 0,
+   "fake": []
+  }
+ ],
+ "bgs": [
+  {
+   "page": "home",
+   "sequence": [
+    "rgb(255, 255, 255)",
+    "rgb(251, 243, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)"
+   ],
+   "adjacentDupes": 0,
+   "dupes": []
+  },
+  {
+   "page": "about",
+   "sequence": [
+    "rgb(255, 255, 255)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(251, 243, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)"
+   ],
+   "adjacentDupes": 0,
+   "dupes": []
+  },
+  {
+   "page": "dermatopathology",
+   "sequence": [
+    "rgb(255, 255, 255)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)"
+   ],
+   "adjacentDupes": 0,
+   "dupes": []
+  },
+  {
+   "page": "histology",
+   "sequence": [
+    "rgb(255, 255, 255)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)"
+   ],
+   "adjacentDupes": 0,
+   "dupes": []
+  },
+  {
+   "page": "ihc-special-stains",
+   "sequence": [
+    "rgb(255, 255, 255)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)"
+   ],
+   "adjacentDupes": 0,
+   "dupes": []
+  },
+  {
+   "page": "consultations-second-opinions",
+   "sequence": [
+    "rgb(255, 255, 255)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(247, 245, 246)",
+    "rgba(0, 0, 0, 0)",
+    "rgba(0, 0, 0, 0)"
+   ],
+   "adjacentDupes": 0,
+   "dupes": []
+  },
+  {
+   "page": "contact",
+   "sequence": [
+    "rgb(255, 255, 255)",
+    "rgb(247, 245, 246)"
+   ],
+   "adjacentDupes": 0,
+   "dupes": []
+  }
+ ],
+ "hero": [
+  {
+   "page": "home",
+   "na": false,
+   "polys": [],
+   "anims": [],
+   "svgPathCount": 6,
+   "bezierPathCount": 5,
+   "samplePath": "M0,940 L0,230 C84,182 196,144 316,160 C432,176 530,230 624,223 C714,216 778,240 846,314 C9",
+   "hasUnderlineEl": true
+  },
+  {
+   "page": "about",
+   "na": false,
+   "polys": [],
+   "anims": [],
+   "svgPathCount": 5,
+   "bezierPathCount": 5,
+   "samplePath": "M-80,-60 H650 C650,80 806,148 818,300 C830,436 742,486 716,606 C700,706 674,792 668,940 H-",
+   "hasUnderlineEl": false
+  },
+  {
+   "page": "dermatopathology",
+   "na": false,
+   "polys": [],
+   "anims": [],
+   "svgPathCount": 5,
+   "bezierPathCount": 5,
+   "samplePath": "M-80,-60 H650 C650,80 806,148 818,300 C830,436 742,486 716,606 C700,706 674,792 668,940 H-",
+   "hasUnderlineEl": false
+  },
+  {
+   "page": "histology",
+   "na": false,
+   "polys": [],
+   "anims": [],
+   "svgPathCount": 5,
+   "bezierPathCount": 5,
+   "samplePath": "M-80,-60 H650 C650,80 806,148 818,300 C830,436 742,486 716,606 C700,706 674,792 668,940 H-",
+   "hasUnderlineEl": false
+  },
+  {
+   "page": "ihc-special-stains",
+   "na": false,
+   "polys": [],
+   "anims": [],
+   "svgPathCount": 5,
+   "bezierPathCount": 5,
+   "samplePath": "M-80,-60 H650 C650,80 806,148 818,300 C830,436 742,486 716,606 C700,706 674,792 668,940 H-",
+   "hasUnderlineEl": true
+  },
+  {
+   "page": "consultations-second-opinions",
+   "na": false,
+   "polys": [],
+   "anims": [],
+   "svgPathCount": 5,
+   "bezierPathCount": 5,
+   "samplePath": "M-80,-60 H650 C650,80 806,148 818,300 C830,436 742,486 716,606 C700,706 674,792 668,940 H-",
+   "hasUnderlineEl": true
+  },
+  {
+   "page": "contact",
+   "na": false,
+   "polys": [],
+   "anims": [],
+   "svgPathCount": 5,
+   "bezierPathCount": 5,
+   "samplePath": "M-80,-60 H650 C650,80 806,148 818,300 C830,436 742,486 716,606 C700,706 674,792 668,940 H-",
+   "hasUnderlineEl": false
+  }
+ ],
+ "logo": [
+  {
+   "page": "home",
+   "vw": 1440,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "home",
+   "vw": 1440,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "home",
+   "vw": 390,
+   "where": "header",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "home",
+   "vw": 390,
+   "where": "footer",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "home",
+   "vw": 901,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "home",
+   "vw": 901,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "about",
+   "vw": 1440,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "about",
+   "vw": 1440,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "about",
+   "vw": 390,
+   "where": "header",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "about",
+   "vw": 390,
+   "where": "footer",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "about",
+   "vw": 901,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "about",
+   "vw": 901,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "dermatopathology",
+   "vw": 1440,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "dermatopathology",
+   "vw": 1440,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "dermatopathology",
+   "vw": 390,
+   "where": "header",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "dermatopathology",
+   "vw": 390,
+   "where": "footer",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "dermatopathology",
+   "vw": 901,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "dermatopathology",
+   "vw": 901,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "histology",
+   "vw": 1440,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "histology",
+   "vw": 1440,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "histology",
+   "vw": 390,
+   "where": "header",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "histology",
+   "vw": 390,
+   "where": "footer",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "histology",
+   "vw": 901,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "histology",
+   "vw": 901,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "ihc-special-stains",
+   "vw": 1440,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "ihc-special-stains",
+   "vw": 1440,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "ihc-special-stains",
+   "vw": 390,
+   "where": "header",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "ihc-special-stains",
+   "vw": 390,
+   "where": "footer",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "ihc-special-stains",
+   "vw": 901,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "ihc-special-stains",
+   "vw": 901,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "consultations-second-opinions",
+   "vw": 1440,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "consultations-second-opinions",
+   "vw": 1440,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "consultations-second-opinions",
+   "vw": 390,
+   "where": "header",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "consultations-second-opinions",
+   "vw": 390,
+   "where": "footer",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "consultations-second-opinions",
+   "vw": 901,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "consultations-second-opinions",
+   "vw": 901,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "contact",
+   "vw": 1440,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "contact",
+   "vw": 1440,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "contact",
+   "vw": 390,
+   "where": "header",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "contact",
+   "vw": 390,
+   "where": "footer",
+   "w": 129.5,
+   "h": 44,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "contact",
+   "vw": 901,
+   "where": "header",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  },
+  {
+   "page": "contact",
+   "vw": 901,
+   "where": "footer",
+   "w": 176.5,
+   "h": 60,
+   "aspect": 2.942,
+   "ok": true
+  }
+ ],
+ "overflow": [
+  {
+   "page": "home",
+   "w": 360,
+   "scrollWidth": 377,
+   "innerWidth": 360,
+   "OVERFLOW": true
+  },
+  {
+   "page": "about",
+   "w": 360,
+   "scrollWidth": 377,
+   "innerWidth": 360,
+   "OVERFLOW": true
+  },
+  {
+   "page": "dermatopathology",
+   "w": 360,
+   "scrollWidth": 377,
+   "innerWidth": 360,
+   "OVERFLOW": true
+  },
+  {
+   "page": "histology",
+   "w": 360,
+   "scrollWidth": 377,
+   "innerWidth": 360,
+   "OVERFLOW": true
+  },
+  {
+   "page": "ihc-special-stains",
+   "w": 360,
+   "scrollWidth": 377,
+   "innerWidth": 360,
+   "OVERFLOW": true
+  },
+  {
+   "page": "consultations-second-opinions",
+   "w": 360,
+   "scrollWidth": 377,
+   "innerWidth": 360,
+   "OVERFLOW": true
+  },
+  {
+   "page": "contact",
+   "w": 360,
+   "scrollWidth": 377,
+   "innerWidth": 360,
+   "OVERFLOW": true
+  }
+ ]
+}

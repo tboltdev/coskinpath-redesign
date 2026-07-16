@@ -1,0 +1,166 @@
+- generic [active] [ref=f116e1]:
+  - generic [ref=f116e3]:
+    - generic [ref=f116e4]:
+      - link "303.558.7090" [ref=f116e5] [cursor=pointer]:
+        - /url: tel:+13035587090
+      - generic [ref=f116e8]: 206 W County Line Road, Suite 245, Highlands Ranch, CO 80129
+    - link "lab@coskinpath.com" [ref=f116e10] [cursor=pointer]:
+      - /url: mailto:lab@coskinpath.com
+  - banner [ref=f116e11]:
+    - generic [ref=f116e12]:
+      - link [ref=f116e13] [cursor=pointer]:
+        - /url: home.html
+        - img "Colorado Skin Pathology" [ref=f116e14]
+      - navigation [ref=f116e15]:
+        - list [ref=f116e16]:
+          - listitem [ref=f116e17]:
+            - link "Home" [ref=f116e18] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f116e19]:
+            - link "About" [ref=f116e20] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=f116e21]:
+            - button "Services" [ref=f116e22] [cursor=pointer]
+          - listitem [ref=f116e25]:
+            - link "Contact" [ref=f116e26] [cursor=pointer]:
+              - /url: contact.html
+      - generic [ref=f116e27]:
+        - link "Call the Lab" [ref=f116e28] [cursor=pointer]:
+          - /url: tel:+13035587090
+        - link "Physician Portal" [ref=f116e29] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - generic [ref=f116e30]:
+    - img "Two physicians in white coats conferring over a case" [ref=f116e32]
+    - generic [ref=f116e34]:
+      - heading "Dermatopathology Consultations & Second Opinions" [level=1] [ref=f116e35]
+      - paragraph [ref=f116e36]: A diagnostically ambiguous case deserves a second, dedicated look — from a physician you can name. Colorado Skin Pathology reviews complex or uncertain dermatopathology cases, provides second-opinion consultation, and works directly with the referring physician on clinicopathologic correlation. A case sent for consultation is reviewed by a board-certified dermatopathologist — not routed through an anonymous panel or reduced to a case number.
+      - generic [ref=f116e37]:
+        - link "Submit a Case" [ref=f116e38] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+        - link "Connect With Our Team" [ref=f116e39] [cursor=pointer]:
+          - /url: tel:+13035587090
+  - generic [ref=f116e41]:
+    - generic [ref=f116e42]:
+      - heading "Cases That Warrant a Second Review" [level=2] [ref=f116e43]
+      - paragraph [ref=f116e44]: Some cases resolve clearly on the first read. Others don't—the morphology is borderline, the clinical picture and histologic findings don't fully align, or the diagnosis carries enough weight that an additional review may help inform clinical decision-making.
+      - paragraph [ref=f116e45]: "Examples of cases that commonly benefit from dermatopathology consultation or second review include:"
+    - list [ref=f116e46]:
+      - listitem [ref=f116e47]:
+        - paragraph [ref=f116e52]:
+          - strong [ref=f116e53]: Diagnostically ambiguous cases
+          - text: — where the morphologic findings fall between two plausible diagnoses and the distinction may influence management.
+      - listitem [ref=f116e54]:
+        - paragraph [ref=f116e58]:
+          - strong [ref=f116e59]: Complex cases
+          - text: — where multiple disease processes, prior treatment effects, or an atypical clinical presentation complicate interpretation.
+      - listitem [ref=f116e60]:
+        - paragraph [ref=f116e66]:
+          - strong [ref=f116e67]: Previously diagnosed cases requiring additional review
+          - text: — when an independent dermatopathology evaluation may provide further diagnostic perspective.
+    - paragraph [ref=f116e68]: "In each scenario, the goal is the same: a fresh, focused review from a subspecialty dermatopathologist, with the original clinical context considered alongside the histologic findings."
+  - generic [ref=f116e71]:
+    - heading "The Diagnosis Doesn't Stop at the Slide" [level=2] [ref=f116e72]
+    - paragraph [ref=f116e73]: A slide reviewed without its clinical context is an incomplete picture. Colorado Skin Pathology's consultation process incorporates the clinical history, morphology description, and relevant prior findings supplied by the referring physician, correlating that information against the histologic findings rather than issuing a read from the slide alone. Where the clinical picture and the histology don't align cleanly, that discrepancy is addressed directly with the referring physician as part of the consultation — not left for the physician to reconcile after the fact.
+    - paragraph [ref=f116e74]: "That correlation is also why the physician submitting the case matters: the more complete the clinical history that arrives with a consultation request, the more useful the resulting review."
+  - generic [ref=f116e76]:
+    - heading "How to Submit a Case for Consultation" [level=2] [ref=f116e78]
+    - list [ref=f116e79]:
+      - listitem [ref=f116e80]:
+        - generic [ref=f116e81]: "1"
+        - paragraph [ref=f116e82]:
+          - strong [ref=f116e83]: Prepare the case.
+          - text: Gather the relevant slides or paraffin block, prior pathology reports if applicable, and a summary of the clinical history and the specific question you'd like addressed.
+      - listitem [ref=f116e84]:
+        - generic [ref=f116e85]: "2"
+        - paragraph [ref=f116e86]:
+          - strong [ref=f116e87]: Submit through the Physician Portal or standard specimen submission.
+          - text: Include a clear statement of what prompted the consultation request — a specific differential, a discordant clinical picture, or a request for independent second-opinion review.
+      - listitem [ref=f116e88]:
+        - generic [ref=f116e89]: "3"
+        - paragraph [ref=f116e90]:
+          - strong [ref=f116e91]: Receive a review from a named dermatopathologist.
+          - text: The consultation is handled by a board certified dermatopathologist, with clinicopathologic correlation built into the review rather than added on request.
+    - link "Request a Consultation" [ref=f116e93] [cursor=pointer]:
+      - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - generic [ref=f116e95]:
+    - heading "Why Send a Consultation to Colorado Skin Pathology" [level=2] [ref=f116e97]
+    - generic [ref=f116e98]:
+      - generic [ref=f116e99]:
+        - figure "Dr. Hilary Sillik" [ref=f116e100]:
+          - img "Dr. Hilary Sillik, board-certified dermatopathologist at Colorado Skin Pathology" [ref=f116e102]
+        - figure "Dr. Sarolta K. Szabo" [ref=f116e104]:
+          - img "Dr. Sarolta K. Szabo, Laboratory Director at Colorado Skin Pathology" [ref=f116e106]
+      - list [ref=f116e109]:
+        - listitem [ref=f116e110]:
+          - generic [ref=f116e113]:
+            - strong [ref=f116e114]: Exclusive dermatopathology focus.
+            - text: Consultation requests are reviewed by a physician who reads skin, hair, and nail pathology exclusively, not as one organ system among several.
+        - listitem [ref=f116e115]:
+          - generic [ref=f116e118]:
+            - strong [ref=f116e119]: A physician you can name.
+            - text: Dr. Hilary Sillik is a board-certified dermatopathologist and
+            - emphasis [ref=f116e120]: "5280"
+            - text: Top Doctor in Pathology. Dr. Sarolta K. Szabo, the laboratory's Director, is herself a board-certified dermatologist and dermatologic surgeon.
+        - listitem [ref=f116e121]:
+          - generic [ref=f116e124]:
+            - strong [ref=f116e125]: Clinicopathologic correlation as standard practice
+            - text: ", not an add-on service."
+        - listitem [ref=f116e126]:
+          - generic [ref=f116e129]:
+            - strong [ref=f116e130]: Independently validated stains and IHC protocols
+            - text: available where a consultation case requires additional workup.
+  - generic [ref=f116e132]:
+    - heading "Take the Next Step with Colorado Skin Pathology" [level=2] [ref=f116e133]
+    - paragraph [ref=f116e134]: Whether you're evaluating a new dermatopathology laboratory or looking to establish a trusted pathology partnership, our team is here to answer your questions and discuss how Colorado Skin Pathology can support your practice.
+    - generic [ref=f116e135]:
+      - link "Submit a Case" [ref=f116e136] [cursor=pointer]:
+        - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - link "Connect With Our Team" [ref=f116e137] [cursor=pointer]:
+        - /url: tel:+13035587090
+  - contentinfo [ref=f116e138]:
+    - generic [ref=f116e139]:
+      - generic [ref=f116e140]:
+        - generic [ref=f116e141]:
+          - img "Colorado Skin Pathology" [ref=f116e142]
+          - paragraph [ref=f116e143]: Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.
+          - generic [ref=f116e144]:
+            - link "Colorado Skin Pathology on Facebook" [ref=f116e145] [cursor=pointer]:
+              - /url: https://www.facebook.com/CoSkinPath/
+            - link "Colorado Skin Pathology on LinkedIn" [ref=f116e148] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/colorado-skin-path
+        - generic [ref=f116e151]:
+          - heading "Contact" [level=2] [ref=f116e152]
+          - paragraph [ref=f116e153]: 206 W County Line Road, Suite 245Highlands Ranch, CO 80129
+          - paragraph [ref=f116e154]:
+            - 'link "Phone: 303.558.7090" [ref=f116e155] [cursor=pointer]':
+              - /url: tel:+13035587090
+            - text: "Fax: 303.997.2115"
+            - link "lab@coskinpath.com" [ref=f116e156] [cursor=pointer]:
+              - /url: mailto:lab@coskinpath.com
+        - generic [ref=f116e157]:
+          - heading "Navigate" [level=2] [ref=f116e158]
+          - paragraph [ref=f116e159]:
+            - link "Home" [ref=f116e160] [cursor=pointer]:
+              - /url: home.html
+            - link "About" [ref=f116e161] [cursor=pointer]:
+              - /url: about.html
+            - generic [ref=f116e162]: Services
+            - link "Dermatopathology" [ref=f116e163] [cursor=pointer]:
+              - /url: dermatopathology.html
+            - link "Histology Laboratory Services" [ref=f116e164] [cursor=pointer]:
+              - /url: histology.html
+            - link "Immunohistochemistry (IHC) & Special Stains" [ref=f116e165] [cursor=pointer]:
+              - /url: ihc-special-stains.html
+            - link "Consultations & Second Opinions" [ref=f116e166] [cursor=pointer]:
+              - /url: consultations-second-opinions.html
+            - link "Contact" [ref=f116e167] [cursor=pointer]:
+              - /url: contact.html
+        - generic [ref=f116e168]:
+          - heading "Physicians" [level=2] [ref=f116e169]
+          - paragraph [ref=f116e170]:
+            - link "Physician Portal" [ref=f116e171] [cursor=pointer]:
+              - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - generic [ref=f116e172]:
+        - generic [ref=f116e173]: © 2026 Colorado Skin Pathology. All rights reserved.
+        - link "Accessibility Statement" [ref=f116e174] [cursor=pointer]:
+          - /url: "#"

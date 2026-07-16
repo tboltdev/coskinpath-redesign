@@ -1,0 +1,90 @@
+/* bottom-left control dock — groups the mode toggle + list button reliably */
+.rc-controls { position: fixed; left: 1.25rem; bottom: 1.25rem; z-index: 99996; display: flex; align-items: center; gap: .5rem; }
+.rc-toggle, .rc-list-btn { display: inline-flex; align-items: center; gap: .4rem;
+  background: #63001b; color: #fff; border: none; border-radius: 999px; padding: .6rem 1.05rem; cursor: pointer;
+  font-family: 'Lato', system-ui, sans-serif; font-weight: 700; font-size: .9rem; line-height: 1; white-space: nowrap;
+  box-shadow: 0 8px 24px rgba(0,0,0,.3); transition: background .15s; }
+.rc-toggle:hover, .rc-list-btn:hover { background: #7d1417; }
+.rc-toggle.is-on { background: #7d1417; }
+.rc-list-btn.is-on { background: #7d1417; }
+.rc-mode-hint { position: fixed; left: 50%; bottom: 3.75rem; transform: translateX(-50%); z-index: 99996;
+  background: rgba(99,0,27,.9); color: #fff; padding: .4rem .9rem; border-radius: 8px; font-size: .85rem; font-family: 'Lato', system-ui, sans-serif; }
+/* permanent branding bar — bottom center, click-through (Thunderbolt agency branding, not site palette) */
+.rc-brandbar { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 99995; pointer-events: none;
+  display: flex; align-items: center; gap: .5rem; background: rgba(255,255,255,.94); backdrop-filter: blur(4px);
+  border: 1px solid #e3e0d8; border-radius: 999px; padding: .35rem .9rem; box-shadow: 0 6px 18px rgba(0,0,0,.15);
+  font-family: 'Lato', system-ui, sans-serif; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; color: #8a8275; }
+.rc-brandbar__logo { height: 24px; width: auto; display: block; }
+.rc-brandbar__txt { font-weight: 700; color: #0065AD; letter-spacing: .02em; }
+.rc-capture { position: fixed; inset: 0; z-index: 99990; cursor: crosshair; background: rgba(125,20,23,.04); }
+.rc-pin { position: absolute; z-index: 99991; width: 26px; height: 26px; transform: translate(-50%,-100%);
+  background: #7d1417; color: #fff; border: 2px solid #fff; border-radius: 50% 50% 50% 0; rotate: -45deg;
+  display: grid; place-items: center; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,.4); }
+.rc-pin span { rotate: 45deg; font-size: 12px; font-weight: 700; font-family: 'Lato', system-ui, sans-serif; }
+.rc-pin.is-resolved { background: #9aa7b0; opacity: .6; }
+
+/* region/box comment + the live drawing rectangle */
+.rc-box { position: absolute; z-index: 99991; border: 2px solid #7d1417; background: rgba(125,20,23,.16);
+  border-radius: 4px; cursor: pointer; }
+.rc-box.is-resolved { border-color: #9aa7b0; background: rgba(154,167,176,.12); opacity: .65; }
+.rc-box__num, .rc-pin-num { position: absolute; top: -12px; left: -12px; width: 24px; height: 24px; border-radius: 50%;
+  background: #7d1417; color: #fff; border: 2px solid #fff; display: grid; place-items: center;
+  font-size: 12px; font-weight: 700; font-family: 'Lato', system-ui, sans-serif; box-shadow: 0 3px 8px rgba(0,0,0,.4); }
+.rc-box.is-resolved .rc-box__num { background: #9aa7b0; }
+.rc-draw { position: absolute; z-index: 99991; border: 2px dashed #7d1417; background: rgba(125,20,23,.12); border-radius: 4px; pointer-events: none; }
+/* panel header */
+.rc-panel__head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .75rem; }
+.rc-panel__title { font-size: 1rem; white-space: nowrap; }
+.rc-panel__brandbar { display: flex; align-items: center; padding-bottom: .7rem; margin-bottom: .85rem; border-bottom: 2px solid #7d1417; }
+.rc-panel__logo { height: 40px; width: auto; display: block; }
+.rc-panel__actions { display: flex; align-items: center; gap: .4rem; flex: none; }
+.rc-chip { background: transparent; border: 1px solid #e8dee3; color: #63001b; border-radius: 999px; cursor: pointer;
+  padding: .25rem .7rem; font: inherit; font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.rc-chip:hover { border-color: #7d1417; color: #7d1417; }
+.rc-panel__close { display: grid; place-items: center; width: 28px; height: 28px; background: transparent; border: 1px solid #e8dee3;
+  border-radius: 6px; cursor: pointer; font-size: .9rem; line-height: 1; color: #63001b; flex: none; }
+.rc-panel__close:hover { border-color: #7d1417; color: #7d1417; }
+.rc-item__num { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #7d1417;
+  color: #fff; font-size: 11px; font-weight: 700; margin-right: .4rem; flex: none; }
+.rc-item__num.is-resolved { background: #9aa7b0; }
+/* This page / All pages tabs */
+.rc-tabs { display: flex; gap: .3rem; margin-bottom: .75rem; }
+.rc-tab { flex: 1; background: #faf3f6; border: 1px solid #e8dee3; color: #424242; border-radius: 7px; cursor: pointer;
+  padding: .35rem .5rem; font: inherit; font-size: .8rem; font-weight: 600; }
+.rc-tab.is-on { background: #63001b; color: #fff; border-color: #63001b; }
+/* All-pages grouping */
+.rc-group { margin-bottom: 1rem; }
+.rc-group__head { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; margin-bottom: .4rem;
+  padding-bottom: .3rem; border-bottom: 1px solid #e8dee3; }
+.rc-group__name { font-weight: 700; font-size: .85rem; color: #63001b; }
+.rc-group__count { font-size: .72rem; color: #8a8275; white-space: nowrap; }
+.rc-group__count.has-open { color: #7d1417; font-weight: 700; }
+/* Thunderbolt Group branding footer */
+.rc-brand { display: flex; align-items: center; gap: .5rem; margin-top: 1.25rem; padding-top: .85rem;
+  border-top: 1px solid #e8dee3; color: #8a8275; font-size: .72rem; letter-spacing: .03em; }
+.rc-brand__logo { height: 22px; width: auto; display: block; }
+.rc-brand__txt { font-weight: 700; color: #63001b; }
+.rc-popover, .rc-panel { font-family: 'Lato', system-ui, sans-serif; color: #63001b; }
+.rc-popover { position: absolute; z-index: 99992; width: min(300px, calc(100vw - 24px)); background: #fff; border: 1px solid #e8dee3;
+  border-radius: 10px; box-shadow: 0 18px 50px rgba(0,0,0,.25); padding: .85rem; transform: translate(-50%, 12px); }
+.rc-panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(320px, 100vw); z-index: 99993; background: #faf3f6;
+  border-left: 1px solid #e8dee3; box-shadow: -8px 0 30px rgba(0,0,0,.12); padding: 1rem; overflow: auto; }
+.rc-row { display: flex; gap: .5rem; align-items: center; }
+.rc-input, .rc-textarea { width: 100%; border: 1px solid #e8dee3; border-radius: 6px; padding: .45rem .6rem; font: inherit; }
+.rc-textarea { min-height: 64px; resize: vertical; }
+.rc-btn { background: #7d1417; color: #fff; border: none; border-radius: 6px; padding: .4rem .8rem; cursor: pointer; font: inherit; font-weight: 600; white-space: nowrap; }
+.rc-btn--ghost { background: transparent; color: #63001b; border: 1px solid #e8dee3; }
+.rc-meta { font-size: .75rem; color: #8a8275; }
+.rc-author { display: inline-flex; align-items: baseline; gap: .35rem; min-width: 0; }
+.rc-time { font-weight: 400; font-size: .72rem; color: #8a8275; white-space: nowrap; }
+.rc-item { background: #fff; border: 1px solid #e8dee3; border-radius: 8px; padding: .6rem; margin-bottom: .5rem; }
+.rc-reply { border-top: 1px dashed #e8dee3; margin-top: .5rem; padding-top: .5rem; }
+.rc-reply__head { margin-bottom: .2rem; }
+
+/* small screens: stack the bottom controls / brand / hint so they don't overlap */
+@media (max-width: 640px) {
+  .rc-controls { left: .6rem; bottom: .6rem; }
+  .rc-toggle, .rc-list-btn { padding: .5rem .8rem; font-size: .82rem; }
+  .rc-brandbar { left: .6rem; right: auto; transform: none; bottom: 3.1rem; padding: .3rem .7rem; }
+  .rc-mode-hint { left: 50%; transform: translateX(-50%); bottom: 5.6rem; font-size: .78rem; max-width: 92vw; text-align: center; }
+}

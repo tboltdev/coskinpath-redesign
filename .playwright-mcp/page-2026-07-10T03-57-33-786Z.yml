@@ -1,0 +1,186 @@
+- generic [active] [ref=f50e1]:
+  - generic [ref=f50e3]:
+    - generic [ref=f50e4]:
+      - link "303.558.7090" [ref=f50e5] [cursor=pointer]:
+        - /url: tel:+13035587090
+      - generic [ref=f50e8]: 206 W County Line Road, Suite 245, Highlands Ranch, CO 80129
+    - link "lab@coskinpath.com" [ref=f50e10] [cursor=pointer]:
+      - /url: mailto:lab@coskinpath.com
+  - banner [ref=f50e11]:
+    - generic [ref=f50e12]:
+      - link [ref=f50e13] [cursor=pointer]:
+        - /url: home.html
+        - img "Colorado Skin Pathology" [ref=f50e14]
+      - navigation [ref=f50e15]:
+        - list [ref=f50e16]:
+          - listitem [ref=f50e17]:
+            - link "Home" [ref=f50e18] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f50e19]:
+            - link "About" [ref=f50e20] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=f50e21]:
+            - link "Services" [ref=f50e22] [cursor=pointer]:
+              - /url: home.html#services
+          - listitem [ref=f50e23]:
+            - link "For Clinicians" [ref=f50e24] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f50e25]:
+            - link "For Patients" [ref=f50e26] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f50e27]:
+            - link "Contact" [ref=f50e28] [cursor=pointer]:
+              - /url: contact.html
+      - generic [ref=f50e29]:
+        - link "Call the Lab" [ref=f50e30] [cursor=pointer]:
+          - /url: tel:+13035587090
+        - link "Physician Portal" [ref=f50e31] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - generic [ref=f50e33]:
+    - generic [ref=f50e34]:
+      - generic [ref=f50e35]: Testing Services
+      - heading "Immunohistochemistry (IHC) & Special Stains" [level=1] [ref=f50e36]
+      - paragraph [ref=f50e37]: Some differentials cannot be settled by morphology alone. When an H&E section leaves a genuine question open — a melanocytic lesion with ambiguous features, a poorly differentiated tumor of uncertain lineage, an infiltrate that could be reactive or neoplastic — immunohistochemistry and special stains supply the additional evidence. Colorado Skin Pathology runs IHC on the Leica Bond Max, with multiplex antibody capability for selected applications, and every protocol is independently validated and verified before it is used on a clinical case.
+      - generic [ref=f50e38]:
+        - link "Submit a Case (Physician Portal)" [ref=f50e39] [cursor=pointer]:
+          - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+        - link "Speak With a Pathologist" [ref=f50e40] [cursor=pointer]:
+          - /url: tel:+13035587090
+    - generic [ref=f50e41]:
+      - img "Pathology slide preparation for immunohistochemistry testing" [ref=f50e44]
+      - generic [ref=f50e45]: CAP-Accredited
+      - generic [ref=f50e48]: Board-Certified
+      - generic [ref=f50e51]: Leica Bond Max Platform
+  - generic [ref=f50e55]:
+    - img "College of American Pathologists accreditation" [ref=f50e57]
+    - generic [ref=f50e58]:
+      - generic [ref=f50e59]: CAP-Accredited Laboratory
+      - generic [ref=f50e61]: Board-Certified Dermatopathologists
+      - generic [ref=f50e63]: Every Protocol Independently Validated
+      - generic [ref=f50e65]: Highlands Ranch, CO
+    - generic [ref=f50e66]: "\"Higher Level of Quality, Higher Level of Trust\""
+  - generic [ref=f50e68]:
+    - generic [ref=f50e69]:
+      - generic [ref=f50e70]: How We Support the Differential
+      - heading "Two Tools, One Standard" [level=2] [ref=f50e71]
+    - generic [ref=f50e77]:
+      - heading "Immunohistochemistry (IHC)" [level=4] [ref=f50e78]
+      - paragraph [ref=f50e79]:
+        - strong [ref=f50e80]: Immunohistochemistry (IHC)
+        - text: uses labeled antibodies to detect specific proteins within a tissue section, revealing information about a cell's origin, lineage, or behavior that isn't visible on a standard H&E stain. Colorado Skin Pathology runs IHC on a
+        - strong [ref=f50e81]: Leica Bond Max
+        - text: platform, which supports multiplex antibody capability for selected applications — allowing more than one marker to be evaluated on a single section where the case calls for it.
+    - generic [ref=f50e87]:
+      - heading "Special Stains" [level=4] [ref=f50e88]
+      - paragraph [ref=f50e89]:
+        - strong [ref=f50e90]: Special stains
+        - text: — histochemical stains beyond H&E, such as those used to highlight fungal organisms, connective tissue, or specific cellular elements — remain a workhorse tool in dermatopathology precisely because they answer narrow, specific questions quickly.
+    - paragraph [ref=f50e91]: Both are used selectively, ordered by the interpreting dermatopathologist when the differential warrants them — not applied by default to every case.
+  - generic [ref=f50e92]:
+    - generic [ref=f50e93]:
+      - generic [ref=f50e94]:
+        - generic [ref=f50e95]: When It's Ordered
+        - heading "Where Morphology Alone Leaves a Question Open" [level=2] [ref=f50e96]
+        - paragraph [ref=f50e97]: "IHC earns its place in a workup when the H&E findings are genuinely ambiguous, not as a routine add-on. Common scenarios in dermatopathology include:"
+      - generic [ref=f50e98]:
+        - heading "Common Scenarios" [level=4] [ref=f50e99]
+        - list [ref=f50e100]:
+          - listitem [ref=f50e101]:
+            - generic [ref=f50e104]:
+              - strong [ref=f50e105]: Melanocytic lesions with ambiguous features.
+              - text: When a melanocytic proliferation sits in a gray zone between a benign nevus and melanoma, immunostains for melanocytic differentiation and proliferation activity can help clarify the distinction alongside the morphologic findings.
+          - listitem [ref=f50e106]:
+            - generic [ref=f50e109]:
+              - strong [ref=f50e110]: Poorly differentiated malignancies.
+              - text: When a tumor's cell of origin isn't apparent from architecture and cytology alone, lineage-specific immunostains can help establish whether the process is epithelial, melanocytic, or of another origin — which directly affects how the case is classified and reported.
+          - listitem [ref=f50e111]:
+            - generic [ref=f50e114]:
+              - strong [ref=f50e115]: Lymphoid infiltrates.
+              - text: Distinguishing a reactive lymphoid infiltrate from a cutaneous lymphoproliferative process can require immunophenotyping to characterize the population involved, in conjunction with the clinical picture.
+    - paragraph [ref=f50e117]:
+      - text: In each case, IHC doesn't replace the pathologist's morphologic judgment — see the
+      - link "Dermatopathology service page" [ref=f50e118] [cursor=pointer]:
+        - /url: dermatopathology.html
+      - text: for how that judgment is applied — it gives it additional evidence to work with.
+  - generic [ref=f50e121]:
+    - img "Special stain and antibody protocol validation testing in the laboratory" [ref=f50e123]
+    - generic [ref=f50e124]:
+      - generic [ref=f50e125]: Our Standard
+      - heading "Every Protocol Verified, Not Assumed" [level=2] [ref=f50e126]
+      - paragraph [ref=f50e127]: An IHC result is only as trustworthy as the protocol behind it. At Colorado Skin Pathology, every special stain and antibody protocol is independently validated and verified before it is used on a clinical case — confirming that the stain performs as expected on known positive and negative tissue before it is ever run on a patient specimen.
+      - paragraph [ref=f50e128]: That is a deliberate contrast with running an antibody or stain on a vendor's default calibration and assuming it transfers cleanly to a new laboratory's tissue-processing conditions, reagents, and equipment. Validation is a laboratory-specific exercise, and it is treated as one here.
+  - generic [ref=f50e130]:
+    - generic [ref=f50e131]:
+      - generic [ref=f50e132]: Related Services
+      - heading "Explore More at Colorado Skin Pathology" [level=2] [ref=f50e133]
+    - generic [ref=f50e134]:
+      - generic [ref=f50e135]:
+        - heading "Dermatopathology" [level=3] [ref=f50e140]
+        - paragraph [ref=f50e141]: Microscopic evaluation of skin biopsy specimens across inflammatory skin diseases, benign and melanocytic lesions, and cutaneous malignancies — read by a board-certified dermatopathologist, not a generalist covering multiple organ systems.
+        - link [ref=f50e142] [cursor=pointer]:
+          - /url: dermatopathology.html
+      - generic [ref=f50e146]:
+        - heading "Histology Laboratory Services" [level=3] [ref=f50e151]
+        - paragraph [ref=f50e152]: Tissue processing, embedding, sectioning, and staining performed on validated Leica and Milestone platforms, producing consistent, diagnostic-quality slides case after case.
+        - link [ref=f50e153] [cursor=pointer]:
+          - /url: histology.html
+      - generic [ref=f50e157]:
+        - heading "Consultations & Second Opinions" [level=3] [ref=f50e161]
+        - paragraph [ref=f50e162]: Dermatopathology consultation for complex or diagnostically ambiguous cases requiring additional evaluation and clinicopathologic correlation with the referring physician.
+        - link [ref=f50e163] [cursor=pointer]:
+          - /url: consultations-second-opinions.html
+    - link "Physician Portal" [ref=f50e168] [cursor=pointer]:
+      - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+  - generic [ref=f50e170]:
+    - generic [ref=f50e171]: Take the Next Step
+    - heading "Take the Next Step with Colorado Skin Pathology" [level=2] [ref=f50e172]
+    - paragraph [ref=f50e173]: Whether you're evaluating a new dermatopathology laboratory or looking to establish a trusted pathology partnership, our team is here to answer your questions and discuss how Colorado Skin Pathology can support your practice.
+    - generic [ref=f50e174]:
+      - link "Submit a Case" [ref=f50e175] [cursor=pointer]:
+        - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - link "Connect With Our Team" [ref=f50e176] [cursor=pointer]:
+        - /url: tel:+13035587090
+  - contentinfo [ref=f50e177]:
+    - generic [ref=f50e178]:
+      - generic [ref=f50e179]:
+        - generic [ref=f50e180]:
+          - img "Colorado Skin Pathology" [ref=f50e181]
+          - paragraph [ref=f50e182]: Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.
+          - generic [ref=f50e183]:
+            - link "Colorado Skin Pathology on Facebook" [ref=f50e184] [cursor=pointer]:
+              - /url: https://www.facebook.com/CoSkinPath/
+            - link "Colorado Skin Pathology on LinkedIn" [ref=f50e187] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/colorado-skin-path
+        - generic [ref=f50e190]:
+          - heading "Contact" [level=4] [ref=f50e191]
+          - paragraph [ref=f50e192]: 206 W County Line Road, Suite 245Highlands Ranch, CO 80129
+          - paragraph [ref=f50e193]:
+            - 'link "Phone: 303.558.7090" [ref=f50e194] [cursor=pointer]':
+              - /url: tel:+13035587090
+            - text: "Fax: 303.997.2115"
+            - link "lab@coskinpath.com" [ref=f50e195] [cursor=pointer]:
+              - /url: mailto:lab@coskinpath.com
+        - generic [ref=f50e196]:
+          - heading "Navigate" [level=4] [ref=f50e197]
+          - paragraph [ref=f50e198]:
+            - link "Home" [ref=f50e199] [cursor=pointer]:
+              - /url: home.html
+            - link "About" [ref=f50e200] [cursor=pointer]:
+              - /url: about.html
+            - link "Services" [ref=f50e201] [cursor=pointer]:
+              - /url: home.html#services
+            - link "For Clinicians" [ref=f50e202] [cursor=pointer]:
+              - /url: "#"
+            - link "For Patients" [ref=f50e203] [cursor=pointer]:
+              - /url: "#"
+            - link "Contact" [ref=f50e204] [cursor=pointer]:
+              - /url: contact.html
+        - generic [ref=f50e205]:
+          - heading "Physicians" [level=4] [ref=f50e206]
+          - paragraph [ref=f50e207]:
+            - link "Physician Portal" [ref=f50e208] [cursor=pointer]:
+              - /url: https://csp.ligolab.com:5001/LigoLabServer/connect/login
+      - generic [ref=f50e209]:
+        - generic [ref=f50e210]: © 2026 Colorado Skin Pathology. All rights reserved.
+        - link "Accessibility Statement" [ref=f50e211] [cursor=pointer]:
+          - /url: "#"

@@ -1,0 +1,6424 @@
+[
+ {
+  "slug": "home",
+  "width": 1440,
+  "heroClass": "hero hero-wave-c",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 24268,
+    "onPhoto": 0,
+    "worst": 19.01,
+    "worstBg": [
+     251,
+     243,
+     246
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(33, 33, 33)",
+    "ink": 10533,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(66, 66, 66)",
+    "ink": 11917,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 496,
+    "h": 51,
+    "rulePx": 2421,
+    "ruleRows": 5,
+    "sample": [
+     233,
+     211,
+     222
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "none",
+   "boxDecorationBreak": "slice",
+   "hasSvg": true,
+   "text": "Diagnostic Confidence"
+  },
+  "wash": {
+   "photoPx": 562650,
+   "meanDelta": 2.21,
+   "maxDelta": 5,
+   "meanShift": [
+    0.29,
+    0.89,
+    1.31
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wc-shapes",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(251, 243, 246)",
+      "len": 143
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(255, 255, 255)",
+      "len": 143
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-shapes-m",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 87
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 86
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-hem",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": null,
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 91
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "client-hero-scientist-microscope-4096.jpg",
+    "filter": "saturate(0.95) contrast(1.02)",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1440,
+    "h": 940
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1440,
+   "innerW": 1440,
+   "bodyScrollW": 1440
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 695,
+   "h1Bottom": 517,
+   "heroBottom": 1080,
+   "viewportW": 1440,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "home",
+  "width": 1200,
+  "heroClass": "hero hero-wave-c",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 17151,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(33, 33, 33)",
+    "ink": 10574,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(66, 66, 66)",
+    "ink": 11977,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 414,
+    "h": 42,
+    "rulePx": 1636,
+    "ruleRows": 4,
+    "sample": [
+     236,
+     216,
+     226
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "none",
+   "boxDecorationBreak": "slice",
+   "hasSvg": true,
+   "text": "Diagnostic Confidence"
+  },
+  "wash": {
+   "photoPx": 499351,
+   "meanDelta": 2.15,
+   "maxDelta": 4,
+   "meanShift": [
+    0.47,
+    0.98,
+    1.44
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wc-shapes",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(251, 243, 246)",
+      "len": 143
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(255, 255, 255)",
+      "len": 143
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-shapes-m",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 87
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 86
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-hem",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": null,
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 91
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "client-hero-scientist-microscope-4096.jpg",
+    "filter": "saturate(0.95) contrast(1.02)",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1200,
+    "h": 1060
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1200,
+   "innerW": 1200,
+   "bodyScrollW": 1200
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 639,
+   "h1Bottom": 551,
+   "heroBottom": 1200,
+   "viewportW": 1200,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "home",
+  "width": 1000,
+  "heroClass": "hero hero-wave-c",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 12280,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(33, 33, 33)",
+    "ink": 10578,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(66, 66, 66)",
+    "ink": 12094,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 345,
+    "h": 35,
+    "rulePx": 1689,
+    "ruleRows": 5,
+    "sample": [
+     234,
+     214,
+     224
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "none",
+   "boxDecorationBreak": "slice",
+   "hasSvg": true,
+   "text": "Diagnostic Confidence"
+  },
+  "wash": {
+   "photoPx": 416099,
+   "meanDelta": 2.11,
+   "maxDelta": 4,
+   "meanShift": [
+    0.63,
+    1.02,
+    1.42
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wc-shapes",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(251, 243, 246)",
+      "len": 143
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(255, 255, 255)",
+      "len": 143
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-shapes-m",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 87
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 86
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-hem",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": null,
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 91
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "client-hero-scientist-microscope-4096.jpg",
+    "filter": "saturate(0.95) contrast(1.02)",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1000,
+    "h": 1060
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1000,
+   "innerW": 1000,
+   "bodyScrollW": 1000
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 566,
+   "h1Bottom": 508,
+   "heroBottom": 1200,
+   "viewportW": 1000,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "home",
+  "width": 901,
+  "heroClass": "hero hero-wave-c",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 11054,
+    "onPhoto": 0,
+    "worst": 19.01,
+    "worstBg": [
+     251,
+     243,
+     246
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(33, 33, 33)",
+    "ink": 10575,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(66, 66, 66)",
+    "ink": 11977,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 324,
+    "h": 33,
+    "rulePx": 1284,
+    "ruleRows": 4,
+    "sample": [
+     229,
+     202,
+     215
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "none",
+   "boxDecorationBreak": "slice",
+   "hasSvg": true,
+   "text": "Diagnostic Confidence"
+  },
+  "wash": {
+   "photoPx": 374879,
+   "meanDelta": 2.08,
+   "maxDelta": 4,
+   "meanShift": [
+    0.75,
+    1.04,
+    1.38
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wc-shapes",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(251, 243, 246)",
+      "len": 143
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(255, 255, 255)",
+      "len": 143
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-shapes-m",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 87
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 86
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-hem",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": null,
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 91
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "client-hero-scientist-microscope-4096.jpg",
+    "filter": "saturate(0.95) contrast(1.02)",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 901,
+    "h": 1060
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 901,
+   "innerW": 901,
+   "bodyScrollW": 901
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 510,
+   "h1Bottom": 491,
+   "heroBottom": 1200,
+   "viewportW": 901,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "home",
+  "width": 768,
+  "heroClass": "hero hero-wave-c",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 11035,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(33, 33, 33)",
+    "ink": 10574,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(66, 66, 66)",
+    "ink": 12055,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 324,
+    "h": 33,
+    "rulePx": 1284,
+    "ruleRows": 4,
+    "sample": [
+     229,
+     202,
+     215
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "none",
+   "boxDecorationBreak": "slice",
+   "hasSvg": true,
+   "text": "Diagnostic Confidence"
+  },
+  "wash": {
+   "photoPx": 222162,
+   "meanDelta": 2.07,
+   "maxDelta": 4,
+   "meanShift": [
+    0.88,
+    1.13,
+    1.44
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wc-shapes",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(251, 243, 246)",
+      "len": 143
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(255, 255, 255)",
+      "len": 143
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-shapes-m",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 87
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 86
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-hem",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": null,
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 91
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "client-hero-scientist-microscope-4096.jpg",
+    "filter": "saturate(0.95) contrast(1.02)",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 768,
+    "h": 340
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 768,
+   "innerW": 768,
+   "bodyScrollW": 768
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 672,
+   "h1Bottom": 578,
+   "heroBottom": 1032,
+   "viewportW": 768,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "home",
+  "width": 390,
+  "heroClass": "hero hero-wave-c",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 10242,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(33, 33, 33)",
+    "ink": 10638,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(66, 66, 66)",
+    "ink": 10001,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 313,
+    "h": 32,
+    "rulePx": 1532,
+    "ruleRows": 5,
+    "sample": [
+     233,
+     210,
+     221
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "none",
+   "boxDecorationBreak": "slice",
+   "hasSvg": true,
+   "text": "Diagnostic Confidence"
+  },
+  "wash": {
+   "photoPx": 77739,
+   "meanDelta": 2.09,
+   "maxDelta": 4,
+   "meanShift": [
+    0.77,
+    1.08,
+    1.35
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wc-shapes",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(251, 243, 246)",
+      "len": 143
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 5,
+      "lineCmds": 1,
+      "fill": "rgb(255, 255, 255)",
+      "len": 143
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-shapes-m",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "hero-wc-rim",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 87
+     },
+     {
+      "cls": "hero-wc-valley",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 86
+     }
+    ]
+   },
+   {
+    "cls": "hero-wc-hem",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": null,
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 91
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "client-hero-scientist-microscope-4096.jpg",
+    "filter": "saturate(0.95) contrast(1.02)",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 390,
+    "h": 250
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 390,
+   "innerW": 390,
+   "bodyScrollW": 390
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 358,
+   "h1Bottom": 514,
+   "heroBottom": 1203,
+   "viewportW": 390,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "about",
+  "width": 1440,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1372,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 18566,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 14007,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body1",
+    "color": "rgb(33, 33, 33)",
+    "ink": 11328,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body2",
+    "color": "rgb(33, 33, 33)",
+    "ink": 9648,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 507492,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-about-lab-team-pexels-9574399.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1440,
+    "h": 940
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1440,
+   "innerW": 1440,
+   "bodyScrollW": 1440
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 637,
+   "h1Bottom": 431,
+   "heroBottom": 1080,
+   "viewportW": 1440,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "about",
+  "width": 1200,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1372,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 14506,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 14078,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body1",
+    "color": "rgb(33, 33, 33)",
+    "ink": 11226,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body2",
+    "color": "rgb(33, 33, 33)",
+    "ink": 9738,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 429475,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-about-lab-team-pexels-9574399.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1200,
+    "h": 1020
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1200,
+   "innerW": 1200,
+   "bodyScrollW": 1200
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 532,
+   "h1Bottom": 440,
+   "heroBottom": 1160,
+   "viewportW": 1200,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "about",
+  "width": 1000,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1372,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 12153,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 13921,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body1",
+    "color": "rgb(33, 33, 33)",
+    "ink": 11291,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body2",
+    "color": "rgb(33, 33, 33)",
+    "ink": 9690,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 307260,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-about-lab-team-pexels-9574399.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1000,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1000,
+   "innerW": 1000,
+   "bodyScrollW": 1000
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 968,
+   "h1Bottom": 602,
+   "heroBottom": 944,
+   "viewportW": 1000,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "about",
+  "width": 901,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1372,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 12153,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 13953,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body1",
+    "color": "rgb(33, 33, 33)",
+    "ink": 11330,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body2",
+    "color": "rgb(33, 33, 33)",
+    "ink": 9693,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 276851,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-about-lab-team-pexels-9574399.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 901,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 901,
+   "innerW": 901,
+   "bodyScrollW": 901
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 869,
+   "h1Bottom": 602,
+   "heroBottom": 972,
+   "viewportW": 901,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "about",
+  "width": 768,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1372,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 12124,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 13883,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body1",
+    "color": "rgb(33, 33, 33)",
+    "ink": 11380,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body2",
+    "color": "rgb(33, 33, 33)",
+    "ink": 0,
+    "onPhoto": 0,
+    "worst": null,
+    "worstBg": null,
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 236009,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-about-lab-team-pexels-9574399.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 768,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 768,
+   "innerW": 768,
+   "bodyScrollW": 768
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 736,
+   "h1Bottom": 643,
+   "heroBottom": 1041,
+   "viewportW": 768,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "about",
+  "width": 390,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1372,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(10, 0, 0)",
+    "ink": 6473,
+    "onPhoto": 0,
+    "worst": 20.73,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 14042,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body1",
+    "color": "rgb(33, 33, 33)",
+    "ink": 7875,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body2",
+    "color": "rgb(33, 33, 33)",
+    "ink": 0,
+    "onPhoto": 0,
+    "worst": null,
+    "worstBg": null,
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 100768,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-about-lab-team-pexels-9574399.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 390,
+    "h": 320
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 390,
+   "innerW": 390,
+   "bodyScrollW": 390
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 374,
+   "h1Bottom": 535,
+   "heroBottom": 1194,
+   "viewportW": 390,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "dermatopathology",
+  "width": 1440,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 9218,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 12765,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(33, 33, 33)",
+    "ink": 6399,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 444686,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-dermatopathology-microscope-slide-pexels-8851556.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1440,
+    "h": 820
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1440,
+   "innerW": 1440,
+   "bodyScrollW": 1440
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 637,
+   "h1Bottom": 369,
+   "heroBottom": 960,
+   "viewportW": 1440,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "dermatopathology",
+  "width": 1200,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 6942,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 12865,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(33, 33, 33)",
+    "ink": 6321,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 397605,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-dermatopathology-microscope-slide-pexels-8851556.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1200,
+    "h": 880
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1200,
+   "innerW": 1200,
+   "bodyScrollW": 1200
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 532,
+   "h1Bottom": 362,
+   "heroBottom": 1020,
+   "viewportW": 1200,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "dermatopathology",
+  "width": 1000,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 5850,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 12776,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(33, 33, 33)",
+    "ink": 6330,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 307260,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-dermatopathology-microscope-slide-pexels-8851556.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1000,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1000,
+   "innerW": 1000,
+   "bodyScrollW": 1000
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 968,
+   "h1Bottom": 558,
+   "heroBottom": 884,
+   "viewportW": 1000,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "dermatopathology",
+  "width": 901,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 5850,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 12824,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(33, 33, 33)",
+    "ink": 6280,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 276851,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-dermatopathology-microscope-slide-pexels-8851556.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 901,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 901,
+   "innerW": 901,
+   "bodyScrollW": 901
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 869,
+   "h1Bottom": 558,
+   "heroBottom": 884,
+   "viewportW": 901,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "dermatopathology",
+  "width": 768,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 5850,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 12799,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(33, 33, 33)",
+    "ink": 6409,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 236009,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-dermatopathology-microscope-slide-pexels-8851556.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 768,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 768,
+   "innerW": 768,
+   "bodyScrollW": 768
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 736,
+   "h1Bottom": 558,
+   "heroBottom": 913,
+   "viewportW": 768,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "dermatopathology",
+  "width": 390,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 2838,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 12798,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "body",
+    "color": "rgb(33, 33, 33)",
+    "ink": 6403,
+    "onPhoto": 0,
+    "worst": 16.1,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 100768,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-dermatopathology-microscope-slide-pexels-8851556.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 390,
+    "h": 320
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 390,
+   "innerW": 390,
+   "bodyScrollW": 390
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 374,
+   "h1Bottom": 461,
+   "heroBottom": 1004,
+   "viewportW": 390,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "histology",
+  "width": 1440,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 13568,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 17545,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 444686,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-histology-stainer-instrument-pexels-8442034.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1440,
+    "h": 820
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1440,
+   "innerW": 1440,
+   "bodyScrollW": 1440
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 637,
+   "h1Bottom": 403,
+   "heroBottom": 960,
+   "viewportW": 1440,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "histology",
+  "width": 1200,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 10207,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 17563,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 397605,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-histology-stainer-instrument-pexels-8442034.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1200,
+    "h": 880
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1200,
+   "innerW": 1200,
+   "bodyScrollW": 1200
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 532,
+   "h1Bottom": 406,
+   "heroBottom": 1020,
+   "viewportW": 1200,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "histology",
+  "width": 1000,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 8503,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 17495,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 307260,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-histology-stainer-instrument-pexels-8442034.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1000,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1000,
+   "innerW": 1000,
+   "bodyScrollW": 1000
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 968,
+   "h1Bottom": 558,
+   "heroBottom": 842,
+   "viewportW": 1000,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "histology",
+  "width": 901,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 8503,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 17577,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 276851,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-histology-stainer-instrument-pexels-8442034.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 901,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 901,
+   "innerW": 901,
+   "bodyScrollW": 901
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 869,
+   "h1Bottom": 558,
+   "heroBottom": 842,
+   "viewportW": 901,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "histology",
+  "width": 768,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 8503,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 17622,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 236009,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-histology-stainer-instrument-pexels-8442034.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 768,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 768,
+   "innerW": 768,
+   "bodyScrollW": 768
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 736,
+   "h1Bottom": 558,
+   "heroBottom": 871,
+   "viewportW": 768,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "histology",
+  "width": 390,
+  "heroClass": "hero hero-wave-a",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(116, 27, 71)",
+    "ink": 4097,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 17531,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 100768,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-histology-stainer-instrument-pexels-8442034.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 390,
+    "h": 320
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 390,
+   "innerW": 390,
+   "bodyScrollW": 390
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 374,
+   "h1Bottom": 489,
+   "heroBottom": 966,
+   "viewportW": 390,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "ihc-special-stains",
+  "width": 1440,
+  "heroClass": "hero hero-wave-a hero-wc-ihc",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 20542,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 26023,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 353,
+    "h": 61,
+    "rulePx": 1725,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Special Stains"
+  },
+  "wash": {
+   "photoPx": 477366,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-ihc-microscope-section-pexels-9574397.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 880,
+    "h": 880
+   }
+  ],
+  "overlays": [
+   {
+    "cls": "accent-underline hero-squiggle",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+    "opacity": "1",
+    "mix": "normal",
+    "area": 21543
+   }
+  ],
+  "overflow": {
+   "scrollW": 1440,
+   "innerW": 1440,
+   "bodyScrollW": 1440
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 637,
+   "h1Bottom": 400,
+   "heroBottom": 1020,
+   "viewportW": 1440,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "ihc-special-stains",
+  "width": 1200,
+  "heroClass": "hero hero-wave-a hero-wc-ihc",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 15450,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 26171,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 299,
+    "h": 51,
+    "rulePx": 1465,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Special Stains"
+  },
+  "wash": {
+   "photoPx": 422551,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-ihc-microscope-section-pexels-9574397.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 640,
+    "h": 940
+   }
+  ],
+  "overlays": [
+   {
+    "cls": "accent-underline hero-squiggle",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+    "opacity": "1",
+    "mix": "normal",
+    "area": 15240
+   }
+  ],
+  "overflow": {
+   "scrollW": 1200,
+   "innerW": 1200,
+   "bodyScrollW": 1200
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 555,
+   "h1Bottom": 402,
+   "heroBottom": 1080,
+   "viewportW": 1200,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "ihc-special-stains",
+  "width": 1000,
+  "heroClass": "hero hero-wave-a hero-wc-ihc",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 13027,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 26057,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 272,
+    "h": 47,
+    "rulePx": 1330,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Special Stains"
+  },
+  "wash": {
+   "photoPx": 307260,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-ihc-microscope-section-pexels-9574397.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1000,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1000,
+   "innerW": 1000,
+   "bodyScrollW": 1000
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 968,
+   "h1Bottom": 558,
+   "heroBottom": 871,
+   "viewportW": 1000,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "ihc-special-stains",
+  "width": 901,
+  "heroClass": "hero hero-wave-a hero-wc-ihc",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 13058,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 26211,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 145,
+    "h": 47,
+    "rulePx": 695,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   },
+   {
+    "w": 119,
+    "h": 47,
+    "rulePx": 595,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Special Stains"
+  },
+  "wash": {
+   "photoPx": 276851,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-ihc-microscope-section-pexels-9574397.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 901,
+    "h": 380
+   }
+  ],
+  "overlays": [
+   {
+    "cls": "accent-underline hero-squiggle",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+    "opacity": "1",
+    "mix": "normal",
+    "area": 66652
+   }
+  ],
+  "overflow": {
+   "scrollW": 901,
+   "innerW": 901,
+   "bodyScrollW": 901
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 869,
+   "h1Bottom": 601,
+   "heroBottom": 942,
+   "viewportW": 901,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "ihc-special-stains",
+  "width": 768,
+  "heroClass": "hero hero-wave-a hero-wc-ihc",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 13042,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 26118,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 272,
+    "h": 47,
+    "rulePx": 1330,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Special Stains"
+  },
+  "wash": {
+   "photoPx": 236009,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-ihc-microscope-section-pexels-9574397.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 768,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 768,
+   "innerW": 768,
+   "bodyScrollW": 768
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 736,
+   "h1Bottom": 601,
+   "heroBottom": 971,
+   "viewportW": 768,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "ihc-special-stains",
+  "width": 390,
+  "heroClass": "hero hero-wave-a hero-wc-ihc",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 5941,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 25867,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 177,
+    "h": 30,
+    "rulePx": 813,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Special Stains"
+  },
+  "wash": {
+   "photoPx": 100768,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-ihc-microscope-section-pexels-9574397.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 390,
+    "h": 320
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 390,
+   "innerW": 390,
+   "bodyScrollW": 390
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 374,
+   "h1Bottom": 487,
+   "heroBottom": 1108,
+   "viewportW": 390,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "consultations-second-opinions",
+  "width": 1440,
+  "heroClass": "hero hero-wave-a hero-wc-consult",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 24146,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 21559,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 190,
+    "h": 61,
+    "rulePx": 950,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   },
+   {
+    "w": 222,
+    "h": 61,
+    "rulePx": 1075,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Second Opinions"
+  },
+  "wash": {
+   "photoPx": 477366,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-consultations-physicians-conferring-pexels-5452269.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1440,
+    "h": 880
+   }
+  ],
+  "overlays": [
+   {
+    "cls": "accent-underline hero-squiggle",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+    "opacity": "1",
+    "mix": "normal",
+    "area": 69943
+   }
+  ],
+  "overflow": {
+   "scrollW": 1440,
+   "innerW": 1440,
+   "bodyScrollW": 1440
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 637,
+   "h1Bottom": 442,
+   "heroBottom": 1020,
+   "viewportW": 1440,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "consultations-second-opinions",
+  "width": 1200,
+  "heroClass": "hero hero-wave-a hero-wc-consult",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 18194,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 21388,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 161,
+    "h": 51,
+    "rulePx": 805,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   },
+   {
+    "w": 188,
+    "h": 51,
+    "rulePx": 910,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Second Opinions"
+  },
+  "wash": {
+   "photoPx": 422704,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-consultations-physicians-conferring-pexels-5452269.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1200,
+    "h": 940
+   }
+  ],
+  "overlays": [
+   {
+    "cls": "accent-underline hero-squiggle",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+    "opacity": "1",
+    "mix": "normal",
+    "area": 49761
+   }
+  ],
+  "overflow": {
+   "scrollW": 1200,
+   "innerW": 1200,
+   "bodyScrollW": 1200
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 555,
+   "h1Bottom": 440,
+   "heroBottom": 1080,
+   "viewportW": 1200,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "consultations-second-opinions",
+  "width": 1000,
+  "heroClass": "hero hero-wave-a hero-wc-consult",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 15261,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 21598,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 146,
+    "h": 47,
+    "rulePx": 735,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   },
+   {
+    "w": 171,
+    "h": 47,
+    "rulePx": 830,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Second Opinions"
+  },
+  "wash": {
+   "photoPx": 307260,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-consultations-physicians-conferring-pexels-5452269.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1000,
+    "h": 380
+   }
+  ],
+  "overlays": [
+   {
+    "cls": "accent-underline hero-squiggle",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+    "opacity": "1",
+    "mix": "normal",
+    "area": 75147
+   }
+  ],
+  "overflow": {
+   "scrollW": 1000,
+   "innerW": 1000,
+   "bodyScrollW": 1000
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 968,
+   "h1Bottom": 601,
+   "heroBottom": 885,
+   "viewportW": 1000,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "consultations-second-opinions",
+  "width": 901,
+  "heroClass": "hero hero-wave-a hero-wc-consult",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 15276,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 21451,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 326,
+    "h": 47,
+    "rulePx": 1605,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Second Opinions"
+  },
+  "wash": {
+   "photoPx": 276851,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-consultations-physicians-conferring-pexels-5452269.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 901,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 901,
+   "innerW": 901,
+   "bodyScrollW": 901
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 869,
+   "h1Bottom": 601,
+   "heroBottom": 914,
+   "viewportW": 901,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "consultations-second-opinions",
+  "width": 768,
+  "heroClass": "hero hero-wave-a hero-wc-consult",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 15276,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 21451,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 326,
+    "h": 47,
+    "rulePx": 1605,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Second Opinions"
+  },
+  "wash": {
+   "photoPx": 236009,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-consultations-physicians-conferring-pexels-5452269.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 768,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 768,
+   "innerW": 768,
+   "bodyScrollW": 768
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 736,
+   "h1Bottom": 601,
+   "heroBottom": 942,
+   "viewportW": 768,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "consultations-second-opinions",
+  "width": 390,
+  "heroClass": "hero hero-wave-a hero-wc-consult",
+  "elements": [
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 6976,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 21478,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [
+   {
+    "w": 95,
+    "h": 30,
+    "rulePx": 445,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   },
+   {
+    "w": 111,
+    "h": 30,
+    "rulePx": 506,
+    "ruleRows": 5,
+    "sample": [
+     166,
+     77,
+     121
+    ]
+   }
+  ],
+  "auCss": {
+   "backgroundImage": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+   "boxDecorationBreak": "clone",
+   "hasSvg": false,
+   "text": "Second Opinions"
+  },
+  "wash": {
+   "photoPx": 100768,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-consultations-physicians-conferring-pexels-5452269.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 390,
+    "h": 320
+   }
+  ],
+  "overlays": [
+   {
+    "cls": "accent-underline hero-squiggle",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "linear-gradient(rgb(166, 77, 121), rgb(166, 77, 121))",
+    "opacity": "1",
+    "mix": "normal",
+    "area": 17333
+   }
+  ],
+  "overflow": {
+   "scrollW": 390,
+   "innerW": 390,
+   "bodyScrollW": 390
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 374,
+   "h1Bottom": 515,
+   "heroBottom": 1078,
+   "viewportW": 390,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 6,
+  "errors": []
+ },
+ {
+  "slug": "contact",
+  "width": 1440,
+  "heroClass": "hero hero-wave-a hero-wc-contact",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1451,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 16991,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 15231,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 412082,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-contact-lab-bench-pexels-9574327.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 920,
+    "h": 760
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1440,
+   "innerW": 1440,
+   "bodyScrollW": 1440
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 679,
+   "h1Bottom": 443,
+   "heroBottom": 900,
+   "viewportW": 1440,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 7,
+  "errors": []
+ },
+ {
+  "slug": "contact",
+  "width": 1200,
+  "heroClass": "hero hero-wave-a hero-wc-contact",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1451,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 13235,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 15223,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 370435,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-contact-lab-bench-pexels-9574327.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 680,
+    "h": 820
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1200,
+   "innerW": 1200,
+   "bodyScrollW": 1200
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 566,
+   "h1Bottom": 462,
+   "heroBottom": 960,
+   "viewportW": 1200,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 7,
+  "errors": []
+ },
+ {
+  "slug": "contact",
+  "width": 1000,
+  "heroClass": "hero hero-wave-a hero-wc-contact",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1451,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 12078,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 15223,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 307260,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-contact-lab-bench-pexels-9574327.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 1000,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 1000,
+   "innerW": 1000,
+   "bodyScrollW": 1000
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 968,
+   "h1Bottom": 603,
+   "heroBottom": 794,
+   "viewportW": 1000,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 7,
+  "errors": []
+ },
+ {
+  "slug": "contact",
+  "width": 901,
+  "heroClass": "hero hero-wave-a hero-wc-contact",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1451,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 12078,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 15196,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 276851,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-contact-lab-bench-pexels-9574327.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 901,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 901,
+   "innerW": 901,
+   "bodyScrollW": 901
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": true
+  },
+  "crop": {
+   "h1Right": 869,
+   "h1Bottom": 603,
+   "heroBottom": 823,
+   "viewportW": 901,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 7,
+  "errors": []
+ },
+ {
+  "slug": "contact",
+  "width": 768,
+  "heroClass": "hero hero-wave-a hero-wc-contact",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1451,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 12097,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 15301,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 236009,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-contact-lab-bench-pexels-9574327.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 768,
+    "h": 380
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 768,
+   "innerW": 768,
+   "bodyScrollW": 768
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 736,
+   "h1Bottom": 646,
+   "heroBottom": 865,
+   "viewportW": 768,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 7,
+  "errors": []
+ },
+ {
+  "slug": "contact",
+  "width": 390,
+  "heroClass": "hero hero-wave-a hero-wc-contact",
+  "elements": [
+   {
+    "name": "eyebrow",
+    "color": "rgb(116, 27, 71)",
+    "ink": 1451,
+    "onPhoto": 0,
+    "worst": 10.55,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "headline",
+    "color": "rgb(99, 0, 27)",
+    "ink": 7933,
+    "onPhoto": 0,
+    "worst": 13.58,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   },
+   {
+    "name": "lede",
+    "color": "rgb(66, 66, 66)",
+    "ink": 15231,
+    "onPhoto": 0,
+    "worst": 10.05,
+    "worstBg": [
+     255,
+     255,
+     255
+    ],
+    "onPhotoWorst": null,
+    "onPhotoBg": null
+   }
+  ],
+  "underline": [],
+  "auCss": null,
+  "wash": {
+   "photoPx": 100768,
+   "meanDelta": 0,
+   "maxDelta": 0,
+   "meanShift": [
+    0,
+    0,
+    0
+   ]
+  },
+  "masks": [
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--desk",
+    "display": "none",
+    "visible": false,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 94
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 3,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 82
+     },
+     {
+      "cls": "wave-band",
+      "curveCmds": 3,
+      "lineCmds": 2,
+      "fill": "rgb(251, 243, 246)",
+      "len": 107
+     }
+    ]
+   },
+   {
+    "cls": "hero-wave-a-mask hero-wave-a-mask--stack",
+    "display": "block",
+    "visible": true,
+    "paths": [
+     {
+      "cls": "wave-white",
+      "curveCmds": 2,
+      "lineCmds": 2,
+      "fill": "rgb(255, 255, 255)",
+      "len": 79
+     },
+     {
+      "cls": "wave-echo",
+      "curveCmds": 2,
+      "lineCmds": 0,
+      "fill": "none",
+      "len": 57
+     }
+    ]
+   }
+  ],
+  "clipPaths": [],
+  "photoTreat": [
+   {
+    "src": "hero-contact-lab-bench-pexels-9574327.jpg",
+    "filter": "none",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "w": 390,
+    "h": 320
+   }
+  ],
+  "overlays": [],
+  "overflow": {
+   "scrollW": 390,
+   "innerW": 390,
+   "bodyScrollW": 390
+  },
+  "offenders": [],
+  "nav": {
+   "burgerVisible": null,
+   "navVisible": false
+  },
+  "crop": {
+   "h1Right": 374,
+   "h1Bottom": 545,
+   "heroBottom": 863,
+   "viewportW": 390,
+   "overflowsHeroBottom": false,
+   "overflowsRight": false
+  },
+  "focusRules": 7,
+  "errors": []
+ }
+]

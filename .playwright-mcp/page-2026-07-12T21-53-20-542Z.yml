@@ -1,0 +1,267 @@
+- generic [ref=f15e2]:
+  - generic [ref=f15e3]:
+    - generic [ref=f15e4]: Colorado Skin Pathology · Homepage v4 · Decision Board
+    - heading "The four CAP treatments — pick what goes." [level=1] [ref=f15e5]
+    - paragraph [ref=f15e6]:
+      - text: You said
+      - emphasis [ref=f15e7]: “the CAP accredited I don’t like.”
+      - text: There are
+      - strong [ref=f15e8]: four separate CAP treatments
+      - text: on the v4 homepage and we don’t want to guess which one you mean. Every option below is rendered live, so you can look at the real thing instead of a description.
+    - generic [ref=f15e9]:
+      - heading "Audit finding" [level=4] [ref=f15e10]
+      - paragraph [ref=f15e11]:
+        - strong [ref=f15e12]: Your own content document says “CAP” twice.
+        - text: The v4 page says it four times visibly — plus the CAP certification logo. CAP is being shouted louder than you wrote it. That’s a design decision we made, not something your copy asked for, so it is entirely ours to undo.
+      - generic [ref=f15e13]:
+        - generic [ref=f15e14]:
+          - generic [ref=f15e15]: 2×
+          - generic [ref=f15e16]: In your doc
+        - generic [ref=f15e17]:
+          - generic [ref=f15e18]: 4×
+          - generic [ref=f15e19]: On the v4 page
+        - generic [ref=f15e20]:
+          - generic [ref=f15e21]: 1×
+          - generic [ref=f15e22]: Truly locked (client copy)
+    - generic [ref=f15e23]:
+      - heading "Our recommendation, if you just want the short answer" [level=4] [ref=f15e24]
+      - paragraph [ref=f15e25]:
+        - strong [ref=f15e26]: (c) — the black trust bar — is the prime suspect.
+        - text: It is the coldest element left on an otherwise warm white-and-wine page, it carries the CAP logo inverted to stark white, and it is the one place v4 still looks like the v2 you already rejected. Our pick is
+        - strong [ref=f15e27]: C — Option 1
+        - text: (warm blush band, CAP logo in full colour) or
+        - strong [ref=f15e28]: C — Option 2
+        - text: (quiet white credential line) if you want maximum restraint.
+      - paragraph [ref=f15e29]:
+        - text: Pair that with
+        - strong [ref=f15e30]: A — Option 1
+        - text: (drop the hero eyebrow) and
+        - strong [ref=f15e31]: B — Option 2
+        - text: "(drop the floating CAP chip) and the page says CAP exactly as many times as your document does: twice."
+    - generic [ref=f15e32]: "How to reply: just name the letter and the option number — e.g. “A1, B2, C1.” Nothing else needed."
+  - generic [ref=f15e33]:
+    - generic [ref=f15e34]:
+      - generic [ref=f15e35]: a
+      - heading "The hero eyebrow" [level=2] [ref=f15e36]
+      - paragraph [ref=f15e37]:
+        - text: "The small uppercase line sitting above the headline:"
+        - strong [ref=f15e38]: “CAP-Accredited Dermatopathology Laboratory.”
+        - text: This string does
+        - strong [ref=f15e39]: not
+        - text: appear anywhere in your content document — we composed it. Zero content risk in removing it.
+      - generic [ref=f15e40]: Designer-composed · freely removable
+    - generic [ref=f15e41]:
+      - generic [ref=f15e42]:
+        - generic [ref=f15e43]:
+          - generic [ref=f15e44]: Current
+          - generic [ref=f15e45]: "CAP mention #1 of 4. Announces CAP before the headline has even landed."
+        - generic [ref=f15e47]:
+          - generic [ref=f15e48]: CAP-Accredited Dermatopathology Laboratory
+          - heading "Trusted Dermatopathology Laboratory for Diagnostic Confidence" [level=3] [ref=f15e49]
+          - paragraph [ref=f15e50]: Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch…
+          - link "Submit a Case (Physician Portal)" [ref=f15e51] [cursor=pointer]:
+            - /url: "#"
+          - link "Speak With a Pathologist" [ref=f15e52] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=f15e53]:
+        - generic [ref=f15e54]:
+          - generic [ref=f15e55]: Option 1 · Remove it entirely
+          - generic [ref=f15e56]:
+            - text: The headline lands first, unannounced.
+            - emphasis [ref=f15e57]: Nischinto’s hero has no credential line at all — it just states the claim.
+        - generic [ref=f15e59]:
+          - heading "Trusted Dermatopathology Laboratory for Diagnostic Confidence" [level=3] [ref=f15e60]
+          - paragraph [ref=f15e61]: Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch…
+          - link "Submit a Case (Physician Portal)" [ref=f15e62] [cursor=pointer]:
+            - /url: "#"
+          - link "Speak With a Pathologist" [ref=f15e63] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=f15e64]:
+        - generic [ref=f15e65]:
+          - generic [ref=f15e66]: Option 2 · Factual locator
+          - generic [ref=f15e67]:
+            - text: Keeps the eyebrow’s visual role, drops the CAP shout. Pure NAP fact, no new claim.
+            - emphasis [ref=f15e68]: This is what home-hero-a already uses.
+        - generic [ref=f15e70]:
+          - generic [ref=f15e71]: Dermatopathology Laboratory · Highlands Ranch, CO
+          - heading "Trusted Dermatopathology Laboratory for Diagnostic Confidence" [level=3] [ref=f15e72]
+          - paragraph [ref=f15e73]: Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch…
+          - link "Submit a Case (Physician Portal)" [ref=f15e74] [cursor=pointer]:
+            - /url: "#"
+          - link "Speak With a Pathologist" [ref=f15e75] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=f15e76]:
+        - generic [ref=f15e77]:
+          - generic [ref=f15e78]: Option 3 · Lead with independence
+          - generic [ref=f15e79]: Same words as your lede, minus “CAP-accredited.” Independence is the differentiator; accreditation is table stakes.
+        - generic [ref=f15e81]:
+          - generic [ref=f15e82]: Independent Dermatopathology Laboratory
+          - heading "Trusted Dermatopathology Laboratory for Diagnostic Confidence" [level=3] [ref=f15e83]
+          - paragraph [ref=f15e84]: Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch…
+          - link "Submit a Case (Physician Portal)" [ref=f15e85] [cursor=pointer]:
+            - /url: "#"
+          - link "Speak With a Pathologist" [ref=f15e86] [cursor=pointer]:
+            - /url: "#"
+        - paragraph [ref=f15e87]: "Source: home.md line 14 — “an independent, CAP-accredited dermatopathology laboratory”"
+  - generic [ref=f15e88]:
+    - generic [ref=f15e89]:
+      - generic [ref=f15e90]: b
+      - heading "The floating “CAP-Accredited” pill over the hero photo" [level=2] [ref=f15e91]
+      - paragraph [ref=f15e92]:
+        - text: Three floating chips sit on the hero photo. The first one says
+        - strong [ref=f15e93]: “CAP-Accredited.”
+        - text: Those phrases belong to the
+        - emphasis [ref=f15e94]: trust bar
+        - text: in your document — we relocated and duplicated them up into the hero. Freely removable.
+      - generic [ref=f15e95]: Duplicated from the trust bar · freely removable
+    - generic [ref=f15e96]:
+      - generic [ref=f15e97]:
+        - generic [ref=f15e98]:
+          - generic [ref=f15e99]: Current
+          - generic [ref=f15e100]: "CAP mention #2 of 4 (dashed outline). The same phrase then repeats in the trust bar 400px below."
+        - generic [ref=f15e102]:
+          - img "Leica Spectra Stainer at Colorado Skin Pathology" [ref=f15e105]
+          - generic [ref=f15e106]: CAP-Accredited
+          - generic [ref=f15e109]: Board-Certified
+          - generic [ref=f15e112]: First Leica Spectra Stainer in CO
+      - generic [ref=f15e115]:
+        - generic [ref=f15e116]:
+          - generic [ref=f15e117]: Option 1 · Remove all three chips
+          - generic [ref=f15e118]: The photograph carries itself. Every one of these phrases still appears, verbatim, in the trust bar below.
+        - img "Leica Spectra Stainer at Colorado Skin Pathology" [ref=f15e123]
+      - generic [ref=f15e124]:
+        - generic [ref=f15e125]:
+          - generic [ref=f15e126]: Option 2 · Drop the CAP chip only
+          - generic [ref=f15e127]: Keeps the floating-chip device from the reference template, kills the duplicate CAP shout.
+        - generic [ref=f15e129]:
+          - img "Leica Spectra Stainer at Colorado Skin Pathology" [ref=f15e132]
+          - generic [ref=f15e133]: Board-Certified
+          - generic [ref=f15e136]: First Leica Spectra Stainer in CO
+      - generic [ref=f15e139]:
+        - generic [ref=f15e140]:
+          - generic [ref=f15e141]: Option 3 · One chip only — the differentiator
+          - generic [ref=f15e142]: The only chip that actually describes the machine in the photo, and the only claim no competitor can make.
+        - generic [ref=f15e144]:
+          - img "Leica Spectra Stainer at Colorado Skin Pathology" [ref=f15e147]
+          - generic [ref=f15e148]: First Leica Spectra Stainer in CO
+        - paragraph [ref=f15e151]: "Source: home.md line 24 — trust-bar phrases, verbatim"
+  - generic [ref=f15e152]:
+    - generic [ref=f15e153]:
+      - generic [ref=f15e154]: c
+      - heading "The black trust bar" [level=2] [ref=f15e155]
+      - paragraph [ref=f15e156]:
+        - strong [ref=f15e157]: The words in this band are yours, verbatim
+        - text: (home.md line 24 + the tagline on line 26) — they survive untouched in every option below. What is
+        - emphasis [ref=f15e158]: ours
+        - text: ", and fully replaceable, is the"
+        - strong [ref=f15e159]: treatment
+        - text: ": the near-black band, the CAP certificate logo bleached to white by an invert filter, and the layout. This is the coldest element on a warm page."
+      - generic [ref=f15e160]: Prime suspect · copy is law, treatment is ours
+    - generic [ref=f15e161]:
+      - generic [ref=f15e162]:
+        - generic [ref=f15e163]:
+          - generic [ref=f15e164]: Current — cold black band
+          - generic [ref=f15e165]:
+            - text: "CAP mention #3 of 4, plus the CAP logo inverted to stark white."
+            - emphasis [ref=f15e166]: This is the one place v4 still looks like rejected v2.
+        - generic [ref=f15e167]:
+          - generic [ref=f15e168]: ↓ hero ends here ↓
+          - generic [ref=f15e170]:
+            - img "College of American Pathologists accreditation" [ref=f15e172]
+            - generic [ref=f15e173]:
+              - generic [ref=f15e174]: CAP-Accredited Laboratory
+              - generic [ref=f15e176]: Board-Certified Dermatopathologists
+              - generic [ref=f15e178]: First Leica Spectra Stainer Installation in Colorado
+              - generic [ref=f15e180]: Highlands Ranch, CO
+            - generic [ref=f15e181]: “Higher Level of Quality, Higher Level of Trust”
+          - generic [ref=f15e182]: ↑ next section begins ↑
+      - generic [ref=f15e183]:
+        - generic [ref=f15e184]:
+          - generic [ref=f15e185]: Option 1 · Warm blush band, CAP logo in full colour
+          - generic [ref=f15e186]:
+            - text: Same information, zero cold. The certificate reads as a certificate, not a bleached silhouette.
+            - emphasis [ref=f15e187]: Already live in home-hero-a — a proven option.
+        - generic [ref=f15e188]:
+          - generic [ref=f15e189]: ↓ hero ends here ↓
+          - generic [ref=f15e191]:
+            - img "College of American Pathologists accreditation" [ref=f15e193]
+            - generic [ref=f15e194]:
+              - generic [ref=f15e195]: CAP-Accredited Laboratory
+              - generic [ref=f15e197]: Board-Certified Dermatopathologists
+              - generic [ref=f15e199]: First Leica Spectra Stainer Installation in Colorado
+              - generic [ref=f15e201]: Highlands Ranch, CO
+            - generic [ref=f15e202]: “Higher Level of Quality, Higher Level of Trust”
+          - generic [ref=f15e203]: ↑ next section begins ↑
+      - generic [ref=f15e204]:
+        - generic [ref=f15e205]:
+          - generic [ref=f15e206]: Option 2 · Quiet white credential line
+          - generic [ref=f15e207]:
+            - text: No band at all — just a hairline rule and a typographic line.
+            - emphasis [ref=f15e208]: The most restrained, most premium; closest to how the reference templates state credentials.
+        - generic [ref=f15e209]:
+          - generic [ref=f15e210]: ↓ hero ends here ↓
+          - generic [ref=f15e212]:
+            - img "College of American Pathologists accreditation" [ref=f15e214]
+            - generic [ref=f15e216]:
+              - generic [ref=f15e217]: CAP-Accredited Laboratory
+              - generic [ref=f15e219]: Board-Certified Dermatopathologists
+              - generic [ref=f15e221]: First Leica Spectra Stainer Installation in Colorado
+              - generic [ref=f15e223]: Highlands Ranch, CO
+            - generic [ref=f15e225]: “Higher Level of Quality, Higher Level of Trust”
+          - generic [ref=f15e226]: ↑ next section begins ↑
+      - generic [ref=f15e227]:
+        - generic [ref=f15e228]:
+          - generic [ref=f15e229]: Option 3 · Wine band
+          - generic [ref=f15e230]: Keeps the dark, high-contrast anchor the black band was giving the page — but on-palette and warm instead of cold black.
+        - generic [ref=f15e231]:
+          - generic [ref=f15e232]: ↓ hero ends here ↓
+          - generic [ref=f15e234]:
+            - img "College of American Pathologists accreditation" [ref=f15e236]
+            - generic [ref=f15e237]:
+              - generic [ref=f15e238]: CAP-Accredited Laboratory
+              - generic [ref=f15e240]: Board-Certified Dermatopathologists
+              - generic [ref=f15e242]: First Leica Spectra Stainer Installation in Colorado
+              - generic [ref=f15e244]: Highlands Ranch, CO
+            - generic [ref=f15e245]: “Higher Level of Quality, Higher Level of Trust”
+          - generic [ref=f15e246]: ↑ next section begins ↑
+      - generic [ref=f15e247]:
+        - generic [ref=f15e248]:
+          - generic [ref=f15e249]: Option 4 · Remove the band entirely
+          - generic [ref=f15e250]:
+            - text: "The honest minimal option:"
+            - emphasis [ref=f15e251]: no band exists.
+            - text: Your verbatim phrases are re-homed as a quiet credential rail inside the bottom of the hero panel. Nothing is lost but the band.
+        - generic [ref=f15e253]:
+          - heading "Trusted Dermatopathology Laboratory for Diagnostic Confidence" [level=3] [ref=f15e254]
+          - paragraph [ref=f15e255]: Trust is earned in specifics. Colorado Skin Pathology is an independent, CAP-accredited dermatopathology laboratory in Highlands Ranch, serving dermatologists, Mohs surgeons, and referring physicians across the Denver metro and the Front Range.
+          - link "Submit a Case (Physician Portal)" [ref=f15e256] [cursor=pointer]:
+            - /url: "#"
+          - link "Speak With a Pathologist" [ref=f15e257] [cursor=pointer]:
+            - /url: "#"
+          - generic [ref=f15e258]:
+            - img "College of American Pathologists accreditation" [ref=f15e260]
+            - generic [ref=f15e261]:
+              - generic [ref=f15e262]: CAP-Accredited Laboratory
+              - generic [ref=f15e264]: Board-Certified Dermatopathologists
+              - generic [ref=f15e266]: First Leica Spectra Stainer Installation in Colorado
+              - generic [ref=f15e268]: Highlands Ranch, CO
+            - generic [ref=f15e269]: “Higher Level of Quality, Higher Level of Trust”
+        - paragraph [ref=f15e270]: Every option above preserves home.md line 24 and line 26 word for word. Only the band is a designer choice.
+  - generic [ref=f15e271]:
+    - generic [ref=f15e272]:
+      - generic [ref=f15e273]: d
+      - heading "“CAP-accredited” inside the hero lede" [level=2] [ref=f15e274]
+      - paragraph [ref=f15e275]:
+        - text: This one is
+        - strong [ref=f15e276]: your sentence
+        - text: ", from your content document, word for word."
+      - generic [ref=f15e277]: Locked · verbatim client content · no alternatives offered
+    - generic [ref=f15e279]:
+      - paragraph [ref=f15e280]:
+        - text: Trust is earned in specifics. Colorado Skin Pathology is an independent,
+        - mark [ref=f15e281]: CAP-accredited
+        - text: dermatopathology laboratory in Highlands Ranch, serving dermatologists, Mohs surgeons, and referring physicians across the Denver metro and the Front Range.
+      - paragraph [ref=f15e286]:
+        - strong [ref=f15e287]: No alternatives are offered here, and none should be.
+        - text: "This is CAP mention #4 of 4 — and it is one of the two the document actually asks for. Content is law: we do not remove, soften, or reword a sentence you wrote. If CAP is to appear once in the hero, this is the place it earns its keep."
+        - generic [ref=f15e288]: "Source: content/home.md, line 14 — verbatim"

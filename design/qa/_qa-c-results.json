@@ -1,0 +1,1707 @@
+{
+  "results": {
+    "home": {
+      "page": "home",
+      "url": "http://localhost:8899/home.html",
+      "toggleExists": true,
+      "ariaExpandedBefore": "false",
+      "toggleBox": {
+        "x": 333.484375,
+        "y": 54,
+        "width": 44,
+        "height": 44
+      },
+      "ariaExpandedAfterOpen": "true",
+      "panelVisibleAfterOpen": true,
+      "drawerLinks": [
+        {
+          "text": "Home",
+          "href": "home.html"
+        },
+        {
+          "text": "About",
+          "href": "about.html"
+        },
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        },
+        {
+          "text": "Contact",
+          "href": "contact.html"
+        },
+        {
+          "text": "Physician Portal",
+          "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login"
+        },
+        {
+          "text": "Call the Lab",
+          "href": "tel:+13035587090"
+        }
+      ],
+      "subBtnExists": true,
+      "subExpandedBefore": "false",
+      "subExpandedAfter": "true",
+      "subLinks": [
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        }
+      ],
+      "ariaExpandedAfterEsc": "false",
+      "focusReturnedToToggleAfterEsc": true,
+      "focusTrapHolds": true,
+      "tabSequence": [
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        }
+      ],
+      "focusOutlineSample": {
+        "outline": "rgb(166, 77, 121) solid 3px",
+        "outlineWidth": "3px",
+        "boxShadow": "none"
+      },
+      "hashLinks": [
+        {
+          "tag": "A",
+          "cls": null,
+          "href": "#",
+          "text": "Accessibility Statement"
+        }
+      ],
+      "fakeLinkSpans": [],
+      "brokenNavLinks": [],
+      "brokenAnyLinks": [],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Trusted Dermatopathology Laboratory for Diagnostic Confidence"
+        },
+        {
+          "level": 2,
+          "text": "CAP-Accredited Laboratory"
+        },
+        {
+          "level": 2,
+          "text": "Confidence Begins with the Right Dermatopathology Partner"
+        },
+        {
+          "level": 3,
+          "text": "Our Commitment to Dermatology Practices"
+        },
+        {
+          "level": 2,
+          "text": "Specialized Services Designed Around Your Practice"
+        },
+        {
+          "level": 3,
+          "text": "Dermatopathology"
+        },
+        {
+          "level": 3,
+          "text": "Histology Laboratory Services"
+        },
+        {
+          "level": 3,
+          "text": "Immunohistochemistry (IHC)"
+        },
+        {
+          "level": 3,
+          "text": "Consultations & Second Opinions"
+        },
+        {
+          "level": 2,
+          "text": "Focused on More Than a Diagnosis"
+        },
+        {
+          "level": 3,
+          "text": "Specialized Skin Pathology"
+        },
+        {
+          "level": 3,
+          "text": "Physician Leadership"
+        },
+        {
+          "level": 3,
+          "text": "Advanced Laboratory Technology"
+        },
+        {
+          "level": 3,
+          "text": "Clinical Partnership"
+        },
+        {
+          "level": 3,
+          "text": "Comprehensive Diagnostic Support"
+        },
+        {
+          "level": 2,
+          "text": "Supporting Healthcare Providers Across Colorado"
+        },
+        {
+          "level": 2,
+          "text": "Take the Next Step with Colorado Skin Pathology"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Navigate"
+        },
+        {
+          "level": 2,
+          "text": "Physicians"
+        }
+      ],
+      "h1Count": 1,
+      "headingSkips": []
+    },
+    "about": {
+      "page": "about",
+      "url": "http://localhost:8899/about.html",
+      "toggleExists": true,
+      "ariaExpandedBefore": "false",
+      "toggleBox": {
+        "x": 333.484375,
+        "y": 54,
+        "width": 44,
+        "height": 44
+      },
+      "ariaExpandedAfterOpen": "true",
+      "panelVisibleAfterOpen": true,
+      "drawerLinks": [
+        {
+          "text": "Home",
+          "href": "home.html"
+        },
+        {
+          "text": "About",
+          "href": "about.html"
+        },
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        },
+        {
+          "text": "Contact",
+          "href": "contact.html"
+        },
+        {
+          "text": "Physician Portal",
+          "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login"
+        },
+        {
+          "text": "Call the Lab",
+          "href": "tel:+13035587090"
+        }
+      ],
+      "subBtnExists": true,
+      "subExpandedBefore": "false",
+      "subExpandedAfter": "true",
+      "subLinks": [
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        }
+      ],
+      "ariaExpandedAfterEsc": "false",
+      "focusReturnedToToggleAfterEsc": true,
+      "focusTrapHolds": true,
+      "tabSequence": [
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        }
+      ],
+      "focusOutlineSample": {
+        "outline": "rgb(166, 77, 121) solid 3px",
+        "outlineWidth": "3px",
+        "boxShadow": "none"
+      },
+      "hashLinks": [
+        {
+          "tag": "A",
+          "cls": null,
+          "href": "#",
+          "text": "Accessibility Statement"
+        }
+      ],
+      "fakeLinkSpans": [],
+      "brokenNavLinks": [],
+      "brokenAnyLinks": [],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dedicated to Specialized Dermatopathology"
+        },
+        {
+          "level": 2,
+          "text": "Focused Expertise. Meaningful Collaboration."
+        },
+        {
+          "level": 3,
+          "text": "We do this by focusing on:"
+        },
+        {
+          "level": 2,
+          "text": "Built on Precision and Consistency"
+        },
+        {
+          "level": 2,
+          "text": "Laboratory Highlights"
+        },
+        {
+          "level": 2,
+          "text": "Meet Our Leadership"
+        },
+        {
+          "level": 3,
+          "text": "Dr. Hilary Sillik, MD"
+        },
+        {
+          "level": 3,
+          "text": "Dr. Sarolta K. Szabo, MD"
+        },
+        {
+          "level": 2,
+          "text": "Why Colorado Skin Pathology"
+        },
+        {
+          "level": 2,
+          "text": "Take the Next Step with Colorado Skin Pathology"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Navigate"
+        },
+        {
+          "level": 2,
+          "text": "Physicians"
+        }
+      ],
+      "h1Count": 1,
+      "headingSkips": []
+    },
+    "dermatopathology": {
+      "page": "dermatopathology",
+      "url": "http://localhost:8899/dermatopathology.html",
+      "toggleExists": true,
+      "ariaExpandedBefore": "false",
+      "toggleBox": {
+        "x": 333.484375,
+        "y": 54,
+        "width": 44,
+        "height": 44
+      },
+      "ariaExpandedAfterOpen": "true",
+      "panelVisibleAfterOpen": true,
+      "drawerLinks": [
+        {
+          "text": "Home",
+          "href": "home.html"
+        },
+        {
+          "text": "About",
+          "href": "about.html"
+        },
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        },
+        {
+          "text": "Contact",
+          "href": "contact.html"
+        },
+        {
+          "text": "Physician Portal",
+          "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login"
+        },
+        {
+          "text": "Call the Lab",
+          "href": "tel:+13035587090"
+        }
+      ],
+      "subBtnExists": true,
+      "subExpandedBefore": "true",
+      "subExpandedAfter": "false",
+      "subLinks": [
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        }
+      ],
+      "ariaExpandedAfterEsc": "false",
+      "focusReturnedToToggleAfterEsc": true,
+      "focusTrapHolds": true,
+      "tabSequence": [
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        }
+      ],
+      "focusOutlineSample": {
+        "outline": "rgb(166, 77, 121) solid 3px",
+        "outlineWidth": "3px",
+        "boxShadow": "none"
+      },
+      "hashLinks": [
+        {
+          "tag": "A",
+          "cls": null,
+          "href": "#",
+          "text": "Accessibility Statement"
+        }
+      ],
+      "fakeLinkSpans": [],
+      "brokenNavLinks": [],
+      "brokenAnyLinks": [],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dermatopathology"
+        },
+        {
+          "level": 2,
+          "text": "What Colorado Skin Pathology Reads"
+        },
+        {
+          "level": 2,
+          "text": "Pattern Recognition Is Built by Volume Within a Narrow Domain"
+        },
+        {
+          "level": 2,
+          "text": "A Diagnosis You Can Act On"
+        },
+        {
+          "level": 2,
+          "text": "A Board-Certified Dermatopathologist"
+        },
+        {
+          "level": 3,
+          "text": "Dr. Hilary Sillik, MD"
+        },
+        {
+          "level": 2,
+          "text": "How Dermatopathology Connects to the Rest of the Lab"
+        },
+        {
+          "level": 2,
+          "text": "Take the Next Step with Colorado Skin Pathology"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Navigate"
+        },
+        {
+          "level": 2,
+          "text": "Physicians"
+        }
+      ],
+      "h1Count": 1,
+      "headingSkips": []
+    },
+    "histology": {
+      "page": "histology",
+      "url": "http://localhost:8899/histology.html",
+      "toggleExists": true,
+      "ariaExpandedBefore": "false",
+      "toggleBox": {
+        "x": 333.484375,
+        "y": 54,
+        "width": 44,
+        "height": 44
+      },
+      "ariaExpandedAfterOpen": "true",
+      "panelVisibleAfterOpen": true,
+      "drawerLinks": [
+        {
+          "text": "Home",
+          "href": "home.html"
+        },
+        {
+          "text": "About",
+          "href": "about.html"
+        },
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        },
+        {
+          "text": "Contact",
+          "href": "contact.html"
+        },
+        {
+          "text": "Physician Portal",
+          "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login"
+        },
+        {
+          "text": "Call the Lab",
+          "href": "tel:+13035587090"
+        }
+      ],
+      "subBtnExists": true,
+      "subExpandedBefore": "true",
+      "subExpandedAfter": "false",
+      "subLinks": [
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        }
+      ],
+      "ariaExpandedAfterEsc": "false",
+      "focusReturnedToToggleAfterEsc": true,
+      "focusTrapHolds": true,
+      "tabSequence": [
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        }
+      ],
+      "focusOutlineSample": {
+        "outline": "rgb(166, 77, 121) solid 3px",
+        "outlineWidth": "3px",
+        "boxShadow": "none"
+      },
+      "hashLinks": [
+        {
+          "tag": "A",
+          "cls": null,
+          "href": "#",
+          "text": "Accessibility Statement"
+        }
+      ],
+      "fakeLinkSpans": [],
+      "brokenNavLinks": [],
+      "brokenAnyLinks": [],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Histology Laboratory Services"
+        },
+        {
+          "level": 2,
+          "text": "From Specimen to Slide"
+        },
+        {
+          "level": 3,
+          "text": "Processing"
+        },
+        {
+          "level": 3,
+          "text": "Embedding"
+        },
+        {
+          "level": 3,
+          "text": "Sectioning"
+        },
+        {
+          "level": 3,
+          "text": "Staining"
+        },
+        {
+          "level": 2,
+          "text": "Precision Chosen Deliberately, Not Defaulted To"
+        },
+        {
+          "level": 2,
+          "text": "Why Histology Quality Matters"
+        },
+        {
+          "level": 2,
+          "text": "Take the Next Step with Colorado Skin Pathology"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Navigate"
+        },
+        {
+          "level": 2,
+          "text": "Physicians"
+        }
+      ],
+      "h1Count": 1,
+      "headingSkips": []
+    },
+    "ihc-special-stains": {
+      "page": "ihc-special-stains",
+      "url": "http://localhost:8899/ihc-special-stains.html",
+      "toggleExists": true,
+      "ariaExpandedBefore": "false",
+      "toggleBox": {
+        "x": 333.484375,
+        "y": 54,
+        "width": 44,
+        "height": 44
+      },
+      "ariaExpandedAfterOpen": "true",
+      "panelVisibleAfterOpen": true,
+      "drawerLinks": [
+        {
+          "text": "Home",
+          "href": "home.html"
+        },
+        {
+          "text": "About",
+          "href": "about.html"
+        },
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        },
+        {
+          "text": "Contact",
+          "href": "contact.html"
+        },
+        {
+          "text": "Physician Portal",
+          "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login"
+        },
+        {
+          "text": "Call the Lab",
+          "href": "tel:+13035587090"
+        }
+      ],
+      "subBtnExists": true,
+      "subExpandedBefore": "true",
+      "subExpandedAfter": "false",
+      "subLinks": [
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        }
+      ],
+      "ariaExpandedAfterEsc": "false",
+      "focusReturnedToToggleAfterEsc": true,
+      "focusTrapHolds": true,
+      "tabSequence": [
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        }
+      ],
+      "focusOutlineSample": {
+        "outline": "rgb(166, 77, 121) solid 3px",
+        "outlineWidth": "3px",
+        "boxShadow": "none"
+      },
+      "hashLinks": [
+        {
+          "tag": "A",
+          "cls": null,
+          "href": "#",
+          "text": "Accessibility Statement"
+        }
+      ],
+      "fakeLinkSpans": [],
+      "brokenNavLinks": [],
+      "brokenAnyLinks": [],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Immunohistochemistry (IHC) & Special Stains"
+        },
+        {
+          "level": 2,
+          "text": "Two Tools, One Standard"
+        },
+        {
+          "level": 2,
+          "text": "Where Morphology Alone Leaves a Question Open"
+        },
+        {
+          "level": 2,
+          "text": "Every Protocol Verified, Not Assumed"
+        },
+        {
+          "level": 2,
+          "text": "Take the Next Step with Colorado Skin Pathology"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Navigate"
+        },
+        {
+          "level": 2,
+          "text": "Physicians"
+        }
+      ],
+      "h1Count": 1,
+      "headingSkips": []
+    },
+    "consultations-second-opinions": {
+      "page": "consultations-second-opinions",
+      "url": "http://localhost:8899/consultations-second-opinions.html",
+      "toggleExists": true,
+      "ariaExpandedBefore": "false",
+      "toggleBox": {
+        "x": 333.484375,
+        "y": 54,
+        "width": 44,
+        "height": 44
+      },
+      "ariaExpandedAfterOpen": "true",
+      "panelVisibleAfterOpen": true,
+      "drawerLinks": [
+        {
+          "text": "Home",
+          "href": "home.html"
+        },
+        {
+          "text": "About",
+          "href": "about.html"
+        },
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        },
+        {
+          "text": "Contact",
+          "href": "contact.html"
+        },
+        {
+          "text": "Physician Portal",
+          "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login"
+        },
+        {
+          "text": "Call the Lab",
+          "href": "tel:+13035587090"
+        }
+      ],
+      "subBtnExists": true,
+      "subExpandedBefore": "true",
+      "subExpandedAfter": "false",
+      "subLinks": [
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        }
+      ],
+      "ariaExpandedAfterEsc": "false",
+      "focusReturnedToToggleAfterEsc": true,
+      "focusTrapHolds": true,
+      "tabSequence": [
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        }
+      ],
+      "focusOutlineSample": {
+        "outline": "rgb(166, 77, 121) solid 3px",
+        "outlineWidth": "3px",
+        "boxShadow": "none"
+      },
+      "hashLinks": [
+        {
+          "tag": "A",
+          "cls": null,
+          "href": "#",
+          "text": "Accessibility Statement"
+        }
+      ],
+      "fakeLinkSpans": [],
+      "brokenNavLinks": [],
+      "brokenAnyLinks": [],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dermatopathology Consultations & Second Opinions"
+        },
+        {
+          "level": 2,
+          "text": "Cases That Warrant a Second Review"
+        },
+        {
+          "level": 2,
+          "text": "The Diagnosis Doesn't Stop at the Slide"
+        },
+        {
+          "level": 2,
+          "text": "How to Submit a Case for Consultation"
+        },
+        {
+          "level": 2,
+          "text": "Why Send a Consultation to Colorado Skin Pathology"
+        },
+        {
+          "level": 2,
+          "text": "Take the Next Step with Colorado Skin Pathology"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Navigate"
+        },
+        {
+          "level": 2,
+          "text": "Physicians"
+        }
+      ],
+      "h1Count": 1,
+      "headingSkips": []
+    },
+    "contact": {
+      "page": "contact",
+      "url": "http://localhost:8899/contact.html",
+      "toggleExists": true,
+      "ariaExpandedBefore": "false",
+      "toggleBox": {
+        "x": 333.484375,
+        "y": 54,
+        "width": 44,
+        "height": 44
+      },
+      "ariaExpandedAfterOpen": "true",
+      "panelVisibleAfterOpen": true,
+      "drawerLinks": [
+        {
+          "text": "Home",
+          "href": "home.html"
+        },
+        {
+          "text": "About",
+          "href": "about.html"
+        },
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        },
+        {
+          "text": "Contact",
+          "href": "contact.html"
+        },
+        {
+          "text": "Physician Portal",
+          "href": "https://csp.ligolab.com:5001/LigoLabServer/connect/login"
+        },
+        {
+          "text": "Call the Lab",
+          "href": "tel:+13035587090"
+        }
+      ],
+      "subBtnExists": true,
+      "subExpandedBefore": "false",
+      "subExpandedAfter": "true",
+      "subLinks": [
+        {
+          "text": "Dermatopathology",
+          "href": "dermatopathology.html"
+        },
+        {
+          "text": "Histology Laboratory Services",
+          "href": "histology.html"
+        },
+        {
+          "text": "Immunohistochemistry (IHC) & Special Stains",
+          "href": "ihc-special-stains.html"
+        },
+        {
+          "text": "Consultations & Second Opinions",
+          "href": "consultations-second-opinions.html"
+        }
+      ],
+      "ariaExpandedAfterEsc": "false",
+      "focusReturnedToToggleAfterEsc": true,
+      "focusTrapHolds": true,
+      "tabSequence": [
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "nav-toggle",
+          "insidePanel": false,
+          "insideToggle": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "m-services-btn",
+          "insidePanel": true,
+          "insideToggle": false
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "insidePanel": true,
+          "insideToggle": false
+        }
+      ],
+      "focusOutlineSample": {
+        "outline": "rgb(166, 77, 121) solid 3px",
+        "outlineWidth": "3px",
+        "boxShadow": "none"
+      },
+      "hashLinks": [
+        {
+          "tag": "A",
+          "cls": null,
+          "href": "#",
+          "text": "Accessibility Statement"
+        }
+      ],
+      "fakeLinkSpans": [],
+      "brokenNavLinks": [],
+      "brokenAnyLinks": [],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Let's Build a Better Pathology Partnership"
+        },
+        {
+          "level": 2,
+          "text": "Get in Touch"
+        },
+        {
+          "level": 3,
+          "text": "Colorado Skin Pathology"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Navigate"
+        },
+        {
+          "level": 2,
+          "text": "Physicians"
+        }
+      ],
+      "h1Count": 1,
+      "headingSkips": []
+    }
+  },
+  "shellCheck": {
+    "home": {
+      "headerHTML": "<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a href=\"home.html\" class=\"logo\"><img src=\"assets/CoSkinPath-Logo.png\" alt=\"Colorado Skin Pathology\"></a>\n    <nav class=\"main-nav\">\n      <ul>\n        <li><a href=\"home.html\" aria-current=\"page\">Home</a></li>\n        <li><a href=\"about.html\">About</a></li>\n        <li class=\"has-submenu\">\n          <button type=\"button\" class=\"nav-disclosure\" id=\"services-menu-btn\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-controls=\"services-menu\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n          <ul class=\"nav-submenu\" id=\"services-menu\" aria-labelledby=\"services-menu-btn\">\n            <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n            <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n            <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n            <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n          </ul>\n        </li>\n        <li><a href=\"contact.html\">Contact</a></li>\n      </ul>\n    </nav>\n    <div class=\"header-actions\">\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline btn-sm btn-sm-hide\">Call the Lab</a>\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\">Physician Portal</a>\n      <button type=\"button\" class=\"nav-toggle\" id=\"nav-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" aria-label=\"Open main menu\">\n        <svg class=\"icon-open\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 6h18M3 12h18M3 18h18\"></path></svg>\n        <svg class=\"icon-close\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 6l12 12M18 6L6 18\"></path></svg>\n      </button>\n    </div>\n  </div>\n\n  <!-- ============ MOBILE MENU PANEL (<=900px) ============\n       Added 2026-07-13. Below 900px nav.main-nav is display:none and the site had NO\n       header navigation at all. Labels and hrefs are taken VERBATIM from the desktop\n       nav + the header CTAs above — nothing invented, every href resolves to a real\n       file / tel: / portal URL already present in this markup.\n       Real <button> triggers, aria-expanded + aria-controls, Escape to close, focus\n       trapped while open and returned to the hamburger, Services expands on TAP. -->\n  <div class=\"mobile-nav\" id=\"mobile-nav\">\n    <ul>\n      <li><a href=\"home.html\" aria-current=\"page\">Home</a></li>\n      <li><a href=\"about.html\">About</a></li>\n      <li>\n        <button type=\"button\" class=\"m-disclosure\" id=\"m-services-btn\" aria-expanded=\"false\" aria-controls=\"m-services\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n        <ul class=\"m-submenu\" id=\"m-services\" aria-labelledby=\"m-services-btn\">\n          <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n          <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n          <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n          <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n        </ul>\n      </li>\n      <li><a href=\"contact.html\">Contact</a></li>\n    </ul>\n    <div class=\"mobile-nav-cta\">\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme\">Physician Portal</a>\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline\">Call the Lab</a>\n    </div>\n  </div>\n</header>",
+      "footerHTML": "<footer>\n  <div class=\"container\">\n    <div class=\"footer-grid\">\n      <div class=\"footer-logo\">\n        <img src=\"assets/CoSkinPath-Logo-White.png\" alt=\"Colorado Skin Pathology\">\n        <p>Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.</p>\n        <div class=\"footer-social\">\n          <a href=\"https://www.facebook.com/CoSkinPath/\" aria-label=\"Colorado Skin Pathology on Facebook\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z\"></path></svg></a>\n          <a href=\"https://www.linkedin.com/company/colorado-skin-path\" aria-label=\"Colorado Skin Pathology on LinkedIn\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.3 8.75h3.4V21H3.3V8.75zM9.3 8.75h3.25v1.68h.05c.45-.86 1.56-1.77 3.2-1.77 3.42 0 4.05 2.25 4.05 5.18V21h-3.4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.3V8.75z\"></path></svg></a>\n        </div>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Contact</h2>\n        <p>206 W County Line Road, Suite 245<br>Highlands Ranch, CO 80129</p>\n        <p><a href=\"tel:+13035587090\">Phone: 303.558.7090</a><br>\n        Fax: 303.997.2115<br>\n        <a href=\"mailto:lab@coskinpath.com\">lab@coskinpath.com</a></p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Navigate</h2>\n        <p class=\"footer-nav\">\n          <a href=\"home.html\" aria-current=\"page\">Home</a>\n          <a href=\"about.html\">About</a>\n          <span class=\"footer-nav-label\">Services</span>\n          <a href=\"dermatopathology.html\" class=\"footer-subnav\">Dermatopathology</a>\n          <a href=\"histology.html\" class=\"footer-subnav\">Histology Laboratory Services</a>\n          <a href=\"ihc-special-stains.html\" class=\"footer-subnav\">Immunohistochemistry (IHC) &amp; Special Stains</a>\n          <a href=\"consultations-second-opinions.html\" class=\"footer-subnav\">Consultations &amp; Second Opinions</a>\n          <a href=\"contact.html\">Contact</a>\n        </p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Physicians</h2>\n        <p><a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\" style=\"margin-top:4px;\">Physician Portal</a></p>\n      </div>\n    </div>\n    <div class=\"footer-bottom\">\n      <span>© 2026 Colorado Skin Pathology. All rights reserved.</span>\n      <a href=\"#\">Accessibility Statement</a>\n    </div>\n  </div>\n</footer>"
+    },
+    "about": {
+      "headerHTML": "<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a href=\"home.html\" class=\"logo\"><img src=\"assets/CoSkinPath-Logo.png\" alt=\"Colorado Skin Pathology\"></a>\n    <nav class=\"main-nav\">\n      <ul>\n        <li><a href=\"home.html\">Home</a></li>\n        <li><a href=\"about.html\" aria-current=\"page\">About</a></li>\n        <li class=\"has-submenu\">\n          <button type=\"button\" class=\"nav-disclosure\" id=\"services-menu-btn\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-controls=\"services-menu\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n          <ul class=\"nav-submenu\" id=\"services-menu\" aria-labelledby=\"services-menu-btn\">\n            <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n            <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n            <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n            <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n          </ul>\n        </li>\n        <li><a href=\"contact.html\">Contact</a></li>\n      </ul>\n    </nav>\n    <div class=\"header-actions\">\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline btn-sm btn-sm-hide\">Call the Lab</a>\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\">Physician Portal</a>\n      <button type=\"button\" class=\"nav-toggle\" id=\"nav-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" aria-label=\"Open main menu\">\n        <svg class=\"icon-open\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 6h18M3 12h18M3 18h18\"></path></svg>\n        <svg class=\"icon-close\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 6l12 12M18 6L6 18\"></path></svg>\n      </button>\n    </div>\n  </div>\n\n  <!-- ============ MOBILE MENU PANEL (<=900px) ============\n       Added 2026-07-13. Below 900px nav.main-nav is display:none and the site had NO\n       header navigation at all. Labels and hrefs are taken VERBATIM from the desktop\n       nav + the header CTAs above — nothing invented, every href resolves to a real\n       file / tel: / portal URL already present in this markup.\n       Real <button> triggers, aria-expanded + aria-controls, Escape to close, focus\n       trapped while open and returned to the hamburger, Services expands on TAP. -->\n  <div class=\"mobile-nav\" id=\"mobile-nav\">\n    <ul>\n      <li><a href=\"home.html\">Home</a></li>\n      <li><a href=\"about.html\" aria-current=\"page\">About</a></li>\n      <li>\n        <button type=\"button\" class=\"m-disclosure\" id=\"m-services-btn\" aria-expanded=\"false\" aria-controls=\"m-services\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n        <ul class=\"m-submenu\" id=\"m-services\" aria-labelledby=\"m-services-btn\">\n          <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n          <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n          <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n          <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n        </ul>\n      </li>\n      <li><a href=\"contact.html\">Contact</a></li>\n    </ul>\n    <div class=\"mobile-nav-cta\">\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme\">Physician Portal</a>\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline\">Call the Lab</a>\n    </div>\n  </div>\n</header>",
+      "footerHTML": "<footer>\n  <div class=\"container\">\n    <div class=\"footer-grid\">\n      <div class=\"footer-logo\">\n        <img src=\"assets/CoSkinPath-Logo-White.png\" alt=\"Colorado Skin Pathology\">\n        <p>Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.</p>\n        <div class=\"footer-social\">\n          <a href=\"https://www.facebook.com/CoSkinPath/\" aria-label=\"Colorado Skin Pathology on Facebook\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z\"></path></svg></a>\n          <a href=\"https://www.linkedin.com/company/colorado-skin-path\" aria-label=\"Colorado Skin Pathology on LinkedIn\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.3 8.75h3.4V21H3.3V8.75zM9.3 8.75h3.25v1.68h.05c.45-.86 1.56-1.77 3.2-1.77 3.42 0 4.05 2.25 4.05 5.18V21h-3.4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.3V8.75z\"></path></svg></a>\n        </div>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Contact</h2>\n        <p>206 W County Line Road, Suite 245<br>Highlands Ranch, CO 80129</p>\n        <p><a href=\"tel:+13035587090\">Phone: 303.558.7090</a><br>\n        Fax: 303.997.2115<br>\n        <a href=\"mailto:lab@coskinpath.com\">lab@coskinpath.com</a></p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Navigate</h2>\n        <p class=\"footer-nav\">\n          <a href=\"home.html\">Home</a>\n          <a href=\"about.html\" aria-current=\"page\">About</a>\n          <span class=\"footer-nav-label\">Services</span>\n          <a href=\"dermatopathology.html\" class=\"footer-subnav\">Dermatopathology</a>\n          <a href=\"histology.html\" class=\"footer-subnav\">Histology Laboratory Services</a>\n          <a href=\"ihc-special-stains.html\" class=\"footer-subnav\">Immunohistochemistry (IHC) &amp; Special Stains</a>\n          <a href=\"consultations-second-opinions.html\" class=\"footer-subnav\">Consultations &amp; Second Opinions</a>\n          <a href=\"contact.html\">Contact</a>\n        </p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Physicians</h2>\n        <p><a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\" style=\"margin-top:4px;\">Physician Portal</a></p>\n      </div>\n    </div>\n    <div class=\"footer-bottom\">\n      <span>© 2026 Colorado Skin Pathology. All rights reserved.</span>\n      <a href=\"#\">Accessibility Statement</a>\n    </div>\n  </div>\n</footer>"
+    },
+    "dermatopathology": {
+      "headerHTML": "<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a href=\"home.html\" class=\"logo\"><img src=\"assets/CoSkinPath-Logo.png\" alt=\"Colorado Skin Pathology\"></a>\n    <nav class=\"main-nav\">\n      <ul>\n        <li><a href=\"home.html\">Home</a></li>\n        <li><a href=\"about.html\">About</a></li>\n        <li class=\"has-submenu\">\n          <button type=\"button\" class=\"nav-disclosure is-section-current\" id=\"services-menu-btn\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-controls=\"services-menu\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n          <ul class=\"nav-submenu\" id=\"services-menu\" aria-labelledby=\"services-menu-btn\">\n            <li><a href=\"dermatopathology.html\" aria-current=\"page\">Dermatopathology</a></li>\n            <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n            <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n            <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n          </ul>\n        </li>\n        <li><a href=\"contact.html\">Contact</a></li>\n      </ul>\n    </nav>\n    <div class=\"header-actions\">\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline btn-sm btn-sm-hide\">Call the Lab</a>\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\">Physician Portal</a>\n      <button type=\"button\" class=\"nav-toggle\" id=\"nav-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" aria-label=\"Open main menu\">\n        <svg class=\"icon-open\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 6h18M3 12h18M3 18h18\"></path></svg>\n        <svg class=\"icon-close\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 6l12 12M18 6L6 18\"></path></svg>\n      </button>\n    </div>\n  </div>\n\n  <!-- ============ MOBILE MENU PANEL (<=900px) ============\n       Added 2026-07-13. Below 900px nav.main-nav is display:none and the site had NO\n       header navigation at all. Labels and hrefs are taken VERBATIM from the desktop\n       nav + the header CTAs above — nothing invented, every href resolves to a real\n       file / tel: / portal URL already present in this markup.\n       Real <button> triggers, aria-expanded + aria-controls, Escape to close, focus\n       trapped while open and returned to the hamburger, Services expands on TAP. -->\n  <div class=\"mobile-nav\" id=\"mobile-nav\">\n    <ul>\n      <li><a href=\"home.html\">Home</a></li>\n      <li><a href=\"about.html\">About</a></li>\n      <li>\n        <button type=\"button\" class=\"m-disclosure is-section-current\" id=\"m-services-btn\" aria-expanded=\"true\" aria-controls=\"m-services\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n        <ul class=\"m-submenu is-open\" id=\"m-services\" aria-labelledby=\"m-services-btn\">\n          <li><a href=\"dermatopathology.html\" aria-current=\"page\">Dermatopathology</a></li>\n          <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n          <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n          <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n        </ul>\n      </li>\n      <li><a href=\"contact.html\">Contact</a></li>\n    </ul>\n    <div class=\"mobile-nav-cta\">\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme\">Physician Portal</a>\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline\">Call the Lab</a>\n    </div>\n  </div>\n</header>",
+      "footerHTML": "<footer>\n  <div class=\"container\">\n    <div class=\"footer-grid\">\n      <div class=\"footer-logo\">\n        <img src=\"assets/CoSkinPath-Logo-White.png\" alt=\"Colorado Skin Pathology\">\n        <p>Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.</p>\n        <div class=\"footer-social\">\n          <a href=\"https://www.facebook.com/CoSkinPath/\" aria-label=\"Colorado Skin Pathology on Facebook\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z\"></path></svg></a>\n          <a href=\"https://www.linkedin.com/company/colorado-skin-path\" aria-label=\"Colorado Skin Pathology on LinkedIn\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.3 8.75h3.4V21H3.3V8.75zM9.3 8.75h3.25v1.68h.05c.45-.86 1.56-1.77 3.2-1.77 3.42 0 4.05 2.25 4.05 5.18V21h-3.4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.3V8.75z\"></path></svg></a>\n        </div>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Contact</h2>\n        <p>206 W County Line Road, Suite 245<br>Highlands Ranch, CO 80129</p>\n        <p><a href=\"tel:+13035587090\">Phone: 303.558.7090</a><br>\n        Fax: 303.997.2115<br>\n        <a href=\"mailto:lab@coskinpath.com\">lab@coskinpath.com</a></p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Navigate</h2>\n        <p class=\"footer-nav\">\n          <a href=\"home.html\">Home</a>\n          <a href=\"about.html\">About</a>\n          <span class=\"footer-nav-label\">Services</span>\n          <a href=\"dermatopathology.html\" class=\"footer-subnav\" aria-current=\"page\">Dermatopathology</a>\n          <a href=\"histology.html\" class=\"footer-subnav\">Histology Laboratory Services</a>\n          <a href=\"ihc-special-stains.html\" class=\"footer-subnav\">Immunohistochemistry (IHC) &amp; Special Stains</a>\n          <a href=\"consultations-second-opinions.html\" class=\"footer-subnav\">Consultations &amp; Second Opinions</a>\n          <a href=\"contact.html\">Contact</a>\n        </p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Physicians</h2>\n        <p><a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\" style=\"margin-top:4px;\">Physician Portal</a></p>\n      </div>\n    </div>\n    <div class=\"footer-bottom\">\n      <span>© 2026 Colorado Skin Pathology. All rights reserved.</span>\n      <a href=\"#\">Accessibility Statement</a>\n    </div>\n  </div>\n</footer>"
+    },
+    "histology": {
+      "headerHTML": "<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a href=\"home.html\" class=\"logo\"><img src=\"assets/CoSkinPath-Logo.png\" alt=\"Colorado Skin Pathology\"></a>\n    <nav class=\"main-nav\">\n      <ul>\n        <li><a href=\"home.html\">Home</a></li>\n        <li><a href=\"about.html\">About</a></li>\n        <li class=\"has-submenu\">\n          <button type=\"button\" class=\"nav-disclosure is-section-current\" id=\"services-menu-btn\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-controls=\"services-menu\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n          <ul class=\"nav-submenu\" id=\"services-menu\" aria-labelledby=\"services-menu-btn\">\n            <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n            <li><a href=\"histology.html\" aria-current=\"page\">Histology Laboratory Services</a></li>\n            <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n            <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n          </ul>\n        </li>\n        <li><a href=\"contact.html\">Contact</a></li>\n      </ul>\n    </nav>\n    <div class=\"header-actions\">\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline btn-sm btn-sm-hide\">Call the Lab</a>\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\">Physician Portal</a>\n      <button type=\"button\" class=\"nav-toggle\" id=\"nav-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" aria-label=\"Open main menu\">\n        <svg class=\"icon-open\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 6h18M3 12h18M3 18h18\"></path></svg>\n        <svg class=\"icon-close\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 6l12 12M18 6L6 18\"></path></svg>\n      </button>\n    </div>\n  </div>\n\n  <!-- ============ MOBILE MENU PANEL (<=900px) ============\n       Added 2026-07-13. Below 900px nav.main-nav is display:none and the site had NO\n       header navigation at all. Labels and hrefs are taken VERBATIM from the desktop\n       nav + the header CTAs above — nothing invented, every href resolves to a real\n       file / tel: / portal URL already present in this markup.\n       Real <button> triggers, aria-expanded + aria-controls, Escape to close, focus\n       trapped while open and returned to the hamburger, Services expands on TAP. -->\n  <div class=\"mobile-nav\" id=\"mobile-nav\">\n    <ul>\n      <li><a href=\"home.html\">Home</a></li>\n      <li><a href=\"about.html\">About</a></li>\n      <li>\n        <button type=\"button\" class=\"m-disclosure is-section-current\" id=\"m-services-btn\" aria-expanded=\"true\" aria-controls=\"m-services\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n        <ul class=\"m-submenu is-open\" id=\"m-services\" aria-labelledby=\"m-services-btn\">\n          <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n          <li><a href=\"histology.html\" aria-current=\"page\">Histology Laboratory Services</a></li>\n          <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n          <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n        </ul>\n      </li>\n      <li><a href=\"contact.html\">Contact</a></li>\n    </ul>\n    <div class=\"mobile-nav-cta\">\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme\">Physician Portal</a>\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline\">Call the Lab</a>\n    </div>\n  </div>\n</header>",
+      "footerHTML": "<footer>\n  <div class=\"container\">\n    <div class=\"footer-grid\">\n      <div class=\"footer-logo\">\n        <img src=\"assets/CoSkinPath-Logo-White.png\" alt=\"Colorado Skin Pathology\">\n        <p>Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.</p>\n        <div class=\"footer-social\">\n          <a href=\"https://www.facebook.com/CoSkinPath/\" aria-label=\"Colorado Skin Pathology on Facebook\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z\"></path></svg></a>\n          <a href=\"https://www.linkedin.com/company/colorado-skin-path\" aria-label=\"Colorado Skin Pathology on LinkedIn\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.3 8.75h3.4V21H3.3V8.75zM9.3 8.75h3.25v1.68h.05c.45-.86 1.56-1.77 3.2-1.77 3.42 0 4.05 2.25 4.05 5.18V21h-3.4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.3V8.75z\"></path></svg></a>\n        </div>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Contact</h2>\n        <p>206 W County Line Road, Suite 245<br>Highlands Ranch, CO 80129</p>\n        <p><a href=\"tel:+13035587090\">Phone: 303.558.7090</a><br>\n        Fax: 303.997.2115<br>\n        <a href=\"mailto:lab@coskinpath.com\">lab@coskinpath.com</a></p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Navigate</h2>\n        <p class=\"footer-nav\">\n          <a href=\"home.html\">Home</a>\n          <a href=\"about.html\">About</a>\n          <span class=\"footer-nav-label\">Services</span>\n          <a href=\"dermatopathology.html\" class=\"footer-subnav\">Dermatopathology</a>\n          <a href=\"histology.html\" class=\"footer-subnav\" aria-current=\"page\">Histology Laboratory Services</a>\n          <a href=\"ihc-special-stains.html\" class=\"footer-subnav\">Immunohistochemistry (IHC) &amp; Special Stains</a>\n          <a href=\"consultations-second-opinions.html\" class=\"footer-subnav\">Consultations &amp; Second Opinions</a>\n          <a href=\"contact.html\">Contact</a>\n        </p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Physicians</h2>\n        <p><a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\" style=\"margin-top:4px;\">Physician Portal</a></p>\n      </div>\n    </div>\n    <div class=\"footer-bottom\">\n      <span>© 2026 Colorado Skin Pathology. All rights reserved.</span>\n      <a href=\"#\">Accessibility Statement</a>\n    </div>\n  </div>\n</footer>"
+    },
+    "ihc-special-stains": {
+      "headerHTML": "<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a href=\"home.html\" class=\"logo\"><img src=\"assets/CoSkinPath-Logo.png\" alt=\"Colorado Skin Pathology\"></a>\n    <nav class=\"main-nav\">\n      <ul>\n        <li><a href=\"home.html\">Home</a></li>\n        <li><a href=\"about.html\">About</a></li>\n        <li class=\"has-submenu\">\n          <button type=\"button\" class=\"nav-disclosure is-section-current\" id=\"services-menu-btn\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-controls=\"services-menu\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n          <ul class=\"nav-submenu\" id=\"services-menu\" aria-labelledby=\"services-menu-btn\">\n            <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n            <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n            <li><a href=\"ihc-special-stains.html\" aria-current=\"page\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n            <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n          </ul>\n        </li>\n        <li><a href=\"contact.html\">Contact</a></li>\n      </ul>\n    </nav>\n    <div class=\"header-actions\">\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline btn-sm btn-sm-hide\">Call the Lab</a>\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\">Physician Portal</a>\n      <button type=\"button\" class=\"nav-toggle\" id=\"nav-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" aria-label=\"Open main menu\">\n        <svg class=\"icon-open\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 6h18M3 12h18M3 18h18\"></path></svg>\n        <svg class=\"icon-close\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 6l12 12M18 6L6 18\"></path></svg>\n      </button>\n    </div>\n  </div>\n\n  <!-- ============ MOBILE MENU PANEL (<=900px) ============\n       Added 2026-07-13. Below 900px nav.main-nav is display:none and the site had NO\n       header navigation at all. Labels and hrefs are taken VERBATIM from the desktop\n       nav + the header CTAs above — nothing invented, every href resolves to a real\n       file / tel: / portal URL already present in this markup.\n       Real <button> triggers, aria-expanded + aria-controls, Escape to close, focus\n       trapped while open and returned to the hamburger, Services expands on TAP. -->\n  <div class=\"mobile-nav\" id=\"mobile-nav\">\n    <ul>\n      <li><a href=\"home.html\">Home</a></li>\n      <li><a href=\"about.html\">About</a></li>\n      <li>\n        <button type=\"button\" class=\"m-disclosure is-section-current\" id=\"m-services-btn\" aria-expanded=\"true\" aria-controls=\"m-services\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n        <ul class=\"m-submenu is-open\" id=\"m-services\" aria-labelledby=\"m-services-btn\">\n          <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n          <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n          <li><a href=\"ihc-special-stains.html\" aria-current=\"page\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n          <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n        </ul>\n      </li>\n      <li><a href=\"contact.html\">Contact</a></li>\n    </ul>\n    <div class=\"mobile-nav-cta\">\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme\">Physician Portal</a>\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline\">Call the Lab</a>\n    </div>\n  </div>\n</header>",
+      "footerHTML": "<footer>\n  <div class=\"container\">\n    <div class=\"footer-grid\">\n      <div class=\"footer-logo\">\n        <img src=\"assets/CoSkinPath-Logo-White.png\" alt=\"Colorado Skin Pathology\">\n        <p>Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.</p>\n        <div class=\"footer-social\">\n          <a href=\"https://www.facebook.com/CoSkinPath/\" aria-label=\"Colorado Skin Pathology on Facebook\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z\"></path></svg></a>\n          <a href=\"https://www.linkedin.com/company/colorado-skin-path\" aria-label=\"Colorado Skin Pathology on LinkedIn\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.3 8.75h3.4V21H3.3V8.75zM9.3 8.75h3.25v1.68h.05c.45-.86 1.56-1.77 3.2-1.77 3.42 0 4.05 2.25 4.05 5.18V21h-3.4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.3V8.75z\"></path></svg></a>\n        </div>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Contact</h2>\n        <p>206 W County Line Road, Suite 245<br>Highlands Ranch, CO 80129</p>\n        <p><a href=\"tel:+13035587090\">Phone: 303.558.7090</a><br>\n        Fax: 303.997.2115<br>\n        <a href=\"mailto:lab@coskinpath.com\">lab@coskinpath.com</a></p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Navigate</h2>\n        <p class=\"footer-nav\">\n          <a href=\"home.html\">Home</a>\n          <a href=\"about.html\">About</a>\n          <span class=\"footer-nav-label\">Services</span>\n          <a href=\"dermatopathology.html\" class=\"footer-subnav\">Dermatopathology</a>\n          <a href=\"histology.html\" class=\"footer-subnav\">Histology Laboratory Services</a>\n          <a href=\"ihc-special-stains.html\" class=\"footer-subnav\" aria-current=\"page\">Immunohistochemistry (IHC) &amp; Special Stains</a>\n          <a href=\"consultations-second-opinions.html\" class=\"footer-subnav\">Consultations &amp; Second Opinions</a>\n          <a href=\"contact.html\">Contact</a>\n        </p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Physicians</h2>\n        <p><a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\" style=\"margin-top:4px;\">Physician Portal</a></p>\n      </div>\n    </div>\n    <div class=\"footer-bottom\">\n      <span>© 2026 Colorado Skin Pathology. All rights reserved.</span>\n      <a href=\"#\">Accessibility Statement</a>\n    </div>\n  </div>\n</footer>"
+    },
+    "consultations-second-opinions": {
+      "headerHTML": "<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a href=\"home.html\" class=\"logo\"><img src=\"assets/CoSkinPath-Logo.png\" alt=\"Colorado Skin Pathology\"></a>\n    <nav class=\"main-nav\">\n      <ul>\n        <li><a href=\"home.html\">Home</a></li>\n        <li><a href=\"about.html\">About</a></li>\n        <li class=\"has-submenu\">\n          <button type=\"button\" class=\"nav-disclosure is-section-current\" id=\"services-menu-btn\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-controls=\"services-menu\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n          <ul class=\"nav-submenu\" id=\"services-menu\" aria-labelledby=\"services-menu-btn\">\n            <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n            <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n            <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n            <li><a href=\"consultations-second-opinions.html\" aria-current=\"page\">Consultations &amp; Second Opinions</a></li>\n          </ul>\n        </li>\n        <li><a href=\"contact.html\">Contact</a></li>\n      </ul>\n    </nav>\n    <div class=\"header-actions\">\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline btn-sm btn-sm-hide\">Call the Lab</a>\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\">Physician Portal</a>\n      <button type=\"button\" class=\"nav-toggle\" id=\"nav-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" aria-label=\"Open main menu\">\n        <svg class=\"icon-open\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 6h18M3 12h18M3 18h18\"></path></svg>\n        <svg class=\"icon-close\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 6l12 12M18 6L6 18\"></path></svg>\n      </button>\n    </div>\n  </div>\n\n  <!-- ============ MOBILE MENU PANEL (<=900px) ============\n       Added 2026-07-13. Below 900px nav.main-nav is display:none and the site had NO\n       header navigation at all. Labels and hrefs are taken VERBATIM from the desktop\n       nav + the header CTAs above — nothing invented, every href resolves to a real\n       file / tel: / portal URL already present in this markup.\n       Real <button> triggers, aria-expanded + aria-controls, Escape to close, focus\n       trapped while open and returned to the hamburger, Services expands on TAP. -->\n  <div class=\"mobile-nav\" id=\"mobile-nav\">\n    <ul>\n      <li><a href=\"home.html\">Home</a></li>\n      <li><a href=\"about.html\">About</a></li>\n      <li>\n        <button type=\"button\" class=\"m-disclosure is-section-current\" id=\"m-services-btn\" aria-expanded=\"true\" aria-controls=\"m-services\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n        <ul class=\"m-submenu is-open\" id=\"m-services\" aria-labelledby=\"m-services-btn\">\n          <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n          <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n          <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n          <li><a href=\"consultations-second-opinions.html\" aria-current=\"page\">Consultations &amp; Second Opinions</a></li>\n        </ul>\n      </li>\n      <li><a href=\"contact.html\">Contact</a></li>\n    </ul>\n    <div class=\"mobile-nav-cta\">\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme\">Physician Portal</a>\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline\">Call the Lab</a>\n    </div>\n  </div>\n</header>",
+      "footerHTML": "<footer>\n  <div class=\"container\">\n    <div class=\"footer-grid\">\n      <div class=\"footer-logo\">\n        <img src=\"assets/CoSkinPath-Logo-White.png\" alt=\"Colorado Skin Pathology\">\n        <p>Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.</p>\n        <div class=\"footer-social\">\n          <a href=\"https://www.facebook.com/CoSkinPath/\" aria-label=\"Colorado Skin Pathology on Facebook\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z\"></path></svg></a>\n          <a href=\"https://www.linkedin.com/company/colorado-skin-path\" aria-label=\"Colorado Skin Pathology on LinkedIn\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.3 8.75h3.4V21H3.3V8.75zM9.3 8.75h3.25v1.68h.05c.45-.86 1.56-1.77 3.2-1.77 3.42 0 4.05 2.25 4.05 5.18V21h-3.4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.3V8.75z\"></path></svg></a>\n        </div>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Contact</h2>\n        <p>206 W County Line Road, Suite 245<br>Highlands Ranch, CO 80129</p>\n        <p><a href=\"tel:+13035587090\">Phone: 303.558.7090</a><br>\n        Fax: 303.997.2115<br>\n        <a href=\"mailto:lab@coskinpath.com\">lab@coskinpath.com</a></p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Navigate</h2>\n        <p class=\"footer-nav\">\n          <a href=\"home.html\">Home</a>\n          <a href=\"about.html\">About</a>\n          <span class=\"footer-nav-label\">Services</span>\n          <a href=\"dermatopathology.html\" class=\"footer-subnav\">Dermatopathology</a>\n          <a href=\"histology.html\" class=\"footer-subnav\">Histology Laboratory Services</a>\n          <a href=\"ihc-special-stains.html\" class=\"footer-subnav\">Immunohistochemistry (IHC) &amp; Special Stains</a>\n          <a href=\"consultations-second-opinions.html\" class=\"footer-subnav\" aria-current=\"page\">Consultations &amp; Second Opinions</a>\n          <a href=\"contact.html\">Contact</a>\n        </p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Physicians</h2>\n        <p><a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\" style=\"margin-top:4px;\">Physician Portal</a></p>\n      </div>\n    </div>\n    <div class=\"footer-bottom\">\n      <span>© 2026 Colorado Skin Pathology. All rights reserved.</span>\n      <a href=\"#\">Accessibility Statement</a>\n    </div>\n  </div>\n</footer>"
+    },
+    "contact": {
+      "headerHTML": "<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a href=\"home.html\" class=\"logo\"><img src=\"assets/CoSkinPath-Logo.png\" alt=\"Colorado Skin Pathology\"></a>\n    <nav class=\"main-nav\">\n      <ul>\n        <li><a href=\"home.html\">Home</a></li>\n        <li><a href=\"about.html\">About</a></li>\n        <li class=\"has-submenu\">\n          <button type=\"button\" class=\"nav-disclosure\" id=\"services-menu-btn\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-controls=\"services-menu\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n          <ul class=\"nav-submenu\" id=\"services-menu\" aria-labelledby=\"services-menu-btn\">\n            <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n            <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n            <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n            <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n          </ul>\n        </li>\n        <li><a href=\"contact.html\" aria-current=\"page\">Contact</a></li>\n      </ul>\n    </nav>\n    <div class=\"header-actions\">\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline btn-sm btn-sm-hide\">Call the Lab</a>\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\">Physician Portal</a>\n      <button type=\"button\" class=\"nav-toggle\" id=\"nav-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" aria-label=\"Open main menu\">\n        <svg class=\"icon-open\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 6h18M3 12h18M3 18h18\"></path></svg>\n        <svg class=\"icon-close\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 6l12 12M18 6L6 18\"></path></svg>\n      </button>\n    </div>\n  </div>\n\n  <!-- ============ MOBILE MENU PANEL (<=900px) ============\n       Added 2026-07-13. Below 900px nav.main-nav is display:none and the site had NO\n       header navigation at all. Labels and hrefs are taken VERBATIM from the desktop\n       nav + the header CTAs above — nothing invented, every href resolves to a real\n       file / tel: / portal URL already present in this markup.\n       Real <button> triggers, aria-expanded + aria-controls, Escape to close, focus\n       trapped while open and returned to the hamburger, Services expands on TAP. -->\n  <div class=\"mobile-nav\" id=\"mobile-nav\">\n    <ul>\n      <li><a href=\"home.html\">Home</a></li>\n      <li><a href=\"about.html\">About</a></li>\n      <li>\n        <button type=\"button\" class=\"m-disclosure\" id=\"m-services-btn\" aria-expanded=\"false\" aria-controls=\"m-services\">Services<svg class=\"chev\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2 4.5 6 8.5 10 4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n        <ul class=\"m-submenu\" id=\"m-services\" aria-labelledby=\"m-services-btn\">\n          <li><a href=\"dermatopathology.html\">Dermatopathology</a></li>\n          <li><a href=\"histology.html\">Histology Laboratory Services</a></li>\n          <li><a href=\"ihc-special-stains.html\">Immunohistochemistry (IHC) &amp; Special Stains</a></li>\n          <li><a href=\"consultations-second-opinions.html\">Consultations &amp; Second Opinions</a></li>\n        </ul>\n      </li>\n      <li><a href=\"contact.html\" aria-current=\"page\">Contact</a></li>\n    </ul>\n    <div class=\"mobile-nav-cta\">\n      <a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme\">Physician Portal</a>\n      <a href=\"tel:+13035587090\" class=\"btn btn-outline\">Call the Lab</a>\n    </div>\n  </div>\n</header>",
+      "footerHTML": "<footer>\n  <div class=\"container\">\n    <div class=\"footer-grid\">\n      <div class=\"footer-logo\">\n        <img src=\"assets/CoSkinPath-Logo-White.png\" alt=\"Colorado Skin Pathology\">\n        <p>Independent, CAP-accredited dermatopathology laboratory serving Denver-area referring physicians.</p>\n        <div class=\"footer-social\">\n          <a href=\"https://www.facebook.com/CoSkinPath/\" aria-label=\"Colorado Skin Pathology on Facebook\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z\"></path></svg></a>\n          <a href=\"https://www.linkedin.com/company/colorado-skin-path\" aria-label=\"Colorado Skin Pathology on LinkedIn\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.3 8.75h3.4V21H3.3V8.75zM9.3 8.75h3.25v1.68h.05c.45-.86 1.56-1.77 3.2-1.77 3.42 0 4.05 2.25 4.05 5.18V21h-3.4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.3V8.75z\"></path></svg></a>\n        </div>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Contact</h2>\n        <p>206 W County Line Road, Suite 245<br>Highlands Ranch, CO 80129</p>\n        <p><a href=\"tel:+13035587090\">Phone: 303.558.7090</a><br>\n        Fax: 303.997.2115<br>\n        <a href=\"mailto:lab@coskinpath.com\">lab@coskinpath.com</a></p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Navigate</h2>\n        <p class=\"footer-nav\">\n          <a href=\"home.html\">Home</a>\n          <a href=\"about.html\">About</a>\n          <span class=\"footer-nav-label\">Services</span>\n          <a href=\"dermatopathology.html\" class=\"footer-subnav\">Dermatopathology</a>\n          <a href=\"histology.html\" class=\"footer-subnav\">Histology Laboratory Services</a>\n          <a href=\"ihc-special-stains.html\" class=\"footer-subnav\">Immunohistochemistry (IHC) &amp; Special Stains</a>\n          <a href=\"consultations-second-opinions.html\" class=\"footer-subnav\">Consultations &amp; Second Opinions</a>\n          <a href=\"contact.html\" aria-current=\"page\">Contact</a>\n        </p>\n      </div>\n      <div>\n        <h2 class=\"footer-col-title\">Physicians</h2>\n        <p><a href=\"https://csp.ligolab.com:5001/LigoLabServer/connect/login\" class=\"btn btn-theme btn-sm\" style=\"margin-top:4px;\">Physician Portal</a></p>\n      </div>\n    </div>\n    <div class=\"footer-bottom\">\n      <span>© 2026 Colorado Skin Pathology. All rights reserved.</span>\n      <a href=\"#\">Accessibility Statement</a>\n    </div>\n  </div>\n</footer>"
+    }
+  },
+  "logoCheck": {
+    "900": {
+      "box": {
+        "x": 32,
+        "y": 60,
+        "width": 176.546875,
+        "height": 60
+      },
+      "cs": {
+        "height": "60px",
+        "width": "176.547px",
+        "flex": "0 0 auto"
+      }
+    },
+    "901": {
+      "box": {
+        "x": 32,
+        "y": 60,
+        "width": 176.546875,
+        "height": 60
+      },
+      "cs": {
+        "height": "60px",
+        "width": "176.547px",
+        "flex": "0 0 auto"
+      }
+    },
+    "902": {
+      "box": {
+        "x": 32,
+        "y": 60,
+        "width": 176.546875,
+        "height": 60
+      },
+      "cs": {
+        "height": "60px",
+        "width": "176.547px",
+        "flex": "0 0 auto"
+      }
+    }
+  }
+}

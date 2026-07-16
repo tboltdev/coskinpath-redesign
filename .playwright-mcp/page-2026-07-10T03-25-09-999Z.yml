@@ -1,0 +1,173 @@
+- generic [active]:
+  - generic [ref=f21e1]:
+    - banner [ref=f21e2]:
+      - navigation [ref=f21e4]:
+        - link [ref=f21e5] [cursor=pointer]:
+          - /url: index.html
+          - figure [ref=f21e6]:
+            - img "logo-icon" [ref=f21e7]
+        - list [ref=f21e9]:
+          - listitem [ref=f21e10]:
+            - link "Home" [ref=f21e11] [cursor=pointer]:
+              - /url: index.html
+          - listitem [ref=f21e12]:
+            - link "About" [ref=f21e13] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=f21e14]:
+            - link "Services" [ref=f21e15] [cursor=pointer]:
+              - /url: services.html
+          - listitem [ref=f21e16]:
+            - button "Pages" [ref=f21e17] [cursor=pointer]
+          - listitem [ref=f21e18]:
+            - button "Blog" [ref=f21e19] [cursor=pointer]
+          - listitem [ref=f21e20]:
+            - link "Pricing" [ref=f21e21] [cursor=pointer]:
+              - /url: pricing.html
+        - list [ref=f21e23]:
+          - listitem [ref=f21e24]:
+            - figure [ref=f21e25]:
+              - img "image" [ref=f21e26]
+            - link "+5689 2589 6325" [ref=f21e27] [cursor=pointer]:
+              - /url: tel:+568925896325
+          - listitem [ref=f21e29]:
+            - link [ref=f21e30] [cursor=pointer]:
+              - /url: contact.html
+              - text: Contact Us
+              - img "up-right-arrow" [ref=f21e32]
+    - generic [ref=f21e35]:
+      - generic [ref=f21e36]:
+        - figure:
+          - img "vector" [ref=f21e37]
+        - generic [ref=f21e38]:
+          - generic [ref=f21e39]: 24/7 Service Avaialble
+          - heading "Accurate Testing. Reliable Results." [level=1] [ref=f21e40]
+          - paragraph [ref=f21e41]: Trusted, Certified & Accurate Results for Medical & Environmental Analysis.
+          - link [ref=f21e42] [cursor=pointer]:
+            - /url: login.html
+            - text: Get a Test
+            - img "up-right-arrow" [ref=f21e44]
+          - link [ref=f21e45] [cursor=pointer]:
+            - /url: services.html
+            - text: View Services
+            - img "up-right-arrow" [ref=f21e47]
+        - generic [ref=f21e48]:
+          - link [ref=f21e50] [cursor=pointer]:
+            - /url: https://video-previews.elements.envatousercontent.com/9719cd1d-e687-4a9a-ab2b-368674345304/watermarked_preview/watermarked_preview.mp4
+            - figure [ref=f21e52]:
+              - img "video-icon" [ref=f21e53]
+          - generic [ref=f21e54]:
+            - generic [ref=f21e55]:
+              - img "icon" [ref=f21e56]
+              - img "icon" [ref=f21e57]
+              - img "icon" [ref=f21e58]
+              - img "icon" [ref=f21e59]
+            - generic [ref=f21e60]:
+              - generic [ref=f21e61]: "2"
+              - generic [ref=f21e62]: k
+              - superscript [ref=f21e63]: +
+              - generic [ref=f21e64]: Happy clients with positive reviews.
+      - generic:
+        - generic [ref=f21e65]:
+          - generic [ref=f21e66]: 
+          - text: Blood Test
+        - generic [ref=f21e67]:
+          - generic [ref=f21e68]: 
+          - text: Medical Test
+        - generic [ref=f21e69]:
+          - generic [ref=f21e70]: 
+          - text: Diabetes Test
+      - link [ref=f21e72] [cursor=pointer]:
+        - /url: "#about"
+        - figure [ref=f21e73]:
+          - img "image" [ref=f21e74]
+  - generic [ref=f21e78]:
+    - generic [ref=f21e79]: About Us
+    - heading "Delivering Trusted Laboratory Testing Through Scientific Expertise." [level=2] [ref=f21e80]
+  - generic [ref=f21e83]:
+    - figure:
+      - img "vector" [ref=f21e84]
+  - generic [ref=f21e98]:
+    - figure:
+      - img "vector" [ref=f21e99]
+  - generic [ref=f21e111]:
+    - figure:
+      - img "vector" [ref=f21e112]
+  - generic [ref=f21e127]:
+    - figure:
+      - img "vector" [ref=f21e128]
+    - figure:
+      - img "vector" [ref=f21e129]
+    - generic [ref=f21e130]:
+      - generic [ref=f21e132]:
+        - generic [ref=f21e134]:
+          - link [ref=f21e135] [cursor=pointer]:
+            - /url: ./index.html
+            - figure [ref=f21e136]:
+              - img "image" [ref=f21e137]
+          - paragraph [ref=f21e138]: Subscribe to Our Newsletter For Latest Updates.
+          - generic [ref=f21e139]:
+            - generic [ref=f21e140]:
+              - textbox "Enter Email Address" [ref=f21e141]
+              - button [ref=f21e142] [cursor=pointer]:
+                - text: Subscribe
+                - img "up-right-arrow" [ref=f21e144]
+            - generic [ref=f21e146] [cursor=pointer]:
+              - text: I agree to the
+              - link "Privacy Policy" [ref=f21e147]:
+                - /url: privacy-policy.html
+              - text: .
+        - generic [ref=f21e149]:
+          - heading "Navigation" [level=6] [ref=f21e150]
+          - list [ref=f21e151]:
+            - listitem [ref=f21e152]:
+              - generic [ref=f21e153]: 
+              - link "Home" [ref=f21e154] [cursor=pointer]:
+                - /url: index.html
+            - listitem [ref=f21e155]:
+              - generic [ref=f21e156]: 
+              - link "About" [ref=f21e157] [cursor=pointer]:
+                - /url: about.html
+            - listitem [ref=f21e158]:
+              - generic [ref=f21e159]: 
+              - link "Services" [ref=f21e160] [cursor=pointer]:
+                - /url: services.html
+            - listitem [ref=f21e161]:
+              - generic [ref=f21e162]: 
+              - link "Pricing" [ref=f21e163] [cursor=pointer]:
+                - /url: pricing.html
+            - listitem [ref=f21e164]:
+              - generic [ref=f21e165]: 
+              - link "Blog" [ref=f21e166] [cursor=pointer]:
+                - /url: blog.html
+        - generic [ref=f21e168]:
+          - heading "Contact Info" [level=6] [ref=f21e169]
+          - list [ref=f21e170]:
+            - listitem [ref=f21e171]:
+              - generic [ref=f21e172]: 
+              - link "+61 3 8376 6284" [ref=f21e173] [cursor=pointer]:
+                - /url: tel:+61383766284
+            - listitem [ref=f21e174]:
+              - generic [ref=f21e175]: 
+              - link "Info@helixis.com" [ref=f21e176] [cursor=pointer]:
+                - /url: mailto:Info@helixis.com
+            - listitem [ref=f21e177]:
+              - generic [ref=f21e178]: 
+              - link "551 Swanston Street, Melbourne Victoria 3053 Australia" [ref=f21e179] [cursor=pointer]:
+                - /url: https://maps.app.goo.gl/4914bKV6VTJbfvPd7
+            - listitem [ref=f21e180]:
+              - generic [ref=f21e181]: 
+              - paragraph [ref=f21e182]: "Mon - Sat: 9:00 am to 6:00 pm"
+        - generic [ref=f21e184]:
+          - heading "Follow Us" [level=6] [ref=f21e185]
+          - list [ref=f21e186]:
+            - listitem [ref=f21e187]:
+              - link "" [ref=f21e188] [cursor=pointer]:
+                - /url: https://www.facebook.com/
+            - listitem [ref=f21e190]:
+              - link [ref=f21e191] [cursor=pointer]:
+                - /url: https://instagram.com/
+                - generic [ref=f21e192]: 
+            - listitem [ref=f21e193]:
+              - link "" [ref=f21e194] [cursor=pointer]:
+                - /url: https://www.linkedin.com/
+      - paragraph [ref=f21e197]: Copyright © 2025 Helixis. All Rights Reserved.
