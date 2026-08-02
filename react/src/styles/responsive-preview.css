@@ -1,251 +1,71 @@
-/* Floating responsive previewer — STAGING ONLY (import.meta.env.DEV-gated in
-   the component; also stripped from production because Vite tree-shakes the
-   dead branch). Adapted from the canonical reference in
-   a-american-self-storage/react/src/components/ResponsivePreview.jsx and its
-   site.css, restyled with this project's own font tokens instead of that
-   project's --font-heading/--font-body. */
+/* Responsive-preview dev tool — Thunderbolt palette (dark surface dock, electric-blue active).
+   Stripped from production via the import.meta.env.DEV guard in the component.
+   Draggable dock (grab the handle) + collapsible; position saved to localStorage. */
 .rp-dock {
-  position: fixed;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-  /* The dock's slot in the staging-chrome z-band: BELOW the review UI surfaces
-     (popover, drawer, controls) and ABOVE the review page-annotation layer (pins,
-     boxes, capture sheet). The band is defined and fully explained in
-     src/review/review.css — read that before changing this number; the literal
-     here is only a var() fallback in case review.css never loads.
-     Do NOT raise this above .rc-popover: that is the exact bug this replaced —
-     the dock outranked open comment threads and click-jacked them at the right
-     edge. Do NOT lower it under .rc-capture either: the capture sheet is a
-     full-viewport click catcher and would swallow every button in this dock the
-     moment review mode turns on. Overlap with the review drawer is resolved by
-     MOVING the dock (ResponsivePreview's body.rc-panel-open handling), never by
-     restacking it. */
-  z-index: var(--z-rp-dock, 950000);
-  transition: right 0.16s ease, left 0.16s ease;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  background: rgba(10, 0, 0, 0.88);
-  padding: 8px;
-  border-radius: 10px 0 0 10px;
-  box-shadow: 0 10px 30px rgba(10, 0, 0, 0.35);
+  position: fixed; right: 0; top: 50%; transform: translateY(-50%);
+  z-index: 99998; display: flex; flex-direction: column; gap: 4px;
+  background: rgba(20, 25, 37, 0.96); padding: 8px; border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  font-family: 'Albert Sans', system-ui, sans-serif;
 }
 .rp-dock__handle {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  cursor: move;
-  user-select: none;
-  touch-action: none;
-  padding: 2px 2px 6px;
-  margin-bottom: 4px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex; align-items: center; gap: 6px; cursor: move; user-select: none; touch-action: none;
+  padding: 2px 2px 6px; margin-bottom: 4px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
-.rp-dock__grip {
-  color: #fff;
-  opacity: 0.45;
-  font-size: 12px;
-  line-height: 1;
-}
+.rp-dock__grip { color: #fff; opacity: 0.4; font-size: 12px; line-height: 1; }
 .rp-dock__title {
-  color: #fff;
-  font-family: 'Lato', sans-serif;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  opacity: 0.75;
+  color: #F4F6FB; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.8;
 }
 .rp-dock__collapse {
-  margin-left: auto;
-  background: transparent;
-  border: none;
-  color: #fff;
-  opacity: 0.7;
-  cursor: pointer;
-  font-size: 11px;
-  line-height: 1;
-  padding: 2px 4px;
-  border-radius: 4px;
+  margin-left: auto; background: transparent; border: none; color: #9AA4B8; opacity: 0.8;
+  cursor: pointer; font-size: 11px; line-height: 1; padding: 2px 4px; border-radius: 4px;
 }
-.rp-dock__collapse:hover {
-  opacity: 1;
-  background: rgba(255, 255, 255, 0.12);
-}
+.rp-dock__collapse:hover { opacity: 1; color: #00B1EE; background: rgba(0, 177, 238, 0.12); }
 .rp-btn {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid transparent;
-  color: #fff;
-  border-radius: 6px;
-  padding: 6px 10px;
-  cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 1px;
+  background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1); color: #9AA4B8;
+  padding: 7px 10px; border-radius: 6px; cursor: pointer; min-width: 84px;
+  font-family: inherit; transition: background 0.15s, border-color 0.15s, color 0.15s;
 }
-.rp-btn:hover {
-  background: rgba(255, 255, 255, 0.16);
-}
-.rp-btn.is-active {
-  background: #741b47;
-  border-color: #fff;
-}
-.rp-btn__label {
-  font-size: 12px;
-  font-weight: 700;
-}
-.rp-btn__sub {
-  font-size: 10px;
-  opacity: 0.8;
-}
+.rp-btn:hover { background: rgba(0, 177, 238, 0.12); color: #F4F6FB; border-color: rgba(0, 177, 238, 0.3); }
+.rp-btn.is-active { background: #00B1EE; border-color: #00B1EE; color: #fff; }
+.rp-btn.is-active .rp-btn__sub { opacity: 0.85; }
+.rp-btn__label { font-size: 12px; font-weight: 700; }
+.rp-btn__sub { font-family: 'JetBrains Mono', monospace; font-size: 10px; opacity: 0.7; }
+
 .rp-overlay {
-  position: fixed;
-  inset: 0;
-  /* Top of the staging-chrome z-band — above the review layer. Safe because the
-     review chrome is display:none'd while a preview is open (rules at the foot
-     of this file), so it is never a live layer trapped underneath. */
-  z-index: var(--z-rp-overlay, 2000000);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(8, 20, 30, 0.86);
-  backdrop-filter: blur(3px);
-  padding: 20px;
-  overflow: auto;
-  /* Don't chain a spent scroll out to the (locked) page behind. */
-  overscroll-behavior: contain;
+  position: fixed; inset: 0; z-index: 99999; display: flex; align-items: center; justify-content: center;
+  background: rgba(11, 14, 20, 0.88); backdrop-filter: blur(4px); padding: 20px; overflow: auto;
+  font-family: 'Albert Sans', system-ui, sans-serif;
 }
-.rp-stage {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  margin: auto;
-}
-/* Programmatic focus target when the modal opens (tabindex="-1"); it is a
-   container, not a control, so it must not draw a focus ring. */
-.rp-stage:focus {
-  outline: none;
-}
-
-/* Scroll lock: the page must not scroll under the modal. Set on <html> by
-   ResponsivePreview while a device preview is open; the exact scroll offset is
-   restored on close, and the vanished scrollbar's width is added back as body
-   padding so the page behind the backdrop does not reflow.
-
-   The ROOT SCROLLER ONLY. Do not add `html.rp-scroll-lock body` to this rule: an
-   `overflow: hidden` body becomes its own scroll container, which collapses the
-   document's scrollable extent (measured: a page scrolled to 1500px clamps to
-   ~180px the instant the lock goes on) and yanks the page out from under the
-   backdrop. Hiding the root's overflow is what stops wheel/touch/keys, and it
-   leaves scrollTop exactly where it was. */
-html.rp-scroll-lock {
-  overflow: hidden !important;
-}
-.rp-bar {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  color: #fff;
-  font-family: 'Roboto', sans-serif;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-.rp-bar__name {
-  font-family: 'Raleway', sans-serif;
-  font-weight: 700;
-  font-size: 15px;
-}
-.rp-bar__dims {
-  font-size: 13px;
-  opacity: 0.8;
-}
+.rp-stage { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: auto; }
+.rp-bar { display: flex; align-items: center; gap: 16px; color: #F4F6FB; flex-wrap: wrap; justify-content: center; }
+.rp-bar__name { font-weight: 700; font-size: 15px; }
+.rp-bar__dims { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA4B8; }
 .rp-bar__btn {
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  color: #fff;
-  padding: 6px 12px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 13px;
+  background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18); color: #F4F6FB;
+  padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; font-family: inherit;
 }
-.rp-bar__btn:hover {
-  background: #741b47;
-  border-color: transparent;
-}
-/* Fit-to-window wrapper: carries the SCALED layout box so the overlay never has
-   to scroll. .rp-device is transform-scaled inside it from its top-left corner —
-   a transform does not affect layout, hence this wrapper. */
-.rp-device-fit {
-  flex-shrink: 0;
-}
+.rp-bar__btn:hover { background: #00B1EE; border-color: transparent; color: #fff; }
 .rp-device {
-  /* content-box so width/height describe the IFRAME's true viewport (768 x 1024,
-     etc.) and the 10px bezel sits outside it — with border-box the frame would
-     silently steal 20px from the simulated viewport and the media queries would lie. */
-  box-sizing: content-box;
-  transform-origin: top left;
-  flex-shrink: 0;
-  background: #fff;
-  border: 10px solid #0a0000;
-  border-radius: 28px;
-  overflow: hidden;
-  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  flex-shrink: 0; background: #0B0E14; border: 10px solid #0B0E14; border-radius: 28px; overflow: hidden;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
 }
-.rp-frame {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-  background: #fff;
-}
+.rp-frame { width: 100%; height: 100%; border: 0; display: block; background: #0B0E14; }
 
-/* COSMETIC ONLY — NOT the safety mechanism. Read this before adding a selector.
-   While a device preview is open, the parent document's staging chrome is stranded
-   behind the overlay backdrop (--z-rp-overlay) and would only duplicate the live
-   widget rendered inside the device iframe, so we hide the fixed-position pieces
-   rather than leave ghosts the reviewer can half-see through the blur.
+/* Inside the preview iframe: hide scrollbars but keep scrolling working. */
+html.rp-frame-doc { scrollbar-width: none; -ms-overflow-style: none; }
+html.rp-frame-doc::-webkit-scrollbar { width: 0; height: 0; display: none; }
+html.rp-frame-doc body { scrollbar-width: none; -ms-overflow-style: none; }
+html.rp-frame-doc body::-webkit-scrollbar { width: 0; height: 0; display: none; }
 
-   What this list does NOT do is make the preview safe. That job belongs to the
-   modal barrier in ResponsivePreview.tsx, which marks every child of <body> except
-   the overlay's host `inert` — covering the pins, boxes, popover, panel, dock AND
-   the site's own links, including surfaces added long after this file was written.
-   This list once WAS the safety mechanism, and it failed exactly the way a list
-   fails: it named six classes and silently missed the review page-marks layer and
-   the popover, leaving a keyboard-reachable, fully invisible Delete on a client's
-   comment behind an 86%-opaque backdrop.
-
-   So: if a new surface shows through the backdrop, adding it here is fine — it is a
-   cosmetic touch-up. If a new surface is FOCUSABLE behind the backdrop, `inert`
-   already handled it and this file is the wrong place to look. Never re-promote
-   this list into a security boundary. */
-body.rp-preview-open .rc-controls,
-body.rp-preview-open .rc-brandbar,
-body.rp-preview-open .rc-mode-hint,
-body.rp-preview-open .rc-capture,
-body.rp-preview-open .rc-panel,
-body.rp-preview-open .rp-dock {
-  display: none !important;
-}
-
-/* Inside the preview iframe: hide the scrollbars but keep scrolling working. */
-html.rp-frame-doc {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-html.rp-frame-doc::-webkit-scrollbar {
-  width: 0;
-  height: 0;
-  display: none;
-}
-html.rp-frame-doc body {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-html.rp-frame-doc body::-webkit-scrollbar {
-  width: 0;
-  height: 0;
-  display: none;
+/* On an ACTUAL touch device (real phone / tablet) you are already viewing the
+   site at the device's true size, so the responsive previewer is pointless —
+   hide the dock entirely. `(hover: none) and (pointer: coarse)` targets real
+   phones/tablets while leaving desktops (and touch-laptops that also have a
+   mouse) untouched, so previewing on a desktop is unaffected. Inside the preview
+   iframe the component already returns null. */
+@media (hover: none) and (pointer: coarse) {
+  .rp-dock { display: none; }
 }

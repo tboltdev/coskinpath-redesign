@@ -20,5 +20,14 @@ export default defineConfig({
   // strictPort so a tunnel stays stable across dev-server restarts. allowedHosts
   // lets a Cloudflare quick-tunnel host reach the dev server for team review (Vite
   // blocks unknown Hosts by default — anti DNS-rebinding; localhost always works).
-  server: { port: 5179, strictPort: true, allowedHosts: ['.trycloudflare.com'] },
+  //
+  // '.tbolt.ai' / '.nip.io' are the permanent review URLs, where Apache on this box
+  // terminates TLS for coskinpath.tbolt.ai (and the older coskinpath.50-28-114-10.nip.io)
+  // and reverse-proxies here. Those hostnames survive a reboot, so a link handed to a
+  // client keeps working. They are listed defensively: Apache runs with the default
+  // ProxyPreserveHost Off, so Vite actually receives "Host: [::1]:5179" — an IP
+  // literal, which allowedHosts always permits. Turning ProxyPreserveHost On would
+  // start forwarding the real hostname, and without these entries every proxied
+  // request would 403 "Blocked request". Cheap insurance against that.
+  server: { port: 5179, strictPort: true, allowedHosts: ['.tbolt.ai', '.nip.io', '.trycloudflare.com'] },
 });
