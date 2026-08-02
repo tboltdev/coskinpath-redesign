@@ -8,3 +8,6 @@ build/
 # OS filesystem cruft (not project files)
 .DS_Store
 Thumbs.db
+
+# Review-tool auto-backup churn (regenerated locally, not team work)
+react/feedback/.backups/

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Colorado Skin Pathology">
+  <title>Colorado Skin Pathology</title>
+  <!--
+    The three cascading parallelograms from the CoSkinPath logo mark, traced from
+    public/assets/CoSkinPath-Logo.png. Each shape is identical: 45 wide, 100 tall,
+    slanting 58 to the right over its height. They step down-right by (21.5, 63),
+    which is what leaves the even white gaps between them.
+
+    Source mark is 146 x 226 units; the transform below scales it to 60px tall and
+    centres it in the 64px square. Colours are the brand ramp from shell.css
+    (--color-wine / --color-mauve / --color-blush), darkest at the top.
+  -->
+  <style>
+    /* The wine tint is dark enough to sink into a dark browser tab strip, so lift
+       it to the mauve tone there. The other two already have enough contrast. */
+    @media (prefers-color-scheme: dark) {
+      .wine { fill: #A64D79; }
+      .mauve { fill: #C17BA0; }
+      .blush { fill: #DCA8C2; }
+    }
+  </style>
+  <g transform="translate(12.62 2) scale(0.26549)">
+    <polygon class="wine"  fill="#741B47" points="58,0 103,0 45,100 0,100" />
+    <polygon class="mauve" fill="#A64D79" points="79.5,63 124.5,63 66.5,163 21.5,163" />
+    <polygon class="blush" fill="#C17BA0" points="101,126 146,126 88,226 43,226" />
+  </g>
+</svg>
